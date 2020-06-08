@@ -4,8 +4,8 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 
 # Quick Navigation
 
-| [About](about) | [Installation](installation) | [Setup](setup) | Using it | Support |[Release Notes](release notes) 
-| --- | --- | --- | --- | --- |
+| [About](about) | [Installation](installation) | [Setup](setup) | Using it | Support |[Release Notes](release notes) | 
+| --- | --- | --- | --- | --- | --- |
 
 # Position
 SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.
