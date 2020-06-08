@@ -1,0 +1,30 @@
+# SmartBackup V2.4.0 (5 June 2020)
+1. Enhancements - Track Folder not created
+2. Fix Bug - Token treated as string
+
+# SmartBackup V2.3.0 (29 May 2020)
+1. Add Incremental Backups
+2. Create Windows wizard like Setup install
+3. Review Documentation and smarten up
+
+# SmartBackup V2.2.0 (25 May 2020)
+1. Improve Logging with message id's
+2. Improve run status with Progress bars
+
+# SmartBackup V2.1.0 (25 May 2020)
+1. [GitHub Documentation](https://github.com/deonpollard/SmartBackup)
+
+# SmartBackup V2.0.0 (23 May 2020)
+1. Major enhancements
+   - Concept of Folder within Vault to contain Backup set
+   - Improve overall functionality - more parameters
+2. Cosmetic Enhancements, program documentation
+
+# SmartBackup V1.0.0 (2 May 2020)
+1. Release candidate for SmartBackup from AcuWorkflow
+2. Use Smartsheet API's with Python modules
+3. Basic sheet copy functionality
+4. Using TenantFile to drive backup configuration
+5. Early shake-down walkthru 7 May 2020
+
+
