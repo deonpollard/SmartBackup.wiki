@@ -11,4 +11,4 @@ Getting the EXE
 3. click on latest release for example sbu_r2.3 exe and it will be downloaded
 4. move to folder of your choice and execute
 ```
-[![N|Solid](https://github.com/deonpollard/smartbackup/images/vault04.png)](http://www.acuworkflow.com)
+[![N|Solid](https://github.com/deonpollard/SmartBackup/tree/master/images/vault04.png)](http://www.acuworkflow.com)
