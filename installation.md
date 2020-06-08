@@ -1,8 +1,5 @@
 ## Installation
 
-### [Installation User Guide](https://github.com/deonpollard/smartbackup/wiki/installation)
-
-
 *SmartBackup* for Windows requires an EXE to run.
 
 Install *SmartBackup* on Backup Machine of your choice.  
