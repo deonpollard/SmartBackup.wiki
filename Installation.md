@@ -1,5 +1,3 @@
-## Installation
-
 *SmartBackup* for Windows requires an EXE to run.
 
 Install *SmartBackup* on Backup Machine of your choice.  
@@ -8,9 +6,9 @@ Install *SmartBackup* on Backup Machine of your choice.
 
 Getting the EXE
 ```sh
-1. click on release toolbar button
+1. click on GitHub release toolbar button
 2. a screen similar to below will appear
-3. click on sbu_r2.3 exe and it will be downloaded
-4. move to folder of your choice
+3. click on latest release for example sbu_r2.3 exe and it will be downloaded
+4. move to folder of your choice and execute
 ```
-[![N|Solid](images/vault04.png)](http://www.acuworkflow.com)
+[![N|Solid](https://github.com/deonpollard/smartbackup/images/vault04.png)](http://www.acuworkflow.com)
