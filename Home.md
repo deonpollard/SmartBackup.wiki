@@ -2,7 +2,7 @@
 
 Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
 
-[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/SmartBackup.png)](http://www.acuworkflow.com)
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/d1.png)](http://www.acuworkflow.com)
 
 # Quick Navigation
 
