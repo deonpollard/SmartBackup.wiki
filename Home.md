@@ -1,4 +1,4 @@
-# Welcome to the SmartBackup!
+# Welcome to the ![](https://github.com/deonpollard/SmartBackup/blob/master/images/sb.png) SmartBackup!
 
 Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
 
