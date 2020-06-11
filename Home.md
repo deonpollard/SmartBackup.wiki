@@ -1,4 +1,4 @@
-# Welcome to the SmartBackup!
+# Welcome to the SmartBackup Guides!
 
 Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
 
@@ -6,20 +6,22 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 
 # Quick Navigation
 
-| [About](about) | [Installation](installation) | [Setup](setup) | [Using it](Usingit) | Support |[ReleaseNotes](releasenotes) | 
+| [About](about) | [Installation](installation) | [Setup](setup) | [Using it](Usingit) | [Support](support) |[ReleaseNotes](releasenotes) | 
 | --- | --- | --- | --- | --- | --- |
 
-# Position
+# Position SmartBackup in the context of backups within Smartsheet
 SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.
 
 |Feature| SmartBackup | SmartSheet Backup Copy | SmartSheet Backup Tool|
-| --- | ---| --- | --- |
+| --- | :---: | :---: | :---: |
 | Supplied by | [AcuWorkflow](http://www.acuworkflow.com) | [SmartSheet BC](https://help.smartsheet.com/articles/506499-back-up-your-data)| [SmartSheet BT](http://https://www.smartsheet.com/marketplace/apps/backup-tool-by-smartsheet) |
 | Pricing |Free & Premium|Incl in Smartsheet license | Incl in Smartsheet license|
 | Scope | Individual, groups-of or Entire Account| Single User or Multi-User | Entire multi-User Account |
-| Daily Backups | Yes | [No](https://community.smartsheet.com/discussion/48206/daily-backups) | Possible, though not practical |
+| Integrated | via API | part of user interface | via API |
+| Daily Backups | Yes | [No](https://community.smartsheet.com/discussion/48206/daily-backups) | Not really |
 | Incremental Backups | Yes | No | No |
-| Frequency | Instantly, on-demand, scheduled | On request, limited to once every 24 Hours | Scheduled |
-| Archiving | Coming soon | No | No |
+| Archiving | Yes | No | No |
 | Preserve Formats | Yes | No | No |
+| Frequency | Instantly, on-demand, scheduled | On request, limited to once every 24 Hours | Scheduled |
+| Ideal for | rolling changes and daily backups | ad-hoc workspace backups | monthly account backups |
 
