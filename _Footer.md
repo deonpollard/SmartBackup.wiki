@@ -1,1 +1,0 @@
-![](https://github.com/deonpollard/SmartBackup/blob/master/images/sb.png)
