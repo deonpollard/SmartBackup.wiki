@@ -6,7 +6,7 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 
 # Quick Navigation
 
-| [About](about) | [Installation](installation) | [Setup](setup) | [Using it](Using it) | Support |[ReleaseNotes](releasenotes) | 
+| [About](about) | [Installation](installation) | [Setup](setup) | [Using it](Usingit) | Support |[ReleaseNotes](releasenotes) | 
 | --- | --- | --- | --- | --- | --- |
 
 # Position
