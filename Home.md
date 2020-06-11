@@ -1,4 +1,4 @@
-# Welcome to the ![](https://github.com/deonpollard/SmartBackup/blob/master/images/sb.png) SmartBackup!
+# Welcome to the SmartBackup!
 
 Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
 
@@ -12,7 +12,7 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 # Position
 SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.
 
-|Feature| SmartBackup | SmartSheet Backup Copy | SmartSheet Backup Tool|
+|Feature| ![SmartBackup](https://github.com/deonpollard/SmartBackup/blob/master/images/sb.png) | SmartSheet Backup Copy | SmartSheet Backup Tool|
 | --- | ---| --- | --- |
 | Supplied by | [AcuWorkflow](http://www.acuworkflow.com) | [SmartSheet BC](https://help.smartsheet.com/articles/506499-back-up-your-data)| [SmartSheet BT](http://https://www.smartsheet.com/marketplace/apps/backup-tool-by-smartsheet) |
 | Pricing |Free & Premium|Incl in Smartsheet license | Incl in Smartsheet license|
