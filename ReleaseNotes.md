@@ -1,4 +1,13 @@
-# SmartBackup V2.4.0 (5 June 2020)
+# SmartBackup V2.4.1- V2.4.3 Internal Releases
+## SmartBackup R2.4.3 Minor Release (17 June 2020)
+  1. Status email Notification
+## SmartBackup R2.4.2 Minor Release (11 June 2020)
+  1. Ability to archive
+## SmartBackup R2.4.1 Minor Release (8 June 2020)
+  1. Remove Debugging Option
+  1. Add Banner
+
+# SmartBackup V2.4.0 (5 June 2020) Latest Stable Release
 1. Enhancements - Track Folder not created
 2. Fix Bug - Token treated as string
 
