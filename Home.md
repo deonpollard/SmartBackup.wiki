@@ -27,7 +27,8 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 | Ideal for | rolling changes and daily backups | ad-hoc workspace backups | monthly account backups |
 
 # confirming the NEED for SmartBackup
-|the need| Community conversation |
+|the need| community conversation |
+| --- | :---: |
 | No daily Backup yet! | [community](https://community.smartsheet.com/discussion/48206/daily-backups) |
 | Your worse nightmare! | [community](https://community.smartsheet.com/discussion/5252/does-smartsheet-do-daily-backups-we-need-one-sheet-restored-from-6-15) |
 
