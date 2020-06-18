@@ -1,4 +1,4 @@
-# Welcome to the SmartBackup Guides!
+# Welcome to the SmartBackup User Guides!
 
 Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
 
@@ -10,7 +10,7 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 | --- | --- | --- | --- | --- | --- |
 
 # Position SmartBackup in the context of backups within Smartsheet
-SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.
+SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.  Ideal for Daily Backups and creating a secure working set.
 
 |Feature| SmartBackup | SmartSheet Backup Copy | SmartSheet Backup Tool|
 | --- | :---: | :---: | :---: |
@@ -22,6 +22,7 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 | Incremental Backups | Yes | No | No |
 | Archiving | Yes | No | No |
 | Preserve Formats | Yes | No | No |
+| Backup Status | Yes | No | No |
 | Frequency | Instantly, on-demand, scheduled | On request, limited to once every 24 Hours | Scheduled |
 | Ideal for | rolling changes and daily backups | ad-hoc workspace backups | monthly account backups |
 
