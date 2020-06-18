@@ -26,3 +26,12 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 | Frequency | Instantly, on-demand, scheduled | On request, limited to once every 24 Hours | Scheduled |
 | Ideal for | rolling changes and daily backups | ad-hoc workspace backups | monthly account backups |
 
+
+# SmartBackup Free vs Pro
+|Feature| Free | Pro |
+| --- | :---: | :---: |
+| Cost | Free | Commercial |
+| Backup Copies | 3 | Unlimited |
+| Archive | No | Yes |
+| Attachments | No | Yes |
+| Status notifications | No | Yes |
