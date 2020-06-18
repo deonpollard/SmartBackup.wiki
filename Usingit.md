@@ -17,5 +17,11 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 1.  **Recall** At any time you can recall a archive copy by importing it back into your primary Smartsheet area **A**
 
 # Backup Process
+## Checklist
+Before the Backup process can be run properly you should:
+[x] Obtain SmartBackup and Install it, see [Installation Guide](installation)
+[x] Obtain a license if you are not using the Free version, see License](license)
+[x] Setup your designated Vault area **B**, see  [Setup and Configuration](setup)
+[x] Configure your Backup Tenants file, see [Setup and Configuration](setup)
 
 
