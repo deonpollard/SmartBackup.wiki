@@ -33,6 +33,7 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 | Cost | Free | Commercial | Commercial |
 | Availability | Now | Now | 3Q'20 |
 | Backup Copies | 3 | Unlimited | 50 |
+| Preserve Formats | Yes | Yes | Yes |
 | Archive | No | Yes | Yes |
 | Attachments | No | Yes | Yes |
 | Status notifications | No | Yes | Yes |
