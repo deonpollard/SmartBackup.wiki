@@ -28,11 +28,13 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 
 
 # SmartBackup Versions
-|Feature| Lite | Premier | As-a-Service |
+|Feature| Starter | Business | Enterprise |
 | --- | :---: | :---: | :---: |
 | Cost | Free | Commercial | Commercial |
-| Availability | Now | Now | 3Q'20 |
-| Backup Copies | 3 | Unlimited | 50 |
+| Users | Unlimited | Unlimited| Unlimited |
+| Source Sheets | 500 | 2500| Unlimited |
+| Availability | Now | Now | 4Q'20 |
+| Backup Copies | 3 | Unlimited | Unlimited |
 | Preserve Formats | Yes | Yes | Yes |
 | Archive | No | Yes | Yes |
 | Attachments | No | Yes | Yes |
