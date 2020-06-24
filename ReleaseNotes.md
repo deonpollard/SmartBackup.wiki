@@ -1,13 +1,23 @@
-# SmartBackup V2.4.1- V2.4.3 Internal Releases
-## SmartBackup R2.4.3 Minor Release (17 June 2020)
+# SmartBackup V2.5.0 (22 June 2020)
+```Smartsheet cloud enabled backup - latest stable release```
+1. Base Backup routine
+1. Include new License checking and email notifications
+1. Include Archive as separate routine for now
+
+# SmartBackup V2.4.1- V2.4.4 Internal Releases
+### SmartBackup R2.4.4 Minor Release (20 June 2020)
+  1. Bring all together, integrated testing
+  1. Deal with Installer and new setup for upcoming release
+  1. Deal with Figlet not shipping
+### SmartBackup R2.4.3 Minor Release (17 June 2020)
   1. Status email Notification
-## SmartBackup R2.4.2 Minor Release (11 June 2020)
+### SmartBackup R2.4.2 Minor Release (11 June 2020)
   1. Ability to archive
-## SmartBackup R2.4.1 Minor Release (8 June 2020)
+### SmartBackup R2.4.1 Minor Release (8 June 2020)
   1. Remove Debugging Option
   1. Add Banner
 
-# SmartBackup V2.4.0 (5 June 2020) Latest Stable Release
+# SmartBackup V2.4.0 (5 June 2020) Release
 1. Enhancements - Track Folder not created
 2. Fix Bug - Token treated as string
 
