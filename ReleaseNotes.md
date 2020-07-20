@@ -1,5 +1,19 @@
-# SmartBackup V2.5.0 (22 June 2020)
+# SmartBackup V2.6.1 (20 July 2020)
 ```Smartsheet cloud enabled backup - latest stable release```
+1. Clean up Tenants file
+1. Minor cosmetics email notification
+
+# SmartBackup V2.6.0 (9 July 2020)
+1. Fix License for Archive
+1. Backup Analyzer Chord Diagram
+
+# SmartBackup V2.5.1 (2 July 2020)
+1. Fix API Pagination with more than 100 sheets
+1. Fix Backup Sheetname length, can only be 50 chars
+1. Lab Heatmap 
+1. Rigorous testing with User environment 600-1000+ sheets
+
+# SmartBackup V2.5.0 (22 June 2020)
 1. Base Backup routine
 1. Include new License checking and email notifications
 1. Include Archive as separate routine for now
