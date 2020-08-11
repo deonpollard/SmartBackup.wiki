@@ -1,5 +1,20 @@
+# SmartBackup V2.8.0 (8 August 2020)
+```Major release - latest stable release```
+> New Web Console UI using micro web framework and reactive web ui
+1. Adding a Catalog to keep track of Backups/Archives
+1. Integrated Heatmap showing Smartsheet last modifieds
+
+# SmartBackup V2.6.2 - V2.7.0 (25 July 2020) Internal Releases
+1. License file
+1. Catalog Database
+1. Test with mod dates + correlation with changes
+
 # SmartBackup V2.6.1 (20 July 2020)
-```Smartsheet cloud enabled backup - latest stable release```
+```Smartsheet cloud enabled backup ```
+1. Clean up Tenants fil
+
+# SmartBackup V2.6.1 (20 July 2020)
+```Smartsheet cloud enabled backup ```
 1. Clean up Tenants file
 1. Minor cosmetics email notification
 
