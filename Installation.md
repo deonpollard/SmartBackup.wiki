@@ -4,15 +4,22 @@ Install *SmartBackup* on Backup Machine of your choice.
 
 The free version is restricted to backing up only 3 sheets. Contact [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) for licensed version with no restrictions.
 
-## Download and install
+# Download and install
 1. Download SETUP file from [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html)
 2. Run SETUP and follow instructions
    - Choose Full Installation when first time User
    - Choose Custom Installation and un-select Data Files if you are re-installing and want to preserve your previous settings
 
-[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/setupinstall.png)](http://www.acuworkflow.com/smartbackup.html)
+## Installation Folder
 
-## Test Version available from Github
+> The default installation will create a folder SmartBackup
+```console
+c:\smartbackup\apps
+c:\smartbackup\data
+c:\smartbackup\user
+```
+
+# Test Version available from Github
 Latest test version also available from GitHub
 
 Getting the EXE
