@@ -19,7 +19,7 @@ c:\smartbackup\apps
 c:\smartbackup\data
 c:\smartbackup\user
 ```
-```sh
+```
 **\apps** subfolder typically will contain
 1. console.exe ~ the user interface for working with SmartBackup
 2. backup.exe  ~ the backup component
@@ -27,15 +27,15 @@ c:\smartbackup\user
 4. config.yml  ~ system configuration file
 ```
 
-```sh
+```
 **\data** subfolder typically will contain 
 1. tenants.csv ~ file containing entries of tenants for which backups needs to be done
-2. catalog.db3 ~ database containing catalog entries for backups/archives taken.  Will only appear after first backup run
+2. catalog.db3 ~ database containing catalog entries for backups/archives taken. 
 3. License.txt  ~ License file
 4. Log.log      ~ Will only appear if Logging is turned on
 ```
 
-```sh
+```
 **\user** subfolder typically will contain 
 1. \archive ~ sub-subfolder in the events archives are taken
 2. \storagebuckets ~ sub-subfolder in the events storagebuckets are use
