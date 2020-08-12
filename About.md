@@ -10,8 +10,10 @@ SmartBackup was created by [AcuWorkflow](http://www.acuworkflow.com)
 | not simple | [list](https://community.smartsheet.com/discussion/6565/export-all-sheet-data-and-attachments) |
 
 
-# Position SmartBackup in the context of backups within Smartsheet
-SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.  Ideal for Daily Backups and creating a secure working set.
+# Position SmartBackup 
+So if Smartsheet already have build-in facilities for backup why another one. Simple, backup from Smartsheet provide you with a copy of your data not the rest of the things that make-up a Smartsheet. Your Smartsheet also contains formulas, links, formatting etc. which effectively makes it a Smartsheet. 
+  
+SmartBackup greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.  Ideal for Daily Backups and creating a secure working set.  By using a Vault concept within Smartsheet it preserve all structures.  It figures out when last a sheet was modified and therefore backup only sheets modified within a certain period.
 
 |Feature| SmartBackup | SmartSheet Backup Copy | SmartSheet Backup Tool|
 | --- | :---: | :---: | :---: |
@@ -24,6 +26,7 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 | Archiving | Yes | No | No |
 | Preserve Formats | Yes | No | No |
 | Backup Status | Yes | No | No |
+| Insights - backup set | Yes | No | No |
 | Frequency | Instantly, on-demand, scheduled | On request, limited to once every 24 Hours | Scheduled |
 | Ideal for | rolling changes and daily backups | ad-hoc workspace backups | monthly account backups |
 
