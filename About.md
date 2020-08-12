@@ -1,5 +1,14 @@
-# About
 SmartBackup was created by [AcuWorkflow](http://www.acuworkflow.com) 
+
+# confirming the NEED for SmartBackup
+|the need| community conversation |
+| --- | :---: |
+| no daily Backup yet! | [daily](https://community.smartsheet.com/discussion/48206/daily-backups) |
+| no daily backups | [daily](https://community.smartsheet.com/discussion/5252/does-smartsheet-do-daily-backups-we-need-one-sheet-restored-from-6-15) |
+| simply a nightmare | [airtable but Smartsheet have same problem] (https://community.airtable.com/t/airtable-backup-recovery-strategies-simply-a-nightmare/25777) |
+| currently isn't a method for doing this | [attachments] (https://community.smartsheet.com/discussion/6565/export-all-sheet-data-and-attachments) |
+| not simple | [list](https://community.smartsheet.com/discussion/6565/export-all-sheet-data-and-attachments) |
+
 
 # Position SmartBackup in the context of backups within Smartsheet
 SmartBackup the next-generation protector of your Workspaces and Sheets.  It greatly improves the existing SmartSheet backup facilities by snapshot copying your data, instantly, on-demand or scheduled.  Ideal for Daily Backups and creating a secure working set.
@@ -31,9 +40,3 @@ SmartBackup the next-generation protector of your Workspaces and Sheets.  It gre
 | Archive | No | Yes | Yes |
 | Attachments | No | Yes | Yes |
 | Status notifications | No | Yes | Yes |
-
-# confirming the NEED for SmartBackup
-|the need| community conversation |
-| --- | :---: |
-| No daily Backup yet! | [community](https://community.smartsheet.com/discussion/48206/daily-backups) |
-| Your worse nightmare! | [community](https://community.smartsheet.com/discussion/5252/does-smartsheet-do-daily-backups-we-need-one-sheet-restored-from-6-15) |
