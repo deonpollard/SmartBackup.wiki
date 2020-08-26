@@ -8,7 +8,8 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 **SmartBackup** interoperate in the following areas:
   - **A** Your Smartsheet area; including Home, Workspaces and any arrangement of folders. [Smartsheet info](https://help.smartsheet.com/articles/2478881-access-and-organize-your-work-from-the-left-panel)
   - **B** Your designated Backup Vault Area
-  - **C** Your designated archive storage area
+  - **C** Your designated Archive storage area
+  - **D** Your designated Export storage area
 
 ### It does this using the following processes:
 1. **Backup** Obtain a list of all your worksheets in **A**, decide what to backup and create a copy of those in **B**
