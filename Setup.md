@@ -1,7 +1,7 @@
 ## Setup and Configuration
 
 ### Tenants file
-The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv file to contain entries for every Smartsheet User(Tenant) you want to backup. Note column names must be spelled exactly as shown and are case-sensitive.
+The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv file to contain entries for every Smartsheet User(Tenant) you want to backup. Note column names must be spelled exactly as shown and are case-sensitive.  Ideally modify this file via the console ui.
 
 | Name | Value |
 | ------ | ------ |
@@ -10,7 +10,6 @@ The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv f
 | TenantID | Email address of Tenant e.g. **joe.blocks@acme.com** |
 | TenantOrg | Organization Name of Tenant e.g. **Acme Corp** |
 | TenantToken | Smartsheet **API Token** of Tenant (Backup Source) |
-| VaultToken | Smartsheet **API Token** of Vault Tenant (Backup Target). Should be the same if Tenant is backing up to a Workspace within his/her environment |
 | VaultID | Smartsheet **Workspace ID** of Workspace where designated Vault resides |
 | VaultLink | Smartsheet **Workspace Link** of Workspace where designated Vault resides |
 
@@ -32,4 +31,6 @@ Once-off configure a Smartsheet Workspace that will act as the backup container.
 4. Copy the **Workspace ID** to tenantfile **VaultID**, in so doing it becomes the designated Target Backup area
 5. Copy the **Workspace Link** to tenantfile **VaultLink**
 
-> Note, Smartsheet restricts the number of sheets allowed for non-Enterprise [licenses](https://www.smartsheet.com/pricing).  Usually it is 100 per User or aggregate thereof e.g. 10 Users = 1000 Sheets.  In the event that you are running into these restrictions decrease the backup scope.
+> Note, Smartsheet restricts the number of sheets allowed for non-Enterprise [licenses](https://www.smartsheet.com/pricing).  Usually it is 100 per User or aggregate thereof e.g. 10 Users = 1000 Sheets.  In the event that you are running into these restrictions decrease the backup scope or make use of the ** Export ** capability.
+
+> Use the Settings section in the Console UI
