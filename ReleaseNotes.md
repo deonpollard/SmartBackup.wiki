@@ -1,5 +1,9 @@
-# SmartBackup V2.8.0 (8 August 2020)
+# SmartBackup V2.9.0 (26 August 2020)
 ```Major release - latest stable release```
+> New Export component
+1. Enhance the Console UI
+
+# SmartBackup V2.8.0 (8 August 2020)
 > New Web Console UI using micro web framework and reactive web ui
 1. Adding a Catalog to keep track of Backups/Archives
 1. Integrated Heatmap showing Smartsheet last modifieds
