@@ -1,5 +1,3 @@
-# Using it
-
 Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
 
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/smartbackupops.png)](http://www.acuworkflow.com)
@@ -26,10 +24,13 @@ Before the Backup process can run properly, you should:
 - [x] Setup your designated Vault area **B**, see  [Setup and Configuration](setup)
 - [x] Configure your Backup Tenants file, see [Setup and Configuration](setup)
 
-# Using the Console
+# Using the platform
 Invoke Smartbackup by clicking on the desktop shortcut or double click console.exe in the \apps folder.
 The following browser view will be shown after a slight delay.
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Home.png)](http://www.acuworkflow.com)
+
+## Home Screen
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Home1.png)](http://www.acuworkflow.com)
 
 
 
