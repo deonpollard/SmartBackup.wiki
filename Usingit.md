@@ -39,12 +39,21 @@ The following browser view will be shown after a slight delay by the Console Ser
 1. **Smartbackup Export Area.** From Home screen this tile represents a view of the Export area.  When you click on it, a Windows Explorer view will be opened on the root directory where exports are stored.
 1. **Smartsheet View.** From Home screen this tile represents a view of your Smartsheets.  It refreshes on every backup and maintains a copy of the frequency of your SmartSheet changes.  This information is valuable in determining the optimum backup set.
 
-##Backup Screen
+## Backup Screen
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Backup.png)](http://www.acuworkflow.com)
 
 
-##Backup Screen Details
+## Backup Screen Details
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Backup1.png)](http://www.acuworkflow.com)
-
+1. **Commands** Click to view the Tenants file or Stopping the Console Server. It is a good practice to stop the Console Server when finished.
+1. **Run Now**  Click on this to run Backup on demand.  After a slight delay a message will appear that a Backup process has started.
+1. **Schedule** Click on this to view or create a Schedule for backups.  The Windows Task scheduler is use for this purpose.  If set Backups will be run according to the schedule.
+1. **Option**  When clicking on the dropdown a slider option becomes visible that you can set.  Backup uses this to determine the backup set.  For example if set to 10 it means backup only sheets that was modified in last 10 days.
+1. **Run Status** Tile shows when last backup was taken.  If any serious errors were encountered a read message will be shown, conversely a green message will be shown.
+1. **see previous runs** a calendar view will be shown with entries when last ran for backups/archives or exports
+1. **Backups to date** Table view of all backups to date
+1. **Source Link** when clicked will show the source sheet within Smartsheet for which the backup was done
+1. **Target Link** when clicked will show the backed-up copy within the Vault
+1.  **Search** You can search the Backup Catalog
 
 
