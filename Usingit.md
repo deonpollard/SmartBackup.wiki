@@ -29,7 +29,7 @@ Before the Backup process can run properly, you should:
 # Using the Console
 Invoke Smartbackup by clicking on the desktop shortcut or double click console.exe in the \apps folder.
 The following browser view will be shown after a slight delay.
-[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/home.png)](http://www.acuworkflow.com)
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Home.png)](http://www.acuworkflow.com)
 
 
 
