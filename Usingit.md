@@ -26,12 +26,17 @@ Before the Backup process can run properly, you should:
 
 # Using the platform
 Invoke Smartbackup by clicking on the desktop shortcut or double click console.exe in the \apps folder.
-The following browser view will be shown after a slight delay.
+The following browser view will be shown after a slight delay by the Console Server.  On day zero a warning will be displayed and all values will be unpredictable untill the first backup run is done.
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Home.png)](http://www.acuworkflow.com)
 
 ## Home Screen
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Home1.png)](http://www.acuworkflow.com)
-
+1. Commands - Click to view the Tenants file or Stopping the Console Server. It is a good practice to stop the Console Server when finished.
+1. Menus
+1. SmartBackup Vault Area. From Home screen this tile represents a view of the Vault area.  When you click on it, the Tenants view will first be shown from where you can select the Vault of a given Tenant which will take you into the Vault within Smartsheet 
+1. Smartbackup Archive Area. From Home screen this tile represents a view of the Archive area.  When you click on it, a Windows Explorer view will be opened on the root directory where archives are stored. 
+1. Smartbackup Export Area. From Home screen this tile represents a view of the Export area.  When you click on it, a Windows Explorer view will be opened on the root directory where exports are stored.
+1. Smartsheet View. From Home screen this tile represents a view of your Smartsheets.  It refreshes on every backup and maintains a copy of the frequency of your SmartSheet changes.  This information is valuable in determining the optimum backup set. 
 
 
 
