@@ -19,12 +19,19 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 1. **Export** At any time you can run the Export component that will export one or more sheets
 1. **Import** To re-instate an exported copy
 
-# Backup Process
-### Checklist
+# Checklist
 Before the Backup process can run properly, you should:
 - [x] Obtain SmartBackup and install it, see [Installation Guide](installation)
 - [x] Obtain a license if you are not using the Free version, see License](license)
 - [x] Setup your designated Vault area **B**, see  [Setup and Configuration](setup)
 - [x] Configure your Backup Tenants file, see [Setup and Configuration](setup)
+
+# Using the Console
+Invoke Smartbackup by clicking on the desktop shortcut or double click console.exe in the \apps folder.
+The following browser view will be shown after a slight delay.
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/home.png)](http://www.acuworkflow.com)
+
+
+
 
 
