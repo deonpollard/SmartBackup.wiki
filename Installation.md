@@ -2,7 +2,7 @@
 
 Install *SmartBackup* on Backup Machine of your choice.  
 
-The free version is restricted to backing up only 3 sheets. Contact [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) for licensed version with no restrictions.
+The free version carries restrictions. Contact [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) for licensed version with no restrictions.
 
 # Download and install
 1. Download SETUP file from [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html)
@@ -22,17 +22,19 @@ c:\smartbackup\user
 ```
 \apps subfolder typically will contain
 1. console.exe ~ the user interface for working with SmartBackup
-2. backup.exe  ~ the backup component
-3. archive.exe ~ the archive component
-4. config.yml  ~ system configuration file
+1. backup.exe  ~ the backup component
+1. archive.exe ~ the archive component
+1. export.exe ~ the export component
+1. config.yml  ~ system configuration file
 ```
 
 ```
 \data subfolder typically will contain 
 1. tenants.csv ~ file containing entries of tenants for which backups needs to be done
-2. catalog.db3 ~ database containing catalog entries for backups/archives taken. 
-3. License.txt  ~ License file
-4. Log.log      ~ Log entries. 
+1. catalog.db3 ~ database containing catalog entries for backups/archives taken.  In the event of a reset, this file could simply be deleted. 
+1. License.txt  ~ License file
+1. runtime.yml  ~ Runtime parameters for Export
+1. Log.log      ~ Log entries. 
 
 Note 
  Catalog will only appear after first backup
@@ -42,7 +44,7 @@ Note
 ```
 \user subfolder typically will contain 
 1. \archive ~ sub-subfolder in the events archives are taken
-2. \storagebuckets ~ sub-subfolder in the events storagebuckets are use
+1. \export ~ sub-subfolder in the events exports are done
 ```
 
 # Test Version available from Github
