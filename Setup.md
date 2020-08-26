@@ -1,6 +1,4 @@
-## Setup and Configuration
-
-### Tenants file
+## Tenants file
 The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv file to contain entries for every Smartsheet User(Tenant) you want to backup. Note column names must be spelled exactly as shown and are case-sensitive.  Ideally modify this file via the console ui.
 
 | Name | Value |
@@ -23,7 +21,7 @@ The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv f
 > [Good guide to get token ](https://help.meisterplan.com/hc/en-us/articles/115003776834-Creating-an-API-Access-Token-for-Smartsheet)
 
 
-### Backup Vault
+## Backup Vault
 Once-off configure a Smartsheet Workspace that will act as the backup container.  To do this:
 1. Login to Smartsheet, select **Workspaces**, right-click and then select [Create new Workspace](https://www.smartsheet.com)
 2. Name the Workspace aptly, such as ``Vault`` or ``Backup Vault`` or ``SmartBackup Vault``
@@ -34,4 +32,4 @@ Once-off configure a Smartsheet Workspace that will act as the backup container.
 > Note, Smartsheet restricts the number of sheets allowed for non-Enterprise [licenses](https://www.smartsheet.com/pricing).  Usually it is 100 per User or aggregate thereof e.g. 10 Users = 1000 Sheets.  In the event that you are running into these restrictions decrease the backup scope or make use of the **Export** capability.
 
 ## Settings
-> Use the Settings section in the Console UI
+> Use the Settings section in the Console UI for further setup and configuration
