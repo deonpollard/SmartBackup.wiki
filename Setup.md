@@ -32,4 +32,7 @@ Once-off configure a Smartsheet Workspace that will act as the backup container.
 > Note, Smartsheet restricts the number of sheets allowed for non-Enterprise [licenses](https://www.smartsheet.com/pricing).  Usually it is 100 per User or aggregate thereof e.g. 10 Users = 1000 Sheets.  In the event that you are running into these restrictions decrease the backup scope or make use of the **Export** capability.
 
 ## Settings
-> Use the Settings section in the Console UI for further setup and configuration
+> Use the Settings section in the Console UI for further setup and configuration.  
+### Platform Configuration
+Advanced users or Administrators can further customize the platform by editing \data\config.yml or access from the settings screen
+
