@@ -35,4 +35,3 @@ Once-off configure a Smartsheet Workspace that will act as the backup container.
 > Use the Settings section in the Console UI for further setup and configuration.  
 ### Platform Configuration
 Advanced users or Administrators can further customize the platform by editing \data\config.yml or access from the settings screen
-
