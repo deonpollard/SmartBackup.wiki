@@ -1,5 +1,21 @@
+# SmartBackup V2.10.0 (1 September 2020)
+```Usability improvements - latest stable release```
+> Usability and bug fixes
+## Archive
+1. Enhance support in config.yml
+1. Email Notifications
+## Backup
+1. Enhance support in config.yml
+1. Supertype now zz2.
+## Export
+1. Deal with MimeTypes for attachments
+
+# SmartBackup V2.9.1 - V2.9.2 (31 August 2020) Internal Releases
+1. Bug Fixes
+1. Small enhancements
+
 # SmartBackup V2.9.0 (26 August 2020)
-```Major release - latest stable release```
+```Major release ```
 > New Export component
 1. Enhance the Console UI
 
