@@ -9,21 +9,23 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
   - **C** Your designated Archive storage area
   - **D** Your designated Export storage area
 
-### It does this using the following processes:
-> Backups, Archives or Exports can be run instantly, on-demand or based on a regular schedule. 
+## It does this using the following processes:
 
-1. **Backup** Obtain a list of all your worksheets in **A**, decide what to backup based on what was recently modified and create a copy of those in **B** the Vault
+1. **Backup** Obtain a list of all your worksheets in **A**, it decides what to backup based on what was recently modified and create a copy of those in **B** the Vault
 1. **Restore** Any time you can restore a backup copy from the vault by copying it back to your primary **A** Smartsheet area.
 1. **Archive** Optionally a process can be run which takes least recently used Sheets from **B** and manifest it as XLSX sheets in designated **C** area, typically this will be a local filestore.
 1.  **Recall** At any time you can recall a archive copy by importing it back into your primary Smartsheet area **A**
 1. **Export** At any time you can run the Export component that will export one or more sheets
 1. **Import** To re-instate an exported copy
 
+## When can it be run:
+> Backups, Archives or Exports can be run instantly, on-demand or based on a regular schedule. Obviously your specific environment will dictate your ideal backup arrangement.
+
 | When | Typical actions | 
 | ------ | ------ |
-| Instantly | Click on ** Run Now**  in Console UI or click on the relevant .exe from Windows Explorer  |
-| On-Demand | Anytime you can Click on ** Run Now**  in Console UI or click on the relevant .exe from Windows Explorer  |
-| Schedule | Create a Schedule using Windows TaskScheduler.  It can be invoked from the Console UI  |
+| Instantly | Click on **Run Now**  in Console UI or click on the relevant **.exe** from Windows Explorer  |
+| On-Demand | Anytime you can Click on **Run Now**  in Console UI or click on the relevant **.exe** from Windows Explorer  |
+| Schedule | Create a Schedule using Windows TaskScheduler.  Typically this would define a cycle, like daily at 5 or every Wednesday or after a specific event. Taskscheduler can be invoked from the Console UI  |
 
 # Checklist
 Before the Backup process can run properly, you should:
