@@ -19,6 +19,12 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 1. **Export** At any time you can run the Export component that will export one or more sheets
 1. **Import** To re-instate an exported copy
 
+| When | Typical actions | 
+| ------ | ------ |
+| Instantly | Click on ** Run Now**  in Console UI or click on the relevant .exe from Windows Explorer  |
+| On-Demand | Anytime you can Click on ** Run Now**  in Console UI or click on the relevant .exe from Windows Explorer  |
+| Schedule | Create a Schedule using Windows TaskScheduler.  It can be invoked from the Console UI  |
+
 # Checklist
 Before the Backup process can run properly, you should:
 - [x] Obtain SmartBackup and install it, see [Installation Guide](installation)
