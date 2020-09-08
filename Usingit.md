@@ -18,6 +18,11 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 1. **Export** At any time you can run the Export component that will export one or more sheets
 1. **Import** To re-instate an exported copy
 
+### Making sense of the different options:
+| Backup | Archive | Export |
+| ------ | ------ | ------ |
+| Create an exact copy from source.  Because it is maintained within Smartsheet preserves all settings and formats. | Create a Excel based copy of the Vaulted backup to your local drive. Due to Smartsheet restrictions some information are lost like formats, links and formulas. | Create a snapshot copy from source to your local drive.  It lands as a ZIP folder with attachments as as much information as possible for you to successfully re-import the sheet |
+
 ## When can it be run:
 > Backups, Archives or Exports can be run instantly, on-demand or based on a regular schedule. Obviously your specific environment will dictate your ideal backup arrangement.
 
