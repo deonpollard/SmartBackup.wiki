@@ -1,4 +1,7 @@
-# What is backed up to the Vault
+# Which sheets are backed up to the Vault
+SmartBackup will automatically determine which sheets to backup.  It is based on the last modification date for every sheet you own.  By default a backup run will include all sheets modified in the last 5 days.  This period can be adjusted based on user needs.
+
+# What is included for every backed up sheet
 All sheets that are backed up will include the following details if they are present in the sheet: 
 
 ## Business Edition License
