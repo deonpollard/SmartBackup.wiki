@@ -60,14 +60,14 @@ The scope of sheets older than the ```5 day period (or period chosen)``` will de
 
 
 ## What is included for every archive sheet?
-All sheets archive is different to the original.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore some Smartsheet features as well as Excel incompatibilities mainly export the data.  
+All sheets archive is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  
 
 ### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | attachments |  | coming soon | coming soon | 
 | cellLinks -- includes cross-sheet references | | No | No |
-| data -- includes formatting | | Yes | Yes |
+| data -- includes formatting | | Yes, no formatting | Yes, no formatting |
 | discussions -- includes comments |  | Yes | Yes |
 | filters |  | No| No |
 | forms |  | No | No |
