@@ -15,7 +15,7 @@ The scope of sheets changed within the ```5 day period (or period chosen)``` wil
 
 
 ## What is included for every backed up sheet?
-All sheets that are backed up will include the following details if they are present in the original sheet: 
+All sheets backed up will be an exact copy barring the following specifications: 
 
 ### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
@@ -26,6 +26,8 @@ All sheets that are backed up will include the following details if they are pre
 | discussions -- includes comments | Yes | Yes | Yes |
 | filters | No | Yes | Yes |
 | forms | No | Yes | Yes |
+| formats- | Yes | Yes | Yes |
+| forulas | Yes | Yes | Yes |
 | ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | Yes | Yes |
 | rules -- includes notifications and workflow rules | No | Yes | Yes |
 | shares | No | Yes | Yes |
