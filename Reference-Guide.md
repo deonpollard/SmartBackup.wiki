@@ -8,11 +8,11 @@ SmartBackup will automatically determine which sheets to backup.  It is based on
 The scope of sheets changed within the 5 day period (or period chosen) will determine the actual number.
 
 Specification by License type:
-| ------ | ------ | ------ | ------ |
 | **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ |
 | Consider | All Owned Sheets | All Owned Sheets | All Owned Sheets | 
 | Backup | will only backup the first 3 sheets meeting set criteria | will backup all sheets deemed to change according to set criteria | will backup all sheets deemed to change according to set criteria | 
-| ------ | ------ | ------ | ------ |
+
 
 ## What is included for every backed up sheet?
 All sheets that are backed up will include the following details if they are present in the sheet: 
