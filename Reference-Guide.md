@@ -38,6 +38,49 @@ All sheets backed up will be an exact copy barring the following specifications:
 The backup sheet is an exact copy of the original except for Starter Edition.  
 
 For every **Backup run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
-> Format ```**zz2.YYYY_MM_DD_HHMM_tenantid```
+> Format ```zz2.YYYY_MM_DD_HHMM_tenantid```
 
-Sheets within will be prefixed with id of ```zz2.``` followed by the original name.
+Sheets within will be prefixed with id of ```zz2.``` followed by the original name.  Reason for renaming is that it could by name be recognized as a backup copy and because of zz will likely appear last in case the user perform searches.
+
+
+# Archive
+> Archive refers to the archiving of a backed up **sheet** from your **Vault** to a designated local drive.  Optionally User can specify that the Vaulted(backup copy) be removed during this process.
+
+## Which sheets are archived from the Vault?
+SmartBackup will automatically determine which sheets to archive.  It is based on the last backup date for every sheet in the Vault.  By default a archive run will include all sheets older than ```5 days```.  This period can be adjusted based on user needs.
+
+## How many sheets will be archived up during a archive run?
+The scope of sheets older than the ```5 day period (or period chosen)``` will determine the actual number.
+
+### Specification by License type:
+| **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ |
+| Scope | All Vaulted Sheets(backed up) will be considered| All Vaulted Sheets(backed up) will be considered | All Vaulted Sheets(backed up) will be considered | 
+| Archive | Archive not available for Starter | Will archive all sheets meeting set criteria | Will archive all sheets meeting set criteria | 
+
+
+## What is included for every archive sheet?
+All sheets archive is different to the original.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore some Smartsheet features as well as Excel incompatibilities mainly export the data.  
+
+### Specification by License type:
+| **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ |
+| attachments |  | coming soon | coming soon | 
+| cellLinks -- includes cross-sheet references | | No | No |
+| data -- includes formatting | | Yes | Yes |
+| discussions -- includes comments |  | Yes | Yes |
+| filters |  | No| No |
+| forms |  | No | No |
+| formats- |  | No | No |
+| formulas- |  | No | No |
+| ruleRecipients -- includes notification recipients, must also include rules when using this attribute |  | No | No |
+| rules -- includes notifications and workflow rules | | No | No |
+| shares |  | No | No |
+
+## What format is the archive sheet?
+The archive sheet is an Excel XLSX file.  
+
+For every **Archive run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
+> Format ```zz3.YYYY_MM_DD_HHMM_tenantid```
+
+Sheets within will be prefixed with id of ```zz3.```, followed with ```100``` step up number, followed by the original name.  Reason for renaming is that it could by name be recognized as a archive copy and the step-up number ensure sheetnames(within Smartsheet one can have same name sheets) that are the same are archive as unique files.
