@@ -5,31 +5,30 @@
 SmartBackup will automatically determine which sheets to backup.  It is based on the last modification date for every sheet you own.  By default a backup run will include all sheets modified in the last ```5 days```.  This period can be adjusted based on user needs.
 
 ## How many sheets will be backed up during a backup run?
-The scope of sheets changed within the 5 day period (or period chosen) will determine the actual number.
+The scope of sheets changed within the ```5 day period (or period chosen)``` will determine the actual number.
 
-Specification by License type:
+### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
-| Consider | All Owned Sheets | All Owned Sheets | All Owned Sheets | 
-| Backup | will only backup the first 3 sheets meeting set criteria | will backup all sheets deemed to change according to set criteria | will backup all sheets deemed to change according to set criteria | 
+| Scope | All Owned Sheets will be considered| All Owned Sheets will be considered | All Owned Sheets will be considered | 
+| Backup | Will only backup the first 3 sheets meeting set criteria | Will backup all sheets meeting set criteria | Will backup all sheets meeting set criteria | 
 
 
 ## What is included for every backed up sheet?
-All sheets that are backed up will include the following details if they are present in the sheet: 
+All sheets that are backed up will include the following details if they are present in the original sheet: 
 
-### Business Edition License
-1. attachments
-1. cellLinks -- includes cross-sheet references
-1. data -- includes formatting
-1. discussions -- includes comments
-1. filters
-1. forms
-1. ruleRecipients -- includes notification recipients, must also include rules when using this attribute
-1. rules -- includes notifications and workflow rules
-1. shares
+### Specification by License type:
+| **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ |
+| attachments | No | Yes | Yes | 
+| cellLinks -- includes cross-sheet references | No | Yes | Yes |
+| data -- includes formatting | Yes | Yes | Yes |
+| discussions -- includes comments | Yes | Yes | Yes |
+| filters | No | Yes | Yes |
+| forms | No | Yes | Yes |
+| ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | Yes | Yes |
+| rules -- includes notifications and workflow rules | No | Yes | Yes |
+| shares | No | Yes | Yes |
 
 > NOTE: Cell history is not backed-up.
 
-### Starter Edition License
-1. attachments
-1. data -- includes formatting
