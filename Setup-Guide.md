@@ -1,3 +1,8 @@
+1. [Tenants](#Tenants-file) - once-off configure backup users, it may be altered in time
+1. [Vault](#Backup-Vault) - once-of setup the vault, it may be altered in time
+1. [License](#License) - once-off provide License key if you purchase a License
+1. [Configuration Parameters)(#Configure) - optionally advanced users can alter runtime defualts
+
 ## Tenants file
 The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv file to contain entries for every Smartsheet User(Tenant) you want to backup. Note column names must be spelled exactly as shown and are case-sensitive.  Ideally modify this file via the console ui.
 
