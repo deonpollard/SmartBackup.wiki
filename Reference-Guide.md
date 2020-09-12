@@ -119,23 +119,23 @@ All sheets exported is different to the original format.  Mainly due to the fact
 ### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
-| attachments |  | Yes| Yes | 
-| cellLinks -- includes cross-sheet references | | No | No |
-| data -- includes formatting | | Yes, formatting specification | Yes, formatting specification |
-| discussions -- includes comments |  | Yes | Yes |
-| filters |  | No| No |
-| forms |  | No | No |
-| formats- |  | No | No |
-| formulas- |  | No | No |
-| ruleRecipients -- includes notification recipients, must also include rules when using this attribute |  | No | No |
-| rules -- includes notifications and workflow rules | | No | No |
-| shares |  | No | No |
+| attachments | Yes | Yes| Yes | 
+| cellLinks -- includes cross-sheet references | Yes | No | No |
+| data -- includes formatting | Yes, formatting specification | Yes, formatting specification | Yes, formatting specification |
+| discussions -- includes comments | Yes | Yes | Yes |
+| filters | No | No| No |
+| forms | No | No | No |
+| formats- | No | No | No |
+| formulas- | No | No | No |
+| ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | No | No |
+| rules -- includes notifications and workflow rules | No | No | No |
+| shares | No | No | No |
 > Export include packing sheets that helps with the import process.
 
 ## What format is the archive sheet?
-The archive sheet is an Excel XLSX file contained within a zipped folder.  
+The archive sheet is an Excel XLSX file contained within a zipped folder.  It will contain multiple folders dpeneding on what is present. 
 
 For every **Export run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
-> Format ```zz3.YYYY_MM_DD_HHMM_tenantid```
+> Format root folder with the tenantid with one or more subfolders ```YYYY_MM_DD```
 
-Sheets within will be prefixed with id of ```zz3.```, followed with ```100``` step up number, followed by the original name.  Reason for renaming is that it could by name be recognized as a archive copy and the step-up number ensure sheetnames(within Smartsheet one can have same name sheets) that are the same are archive as unique files.
+For every exported sheet a zip file is created with one or more folders within the zip file.  The main contents will be an Excel XLSX file.
