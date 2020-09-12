@@ -27,10 +27,17 @@ All sheets backed up will be an exact copy barring the following specifications:
 | filters | No | Yes | Yes |
 | forms | No | Yes | Yes |
 | formats- | Yes | Yes | Yes |
-| forulas | Yes | Yes | Yes |
+| formulas- | Yes | Yes | Yes |
 | ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | Yes | Yes |
 | rules -- includes notifications and workflow rules | No | Yes | Yes |
 | shares | No | Yes | Yes |
 
 > NOTE: Cell history is not backed-up.
 
+## What format is the backup sheet?
+The backup sheet is an exact copy of the original except for Starter Edition.  
+
+For every **Backup run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
+> Format ```**zz2.YYYY_MM_DD_HHMM_tenantid```
+
+Sheets within will be prefixed with id of ```zz2.``` followed by the original name.
