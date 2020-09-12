@@ -1,3 +1,13 @@
+# Quick Navigation
+
+| [Backup](Backup) | [Archive](Archive) | [Export](Export) |  
+| --- | --- | --- | 
+
+1. Installation Guide - help you install SmartBackup
+2. Setup Guide - help you configure SmartBackup for optimum results
+3. User Guide - guide you in using it
+
+
 # Backup
 > Backup refers to the copying of a Smartsheet **sheet** from your Home/Workspace/Folder to a designated Workspace within Smartsheet called the **Vault** so that it may be used to restore the original after a data loss event.
 
