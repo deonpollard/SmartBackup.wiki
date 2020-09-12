@@ -6,9 +6,13 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 
 # Quick Navigation
 
-| [About](about) | [Installation Guide](Installation Guide) | [Setup Guide](Setup Guide) | [Using it](Usingit) | [Support](support) |[ReleaseNotes](releasenotes) | 
-| --- | --- | --- | --- | --- | --- |
+| [About](about) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Support Guide](Support-Guide) |
+| --- | --- | --- | --- | --- | 
 
-1. Installation Guide - help you install SmartBackup
-2. Setup Guide - help you configure SmartBackup for optimum results
-3. User Guide - guide you in using it
+[About](about) position SmartBackup
+
+# Guides
+1. [Installation Guide](Installation-Guide) - help you install SmartBackup
+1. [Setup Guide](Setup-Guide) - help you configure SmartBackup for optimum results
+1. [User Guide](User-Guide) - help you in using it
+1. [Support Guide](Support-Guide) - typically not for users but administrators or advanced users - help you support it
