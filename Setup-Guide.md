@@ -1,7 +1,7 @@
 1. [Tenants](#Tenants-file) - once-off configure backup users, it may be altered in time
 1. [Vault](#Backup-Vault) - once-of setup the vault, it may be altered in time
 1. [License](#License) - once-off provide License key if you purchase a License
-1. [Configuration Parameters)(#Configure) - optionally advanced users can alter runtime defualts
+1. [Configuration Parameters)(#Settings) - optionally advanced users can alter runtime defaults
 
 ## Tenants file
 The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv file to contain entries for every Smartsheet User(Tenant) you want to backup. Note column names must be spelled exactly as shown and are case-sensitive.  Ideally modify this file via the console ui.
@@ -35,6 +35,10 @@ Once-off configure a Smartsheet Workspace that will act as the backup container.
 5. Copy the **Workspace Link** to tenantfile **VaultLink**
 
 > Note, Smartsheet restricts the number of sheets allowed for non-Enterprise [licenses](https://www.smartsheet.com/pricing).  Usually it is 100 per User or aggregate thereof e.g. 10 Users = 1000 Sheets.  In the event that you are running into these restrictions decrease the backup scope or make use of the **Export** capability.
+
+## License
+> License Users will receive a License key via email valid typically for a period.  Edit License.txt which resides in the \data directory with Notepad and add license key in line 1.   
+> When re-newing or upgrading this process will be repeated.
 
 ## Settings
 > Use the Settings section in the Console UI for further setup and configuration.  
