@@ -3,6 +3,7 @@
 1. [Archive Section](#Archive) - reference guide as to what is included for every archive
 1. [Export Section](#Export) - reference guide as to what is included for every export
 
+---
 
 # Backup
 > Backup refers to the copying of a Smartsheet **sheet** from your Home/Workspace/Folder to a designated Workspace within Smartsheet called the **Vault** so that it may be used to restore the original after a data loss event.
@@ -49,6 +50,8 @@ For every **Backup run** a folder will be created and all the sheets meeting cri
 Sheets within will be prefixed with id of ```zz2.``` followed by the original name.  Reason for renaming is that it could by name be recognized as a backup copy and because of zz will likely appear last in case the user perform searches.
 
 
+---
+
 # Archive
 > Archive refers to the archiving(copying or moving) of a backed up **sheet** from your **Vault** to a designated local drive.  Optionally User can specify that the Vaulted(backup copy) be removed during this process.
 
@@ -91,6 +94,7 @@ For every **Archive run** a folder will be created and all the sheets meeting cr
 
 Sheets within will be prefixed with id of ```zz3.```, followed with ```100``` step up number, followed by the original name.  Reason for renaming is that it could by name be recognized as a archive copy and the step-up number ensure sheetnames(within Smartsheet one can have same name sheets) that are the same are archive as unique files.
 
+---
 
 # Export
 > Export refers to the copying of a smartsheet **sheet** from Smartsheet to a designated local drive.  It is ideal for creating regular copies of your data for snapshot and history purposes.  The major differences between Backup and Export are:
