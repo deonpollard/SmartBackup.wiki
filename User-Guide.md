@@ -30,7 +30,7 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 | ------ | ------ |
 | Instantly | Click on **Run Now**  in Console UI or click on the relevant **.exe** from Windows Explorer  |
 | On-Demand | Anytime you can Click on **Run Now**  in Console UI or click on the relevant **.exe** from Windows Explorer  |
-| Schedule | Create a Schedule using Windows TaskScheduler.  Typically this would define a cycle, like daily at 5 or every Wednesday or after a specific event. Taskscheduler can be invoked from the Console UI  |
+| [Schedule](#Schedule) | Create a Schedule using Windows TaskScheduler.  Typically this would define a cycle, like daily at 5 or every Wednesday or after a specific event. Taskscheduler can be invoked from the Console UI  |
 
 # Checklist
 Before the Backup process can run properly, you should:
@@ -70,4 +70,6 @@ The following browser view will be shown after a slight delay by the Console Ser
 1. **Target Link** when clicked will show the backed-up copy within the Vault
 1.  **Search** You can search the Backup Catalog
 
+# Schedule
+Add DB notes for TaskScheduler
 
