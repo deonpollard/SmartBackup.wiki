@@ -1,6 +1,6 @@
 # Quick Navigation
 
-| [Backup](Backup) | [Archive](Archive) | [Export](Export) |  
+| [Backup](#Backup) | [Archive](#Archive) | [Export](Export) |  
 | --- | --- | --- | 
 
 1. Installation Guide - help you install SmartBackup
