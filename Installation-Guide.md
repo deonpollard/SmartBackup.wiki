@@ -1,8 +1,9 @@
-*SmartBackup* for Windows requires an EXE to run.
 
+# Introduction
+*SmartBackup* for Windows requires an EXE to run.
 Install *SmartBackup* on Backup Machine of your choice.  
 
-The free version carries restrictions. Contact [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) for licensed version with no restrictions.
+The free version carries [restrictions](Reference-Guide). Contact [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) for licensed version with no restrictions.
 
 # Download and install
 1. Download SETUP file from [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html)
@@ -22,30 +23,33 @@ c:\smartbackup\user
 ```
 \apps subfolder typically will contain
 1. console.exe ~ the user interface for working with SmartBackup
-1. backup.exe  ~ the backup component
-1. archive.exe ~ the archive component
-1. export.exe ~ the export component
-1. config.yml  ~ system configuration file
+2. backup.exe  ~ the backup component
+3. archive.exe ~ the archive component
+4. export.exe ~ the export component
+5. config.yml  ~ system configuration file
 ```
 
 ```
 \data subfolder typically will contain 
 1. tenants.csv ~ file containing entries of tenants for which backups needs to be done
-1. catalog.db3 ~ database containing catalog entries for backups/archives taken.  In the event of a reset, this file could simply be deleted. 
-1. License.txt  ~ License file
-1. runtime.yml  ~ Runtime parameters for Export
-1. Log.log      ~ Log entries. 
+2. catalog.db3 ~ database containing catalog entries for backups/archives taken.  In the event of a reset, this file could simply be deleted. 
+3. License.txt  ~ License file
+4. runtime.yml  ~ Runtime parameters for Export
+5. Log.log      ~ Log entries. 
 
 Note 
- Catalog will only appear after first backup
+ Catalog may only appear after first backup
  Log will only appear if logging is turned on
 ```
 
 ```
 \user subfolder typically will contain 
 1. \archive ~ sub-subfolder in the events archives are taken
-1. \export ~ sub-subfolder in the events exports are done
+2. \export ~ sub-subfolder in the events exports are done
 ```
+
+
+---
 
 # Test Version available from Github
 Latest test version also available from GitHub
