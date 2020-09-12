@@ -1,7 +1,7 @@
 
-1. [Backup Section](#Backup) - reference guide as to what is included for every backup
-1. [Archive Section](#Archive) - reference guide as to what is included for every archive
-1. [Export Section](#Export) - reference guide as to what is included for every export
+1. [Backup Section](#Backup) - reference guide for **backups**
+1. [Archive Section](#Archive) - reference guide for **archiving**
+1. [Export Section](#Export) - reference guide for **exports**
 
 ---
 
@@ -9,12 +9,11 @@
 > Backup refers to the copying of a Smartsheet **sheet** from your Home/Workspace/Folder to a designated Workspace within Smartsheet called the **Vault** so that it may be used to restore the original after a data loss event.
 
 ## Which sheets are backed up to the Vault?
-SmartBackup will automatically determine which sheets to backup.  It is based on the last modification date for every sheet you own.  By default a backup run will include all sheets modified in the last ```5 days```.  This period can be adjusted based on user needs.
+SmartBackup will automatically determine which sheets to backup.  It is based on the last modification date for every sheet you own.  By default a backup run will include all sheets modified in the last ```5 days```.  This period can be adjusted based on user needs.  Refer to [User Guide](User-Guide).
 
 ## How many sheets will be backed up during a backup run?
 The scope of sheets changed within the ```5 day period (or period chosen)``` will determine the actual number.
 
-### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | Scope | All Owned Sheets will be considered| All Owned Sheets will be considered | All Owned Sheets will be considered | 
@@ -22,9 +21,8 @@ The scope of sheets changed within the ```5 day period (or period chosen)``` wil
 
 
 ## What is included for every backed up sheet?
-All sheets backed up will be an exact copy barring the following specifications: 
+All sheets backed up will be an exact copy from the original barring the following: 
 
-### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | attachments | No | Yes | Yes | 
@@ -42,7 +40,7 @@ All sheets backed up will be an exact copy barring the following specifications:
 > NOTE: Cell history is not backed-up.
 
 ## What format is the backup sheet?
-The backup sheet is an exact copy of the original except for Starter Edition.  
+The backup sheet is an **exact copy** of the original except for Starter Edition.  
 
 For every **Backup run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
 > Format ```zz2.YYYY_MM_DD_HHMM_tenantid```
@@ -56,12 +54,11 @@ Sheets within will be prefixed with id of ```zz2.``` followed by the original na
 > Archive refers to the archiving(copying or moving) of a backed up **sheet** from your **Vault** to a designated local drive.  Optionally User can specify that the Vaulted(backup copy) be removed during this process.
 
 ## Which sheets are archived from the Vault?
-SmartBackup will automatically determine which sheets to archive.  It is based on the last backup date for every sheet in the Vault.  By default a archive run will include all sheets older than ```5 days```.  This period can be adjusted based on user needs.
+SmartBackup will automatically determine which sheets to archive.  It is based on the last backup date for every sheet in the Vault.  By default a archive run will archive all sheets older than ```5 days```.  This period can be adjusted based on user needs.
 
 ## How many sheets will be archived up during a archive run?
 The scope of sheets older than the ```5 day period (or period chosen)``` will determine the actual number.
 
-### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | Scope | All Vaulted Sheets(backed up) will be considered| All Vaulted Sheets(backed up) will be considered | All Vaulted Sheets(backed up) will be considered | 
@@ -71,7 +68,6 @@ The scope of sheets older than the ```5 day period (or period chosen)``` will de
 ## What is included for every archive sheet?
 All sheets archive is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  
 
-### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | attachments |  | coming soon | coming soon | 
@@ -94,6 +90,7 @@ For every **Archive run** a folder will be created and all the sheets meeting cr
 
 Sheets within will be prefixed with id of ```zz3.```, followed with ```100``` step up number, followed by the original name.  Reason for renaming is that it could by name be recognized as a archive copy and the step-up number ensure sheetnames(within Smartsheet one can have same name sheets) that are the same are archive as unique files.
 
+
 ---
 
 # Export
@@ -110,7 +107,6 @@ You need to tell SmartBackup which sheets to export.
 ## How many sheets will be exported up during a export run?
 User specified.
 
-### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | Scope | Any sheet can be exported | Any sheet can be exported | Any sheet can be exported | 
@@ -120,7 +116,6 @@ User specified.
 ## What is included for every exported sheet?
 All sheets exported is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  Hoever the exported copy contains more data than the archive copy. 
 
-### Specification by License type:
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | attachments | Yes | Yes| Yes | 
