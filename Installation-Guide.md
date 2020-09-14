@@ -1,3 +1,11 @@
+## Before you start
+Before installing SmartBackup, please check that you meet the minimum system requirements.
+```diff
+- Microsoft Windows 10
+- Any leading Browser
+```
+
+If you're planning to run SmartBackup in a virtualized environment contact [acuWorkflow](https://www.acuworkflow.com) for additional guidance.
 
 # Introduction
 *SmartBackup* for Windows requires an EXE to run.
