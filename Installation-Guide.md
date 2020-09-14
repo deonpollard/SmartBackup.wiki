@@ -2,34 +2,53 @@
 Before installing SmartBackup, please check that you meet the minimum system requirements.
 ```diff
 + Microsoft Windows 10
-+ Any leading Browser
-- Note: we do not yet support installing SmartBackup as a production system on OS X or Linux 
++ Any leading Browser, which typically are Chrome-latest, Firefox-latest, Opera-latest, IE-11+, Safari 9+, IOS-9+, Android-4.4+
+- Note: we do not support installing SmartBackup as a production system on OS X or Linux 
 ```
 
 If you're planning to run SmartBackup in a virtualized environment contact [acuWorkflow](https://www.acuworkflow.com) for additional guidance.
 
-# Introduction
 *SmartBackup* for Windows requires an EXE to run.
-Install *SmartBackup* on Backup Machine of your choice.  
+Install *SmartBackup* on Windows Backup Machine of your choice.  
 
-The free version carries [restrictions](Reference-Guide). Contact [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) for licensed version with no restrictions.
+## Choose your installation method
+There are a number of ways to install SmartBackup. Choose the method that is best for your environment.
+| Install method | Is this right for you? |
+| --- | --- |
+| Install Starter Edition | This is the fastest way to get SmartBackup up and running. If you're evaluating SmartBackup, use this option and try for free. Do steps 1-3 below using the Starter Edition|
+| Install Business Edition | This option uses an installer, and is the most straightforward way to get your production copy and running on Windows.  Do steps 1-3 below after purchasing a **business edition license**. Please refer to the [Setup Guide](Setup-Guide) for adding license within 7 days of installation. |
 
-# Download and install
-1. Download SETUP file from [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html)
-2. Run SETUP and follow instructions
-   - Choose Full Installation when first time User
-   - Choose Custom Installation and un-select Data Files if you are re-installing and want to preserve your previous settings
-> Users Upgrading or installing new releases are advised to always perform Custom installation and un-select Data files to preserve settings
+#### 1. Download the installer
+Head to [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) and download the installer.
 
-## Installation Folder
+#### 2. Run the installer
+Run the installer. Follow the prompts to install SmartBackup. You'll be asked for the following info:
+ 
+ * Installation directory – this is where SmartBackup will be installed.
+ * Full/Custom install – Always select full, unless you are upgrading/re-installing and want to preserve existing settings and the backup catalog
+ * SmartBackup will start up in your browser once installation is complete.
+> Users upgrading to next release or re-installing are advised to always perform Custom installation and un-select Data files to preserve settings.
+
+> New Users or users that want a complete reset are advised to always perform a Full installation.
+
+#### 3. Setup SmartBackup
+Please refer to the [Setup Guide](Setup-Guide)
+
+
+
+***
+
+
+## Installation Folders created
 
 > The default installation will create a folder structure as follows
-```cmd
-c:\smartbackup\apps
-c:\smartbackup\data
-c:\smartbackup\user
+```diff
++ c:\smartbackup\apps
++ c:\smartbackup\data
++ c:\smartbackup\user
 ```
 ```
+
 \apps subfolder typically will contain
 1. console.exe ~ the user interface for working with SmartBackup
 2. backup.exe  ~ the backup component
