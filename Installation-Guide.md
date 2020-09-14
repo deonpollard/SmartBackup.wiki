@@ -1,8 +1,9 @@
 ## Before you start
 Before installing SmartBackup, please check that you meet the minimum system requirements.
 ```diff
-- Microsoft Windows 10
-- Any leading Browser
++ Microsoft Windows 10
++ Any leading Browser
+- Note: we do not yet support installing SmartBackup as a production system on OS X or Linux 
 ```
 
 If you're planning to run SmartBackup in a virtualized environment contact [acuWorkflow](https://www.acuworkflow.com) for additional guidance.
