@@ -2,7 +2,13 @@
 Before installing SmartBackup, please check that you meet the minimum system requirements.
 ```diff
 + Microsoft Windows 10
-+ Any leading Browser, which typically are Chrome-latest, Firefox-latest, Opera-latest, IE-11+, Safari 9+, IOS-9+, Android-4.4+
++ Any leading Browser, which typically are:
+  + Chrome-latest, 
+  + Firefox-latest,
+  + Opera-latest, 
+  + IE-11+, 
+  + Safari 9+,
+  + IOS-9+, Android-4.4+
 - Note: we do not support installing SmartBackup as a production system on OS X or Linux 
 ```
 
@@ -48,7 +54,6 @@ Please refer to the [Setup Guide](Setup-Guide)
 + c:\smartbackup\user
 ```
 ```
-
 \apps subfolder typically will contain
 1. console.exe ~ the user interface for working with SmartBackup
 2. backup.exe  ~ the backup component
