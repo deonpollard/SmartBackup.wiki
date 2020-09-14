@@ -50,7 +50,7 @@ Please refer to the [Setup Guide](Setup-Guide)
 > The default installation will typically create a folder structure as follows
 
 ```diff
-+C:.
++C:\smartbackup
 │   
 │   
 │
