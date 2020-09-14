@@ -47,12 +47,34 @@ Please refer to the [Setup Guide](Setup-Guide)
 
 ## Installation Folders created
 
-> The default installation will create a folder structure as follows
+> The default installation will typically create a folder structure as follows
+
 ```diff
-+ c:\smartbackup\apps
-+ c:\smartbackup\data
-+ c:\smartbackup\user
++C:.
+│   
+│   
+│
++───apps
+│       archive.exe
+│       backup.exe
+│       config.yml
+│       console.exe
+│       console.html
+│       export.exe
+│       tasksched.bat
+│
++───data
+│       Catalog.db3
+│       License.txt
+│       runtime.yml
+│       tenant.csv
+│
++───user
+    ├───archive
+    └───export
 ```
+
+
 ```
 \apps subfolder typically will contain
 1. console.exe ~ the user interface for working with SmartBackup
@@ -77,8 +99,8 @@ Note
 
 ```
 \user subfolder typically will contain 
-1. \archive ~ sub-subfolder in the events archives are taken
-2. \export ~ sub-subfolder in the events exports are done
+1. \archive ~ root-subfolder where all archives are stored
+2. \export ~ root-subfolder where all exports are stored
 ```
 
 
