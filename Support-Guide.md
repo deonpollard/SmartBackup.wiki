@@ -7,7 +7,6 @@
 1. Improved Tenant Editing (form filed validation)
 
 ## SmartBackup V2.10.0 (1 September 2020)
-```Usability improvements```
 > Usability and bug fixes
 ### Archive
 1. Enhance support in config.yml
