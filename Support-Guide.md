@@ -1,7 +1,13 @@
 # Release Notes
+## SmartBackup V2.11.0 (16 September 2020)
+```Usability improvements - latest stable release```
+1. Improve Backup to include backup of automation rules
+1. Improve License handling
+1. Allow Program to be invoked automatically after successful installation
+1. Improved Tenant Editing (form filed validation)
 
 ## SmartBackup V2.10.0 (1 September 2020)
-```Usability improvements - latest stable release```
+```Usability improvements```
 > Usability and bug fixes
 ### Archive
 1. Enhance support in config.yml
