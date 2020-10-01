@@ -71,18 +71,21 @@ The following browser view will be shown after a slight delay by the Console Ser
 1.  **Search** You can search the Backup Catalog
 
 # Schedule
-[Download TaskScheduler Guide](https://35e7f765-157a-4bc9-8abd-8765e5b1eba5.filesusr.com/ugd/b53ab3_b8aec4e258c145c187f854c4c21e7f22.pdf)
+### Download Guide
+Optionally [Download TaskScheduler Guide](https://35e7f765-157a-4bc9-8abd-8765e5b1eba5.filesusr.com/ugd/b53ab3_b8aec4e258c145c187f854c4c21e7f22.pdf)
+
+### Define a Backup, Archive or Export Task
 Task Scheduler allows you to automate many tasks on Windows 10, and in this guide, we will show you the steps to create and schedule a recurring task for SmartBackup from AcuWorkflow. This will allow SmartBackup to run automatically on your computer, creating backups, archives, and exports of your critical sheets on a daily, weekly, monthly etc. basis.
 On Windows 10, Task Scheduler is a tool that allows you to create and run almost any task automatically and on a recurring basis. With this tool, you can start applications, run commands, and execute scripts at a specific day and time, or you can also trigger tasks when a specific event occurs.
 Task Scheduler works by keeping track of the date, time and events on your computer and executes the task as soon as the condition is met.
 You can create a task in at least two different ways using the basic and advanced settings.
 In this Windows 10 guide, we will walk you through the steps to get started with the Task Scheduler tool to setup a recurring task that runs SmartBackup on your computer.
-## Create a task using basic settings on Windows 10, use these steps:
+### Create a task using basic settings on Windows 10, use these steps:
 1.	Open Start.
 2.	Search for Task Scheduler and click the top result to open the experience.
 3.	Right-click the "Task Scheduler Library" branch and select the New Folder option.
 
-Alternatively you can invoke the TaskScheduler directly from the Console
+Alternatively you can invoke the TaskScheduler directly from the Console as above
 
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched01.png)](http://www.acuworkflow.com)
 
