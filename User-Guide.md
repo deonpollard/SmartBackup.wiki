@@ -71,5 +71,62 @@ The following browser view will be shown after a slight delay by the Console Ser
 1.  **Search** You can search the Backup Catalog
 
 # Schedule
-Add DB notes for TaskScheduler
+[Download TaskScheduler Guide](https://35e7f765-157a-4bc9-8abd-8765e5b1eba5.filesusr.com/ugd/b53ab3_b8aec4e258c145c187f854c4c21e7f22.pdf)
+Task Scheduler allows you to automate many tasks on Windows 10, and in this guide, we will show you the steps to create and schedule a recurring task for SmartBackup from AcuWorkflow. This will allow SmartBackup to run automatically on your computer, creating backups, archives, and exports of your critical sheets on a daily, weekly, monthly etc. basis.
+On Windows 10, Task Scheduler is a tool that allows you to create and run almost any task automatically and on a recurring basis. With this tool, you can start applications, run commands, and execute scripts at a specific day and time, or you can also trigger tasks when a specific event occurs.
+Task Scheduler works by keeping track of the date, time and events on your computer and executes the task as soon as the condition is met.
+You can create a task in at least two different ways using the basic and advanced settings.
+In this Windows 10 guide, we will walk you through the steps to get started with the Task Scheduler tool to setup a recurring task that runs SmartBackup on your computer.
+## Create a task using basic settings on Windows 10, use these steps:
+1.	Open Start.
+2.	Search for Task Scheduler and click the top result to open the experience.
+3.	Right-click the "Task Scheduler Library" branch and select the New Folder option.
+
+Alternatively you can invoke the TaskScheduler directly from the Console
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched01.png)](http://www.acuworkflow.com)
+
+Type a name for the folder. For example, SmartBackup. (This step is not a requirement, but it's a recommended step to keep your tasks separate from the system and apps tasks.)
+Click the OK button.
+Expand the "Task Scheduler Library" branch and select the SmartBackup folder.
+Click the Action menu.
+Select the Create Basic Task option.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched02.png)](http://www.acuworkflow.com)
+
+In the "Name" field, type a short descriptive name for the task. For example, SmartBackup Daily Backup.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched03.png)](http://www.acuworkflow.com)
+
+(Optional) In the "Description" field, create a description for the task.
+Click the Next button.
+Select the Weekly option.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched04.png)](http://www.acuworkflow.com)
+
+Task Scheduler allows you to select from several triggers, including on a specific date, during startup, or when you. Depending on your requirements, you will need to configure additional parameters. In this case, we will be selecting the option to run a task every weekday.
+Click the Next button.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched05.png)](http://www.acuworkflow.com)
+
+Confirm the Start Date and specify the Start Time. Then use the checkboxes to check the days that the task will run. Typically, this will be every weekday, but you can choose specific days as needed.
+Click the Next button.
+Select the “Start a program option” to launch an app, run a command, or execute a script file.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched06.png)](http://www.acuworkflow.com)
+
+In the "Program/script" field, specify the path for the application.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched07.png)](http://www.acuworkflow.com)
+
+In this case you want to specify the path to the SmartBackup application. Click the Browse button to find it on your local drive. Usually this path will be C:\SmartBackup\apps\backup.exe
+In the "Add arguments" field, you can specify arguments to run the task with special instructions. In the case of SmartBackup you can specify to backup only those sheets that have been modified in the last 14 days, for example, by entering “-d 15”. Or if you would like to backup only those sheets that have changed in the last week, then enter “-d 5”.
+In the “Start In (optional)” field, enter the path to the SmartBackup installation. By default, this will be C:\SmartBackup\apps
+Click the Finish button.
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sched08.png)](http://www.acuworkflow.com)
+
+Once you have completed the steps, the task will be saved, and it will run automatically on the schedule you specified.
+
+
 
