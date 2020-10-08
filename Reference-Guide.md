@@ -119,16 +119,17 @@ All sheets exported is different to the original format.  Mainly due to the fact
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | attachments | Yes | Yes| Yes | 
-| cellLinks -- includes cross-sheet references | Yes | No | No |
+| cellLinks -- includes cross-sheet references | Partly | Partly | Partly |
 | data -- includes formatting | Yes, formatting specification | Yes, formatting specification | Yes, formatting specification |
 | discussions -- includes comments | Yes | Yes | Yes |
 | filters | No | No| No |
 | forms | No | No | No |
-| formats- | No | No | No |
-| formulas- | No | No | No |
+| formats-(1)| Yes | Yes | Yes |
+| formulas-(1) | Yes | Yes | Yes |
 | ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | No | No |
 | rules -- includes notifications and workflow rules | No | No | No |
 | shares | No | No | No |
+> (1) Supplied in Packing Instructions, hence require some eyes-over when you want to use
 > Export include packing sheets that helps with the import process.
 
 ## What format is the archive sheet?
