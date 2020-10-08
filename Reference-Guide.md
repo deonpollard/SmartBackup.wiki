@@ -133,7 +133,7 @@ All sheets exported is different to the original format.  Mainly due to the fact
 > Export include packing sheets that helps with the import process.
 
 ## What format is the archive sheet?
-The archive sheet is an Excel XLSX file contained within a zipped folder.  It will contain multiple folders dpeneding on what is present. 
+The archive sheet is an Excel XLSX file contained within a zipped folder.  It will contain multiple folders depending on what is present. 
 
 For every **Export run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
 > Format root folder with the tenantid with one or more subfolders ```YYYY_MM_DD```
