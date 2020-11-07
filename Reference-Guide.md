@@ -66,7 +66,7 @@ The scope of sheets older than the ```5 day period (or period chosen)``` will de
 
 
 ## What is included for every archive sheet?
-All sheets archive is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  
+All sheets archive is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities and what is available in the Smartsheet API.  
 
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
@@ -132,8 +132,8 @@ All sheets exported is different to the original format.  Mainly due to the fact
 > (1) Supplied in Packing Instructions, hence require some eyes-over when you want to use
 > Export include packing sheets that helps with the import process.
 
-## What format is the archive sheet?
-The archive sheet is an Excel XLSX file contained within a zipped folder.  It will contain multiple folders depending on what is present. 
+## What format is the export sheet?
+The export sheet is an Excel XLSX file contained within a zipped folder.  It will contain multiple folders depending on what is present. For example images and pdf attachments.
 
 For every **Export run** a folder will be created and all the sheets meeting criteria for a particular Tenant will be saved within.
 > Format root folder with the tenantid with one or more subfolders ```YYYY_MM_DD```
