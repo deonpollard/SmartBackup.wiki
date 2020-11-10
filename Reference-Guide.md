@@ -114,7 +114,7 @@ User specified.
 
 
 ## What is included for every exported sheet?
-All sheets exported is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  Hoever the exported copy contains more data than the archive copy. 
+All sheets exported is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  However the exported copy contains more data than the archive copy. 
 
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
