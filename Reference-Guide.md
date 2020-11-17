@@ -1,9 +1,29 @@
 
+1. [Versions Section](#Version) - introducing the different **versions** within SmartBackup
 1. [Backup Section](#Backup) - reference guide for **backups**
 1. [Archive Section](#Archive) - reference guide for **archiving**
 1. [Export Section](#Export) - reference guide for **exports**
 
 ---
+
+# Version
+Since its first release **SmartBackup** is positioned as the leading backup solution for Smartsheet. There are different versions of the product, depending on your needs, with differing capabilities as outlined further in this document.
+
+## Starter Edition
+You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
+
+## Business Edition
+You can purchase this directly from [acuworkflow](https://www.acuworkflow.com). This version is packed with features and should cater for most of the situations you encounter.
+
+## Enterprise Edition
+You can only get the Enterprise Edition through volume licensing agreements. 
+
+### Features
+1. Backup/Archiving/Export can run Headless(no UI), therefore easy to integrate and automate within existing Enterprise processes.
+1. Allow Enterprise automation amongst others with PowerShell scripting, a favorite with Enterprise Administrators
+1. Can configure Bulk export from Smartsheet for in-process analytics
+1. Enterprises can use some of their standard tooling; e.g. standard schedulers, monitoring systems, automation scripting etc. to manage Smartbackup
+
 
 # Backup
 > Backup refers to the copying of a Smartsheet **sheet** from your Home/Workspace/Folder to a designated Workspace within Smartsheet called the **Vault** so that it may be used to restore the original after a data loss event.
