@@ -8,9 +8,9 @@
 
 # Version
 Since its first release **SmartBackup** is positioned as the leading backup solution for Smartsheet. There are different versions of the product, depending on your needs, with differing capabilities as outlined further in this document.
-> **SmartBackup is offered in two main commercial editions to accommodate the unique feature and price requirements of organizations and individuals
-> Enterprise Edition is ideal for situations requiring volume-discounts, security and enterprise flexibility.
-> Standard Edition delivers fully featured backup capabilities for individuals, workgroups, and mid-tier Organizations to large Organizations
+> **SmartBackup is offered in two main commercial editions to accommodate the unique feature and price requirements of organizations and individuals. 
+> **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
+> **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, and mid-tier Organizations to large Organizations
 
 ## Starter Edition
 You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
@@ -19,7 +19,7 @@ You can download from [acuworkflow](https://www.acuworkflow.com). This completel
 You can purchase this directly from [acuworkflow](https://www.acuworkflow.com). This version is packed with features and should cater for most of the situations you encounter.
 
 ## Enterprise Edition
-You can only get the Enterprise Edition through volume licensing agreements. 
+You can only get the Enterprise Edition through volume licensing agreements. Please contact [acuworkflow](https://www.acuworkflow.com).
 
 ### Features
 1. Backup/Archiving/Export can run Headless(no UI), therefore easy to integrate and automate within existing Enterprise processes.
@@ -60,7 +60,7 @@ All sheets backed up will be an exact copy from the original barring the followi
 | rules -- includes notifications and workflow rules | No | Yes | Yes |
 | shares | No | Yes | Yes |
 
-> NOTE: Cell history is not backed-up.
+> NOTE: Cell history is not backed-up. 
 
 ## What format is the backup sheet?
 The backup sheet is an **exact copy** of the original except for Starter Edition.  
