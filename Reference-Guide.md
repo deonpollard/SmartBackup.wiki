@@ -13,6 +13,15 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 > **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
 > **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.
 
+## Feature Comparison
+
+| **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ |
+|# Sheets Backed-Up |
+3
+﻿Unlimited
+Unlimited
+
 ## Starter Edition
 You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
 
