@@ -44,6 +44,7 @@ You can only get the Enterprise Edition through volume licensing agreements. Ple
 1. Can configure Bulk export from Smartsheet for in-process analytics
 1. Enterprises can use some of their standard tooling; e.g. standard schedulers, monitoring systems, automation scripting etc. to manage Smartbackup
 
+---
 
 # Backup
 > Backup refers to the copying of a Smartsheet **sheet** from your Home/Workspace/Folder to a designated Workspace within Smartsheet called the **Vault** so that it may be used to restore the original after a data loss event.
