@@ -17,7 +17,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
-|# Sheets Backed-Up |3 |﻿Unlimited Unlimited |
+|# Sheets Backed-Up |3 |﻿Unlimited | Unlimited |
 |Attachments| No | Yes | Yes|
 |Data & Formatting| Yes | Yes | Yes|
 |Discussions & Comments| Yes | Yes | Yes|
