@@ -3,6 +3,7 @@
 1. [Backup Section](#Backup) - reference guide for **backups**
 1. [Archive Section](#Archive) - reference guide for **archiving**
 1. [Export Section](#Export) - reference guide for **exports**
+1. [Additional Considerations Section](#Additional) - additional considerations **SmartSheet**
 
 ---
 
@@ -180,3 +181,15 @@ For every **Export run** a folder will be created and all the sheets meeting cri
 > Format root folder with the tenantid with one or more subfolders ```YYYY_MM_DD```
 
 For every exported sheet a zip file is created with one or more folders within the zip file.  The main contents will be an Excel XLSX file.
+
+---
+
+# Additional
+
+## Smartsheet Rate Limits
+SMARTBACKUP MAKE USE OF THE Smartsheet API and as such are bound by its limitations.
+The Smartsheet API currently imposes a rate limit of 300 requests per minute per Access Token. (Smartsheet reserve the right to change this limit at any time.) Certain resource-intensive operations, such as attaching a file or getting cell history, count as 10 requests toward the rate limit. If you exceed this rate limit, subsequent API requests (within a one-minute period) will return a 429 HTTP status code.
+
+## Smartsheet Rapid fire updates
+SmartBackup was design to wait on certain conditions to avoid exceeding the SmartSheet limitations, some of which are listed here.
+[Dev Guidelines](https://developers.smartsheet.com/blog/smartsheet-api-best-practices)
