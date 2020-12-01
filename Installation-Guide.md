@@ -88,8 +88,8 @@ Please refer to the [Setup Guide](Setup-Guide)
 1. tenants.csv ~ file containing entries of tenants for which backups needs to be done
 2. catalog.db3 ~ database containing catalog entries for backups/archives taken.  
    In the event of a reset, this file could simply be deleted. 
-4. runtime.yml  ~ Runtime parameters for Export
-5. Log.log      ~ Log entries. 
+3. runtime.yml  ~ Runtime parameters for Export
+4. Log.log      ~ Log entries. 
 
 Note 
  Catalog may only appear after first backup
