@@ -90,6 +90,16 @@ For every **Backup run** a folder will be created and all the sheets meeting cri
 Sheets within will be prefixed with id of ```zz2.``` followed by the original name.  Reason for renaming is that it could by name be recognized as a backup copy and because of zz will likely appear last in case the user perform searches.
 
 
+## Optional Parameters
+The following optional parameters can be supplied when you invoke **Backup**
+
+| **Parameter** | **Meaning** | **Example** | 
+| ------ | ------ | ------ |
+| -d or -days| Backup all Sheets changed within the last -d period | backup.exe -d=40 | 
+| -t or -tenantfile| alternative path to the Tenants file | backup.exe -t=c:\myfolder\tenants.csv | 
+| -l or -logfile | alternative path to the Log file | backup.exe -l=c:\logs\log.csv | 
+
+
 ---
 
 # Archive
@@ -131,6 +141,15 @@ For every **Archive run** a folder will be created and all the sheets meeting cr
 > Format ```zz3.YYYY_MM_DD_HHMM_tenantid```
 
 Sheets within will be prefixed with id of ```zz3.```, followed with ```100``` step up number, followed by the original name.  Reason for renaming is that it could by name be recognized as a archive copy and the step-up number ensure sheetnames(within Smartsheet one can have same name sheets) that are the same are archive as unique files.
+
+## Optional Parameters
+The following optional parameters can be supplied when you invoke **Archive*
+
+| **Parameter** | **Meaning** | **Example** | 
+| ------ | ------ | ------ |
+| -a or -archive| archive all backup sheets older than x days | archive.exe -a=30 | 
+| -t or -tenantfile| alternative path to the Tenants file | archive.exe -t=c:\myfolder\tenants.csv | 
+| -l or -logfile | alternative path to the Log file | archive.exe -l=c:\logs\log.csv | 
 
 
 ---
@@ -181,6 +200,19 @@ For every **Export run** a folder will be created and all the sheets meeting cri
 > Format root folder with the tenantid with one or more subfolders ```YYYY_MM_DD```
 
 For every exported sheet a zip file is created with one or more folders within the zip file.  The main contents will be an Excel XLSX file.
+
+## Optional Parameters
+The following optional parameters can be supplied when you invoke **Export**
+
+| **Parameter** | **Meaning** | **Example** | 
+| ------ | ------ | ------ |
+| -i or -include| Export according to the following conditions | export.exe -i=all | 
+
+> -i=all export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point 
+> -i=outline export only the Tree folder hierarchy 
+
+
+
 
 ---
 
