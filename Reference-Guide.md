@@ -143,7 +143,7 @@ For every **Archive run** a folder will be created and all the sheets meeting cr
 Sheets within will be prefixed with id of ```zz3.```, followed with ```100``` step up number, followed by the original name.  Reason for renaming is that it could by name be recognized as a archive copy and the step-up number ensure sheetnames(within Smartsheet one can have same name sheets) that are the same are archive as unique files.
 
 ## Optional Parameters
-The following optional parameters can be supplied when you invoke **Archive*
+The following optional parameters can be supplied when you invoke **Archive**
 
 | **Parameter** | **Meaning** | **Example** | 
 | ------ | ------ | ------ |
@@ -203,11 +203,14 @@ For every exported sheet a zip file is created with one or more folders within t
 
 ## Optional Parameters
 The following optional parameters can be supplied when you invoke **Export**
+When no parameters are supplied, **Export** scans the data\runtime.yml file to see which sheets or reports must be exported.  Entries of what needs to be exported should be supplied by the User. When you supply the optional -include parameter the data\runtime.yml file is ignored.  In this case the -include determines what needs to be exported.
+ 
+
 
 | **Parameter** | **Meaning** | **Example** | 
 | ------ | ------ | ------ |
 | -i or -include| Export according to the following conditions | export.exe -i=all | 
-
+> This is only introduce from V3.0.0 onwards
 > -i=all export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point 
 > -i=outline export only the Tree folder hierarchy 
 
