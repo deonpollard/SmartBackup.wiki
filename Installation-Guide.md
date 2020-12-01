@@ -64,10 +64,9 @@ Please refer to the [Setup Guide](Setup-Guide)
 │       tasksched.bat
 │
 +───data
-│       Catalog.db3
-│       License.txt
-│       runtime.yml
+│       catalog.db3
 │       tenant.csv
+│       runtime.yml
 │
 +───user
     ├───archive
@@ -88,7 +87,6 @@ Please refer to the [Setup Guide](Setup-Guide)
 \data subfolder typically will contain 
 1. tenants.csv ~ file containing entries of tenants for which backups needs to be done
 2. catalog.db3 ~ database containing catalog entries for backups/archives taken.  In the event of a reset, this file could simply be deleted. 
-3. License.txt  ~ License file
 4. runtime.yml  ~ Runtime parameters for Export
 5. Log.log      ~ Log entries. 
 
@@ -107,7 +105,7 @@ Note
 ---
 
 # Test Version available from Github
-Latest test version also available from GitHub
+A test version also available from GitHub
 
 Getting the EXE
 ```sh
@@ -115,5 +113,8 @@ Getting the EXE
 2. a screen similar to below will appear
 3. click on latest release for example sbu_r2.8 exe and it will be downloaded
 4. move to folder of your choice and execute
+
 ```
+see the following diagram
+
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/vault04.png)](https://github.com/deonpollard/SmartBackup/releases)
