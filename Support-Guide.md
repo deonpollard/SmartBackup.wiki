@@ -1,4 +1,14 @@
 # Release Notes
+
+## SmartBackup V3.0.0 (1 December 2020)
+```Major Release - latest stable release```
+1. Online License checking
+1. Reports Support
+1. Major enhancements to export, cater for DRP
+> Can now export complete user address space to local storage, maintain folder tree hierarchy
+
+---
+
 ## SmartBackup V2.11.0 (16 September 2020)
 ```Usability improvements - latest stable release```
 1. Improve Backup to include backup of automation rules
