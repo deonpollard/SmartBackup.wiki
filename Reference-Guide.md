@@ -163,7 +163,7 @@ The following optional parameters can be supplied when you invoke **Archive**
 | Operation | Automatically determined which sheets | User specified |
 
 ## Which sheets are exported?
-You need to tell SmartBackup which sheets to export. 
+You need to tell SmartBackup which sheets to export unless you are using the `-include=all` option.  In the latter case everything will be exported.
 
 ## How many sheets will be exported up during a export run?
 User specified.
