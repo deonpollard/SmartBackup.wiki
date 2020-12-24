@@ -1,7 +1,17 @@
 # Release Notes
 
+## SmartBackup Upcoming Release (Shortly)
+```Fixes and small enhancements Release - latest stable release```
+1. Bug fix - Archive, correct counters when archive is set to delete
+1. Bug Fix - Backups, Remove Ruleset and rules when creating a copy, one get a double notification
+1. Bug Fix - Exports, In no files in yml to export it incorrectly overwrite archive status value
+1. Bug Fix - Exports - Tree, busy with
+1. Enhancement - Reporting now to Admin on all LicenseTypes
+
+---
+
 ## SmartBackup V3.0.0 (1 December 2020)
-```Major Release - latest stable release```
+```Major Release ```
 1. Online License checking
 1. Reports Support
 1. Major enhancements to export, cater for DRP
