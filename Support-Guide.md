@@ -1,12 +1,16 @@
 # Release Notes
 
-## SmartBackup Upcoming Release (Shortly)
-```Fixes and small enhancements Release - latest stable release```
-1. Bug fix - Archive, correct counters when archive is set to delete
-1. Bug Fix - Backups, Remove Ruleset and rules when creating a copy, one get a double notification
-1. Bug Fix - Exports, If no files in yml config to export it incorrectly overwrite archive status value
-1. Bug Fix - Exports - Export all Tree render incorrectly under certain circumstances, busy with
-1. Enhancement - Reporting now to Admin on all License Types
+## SmartBackup V3.1.0 (29 December 2020)
+```Latest stable release```
+1. Bug fixes
+   1. Archive, correct counters when archive is set to delete
+   1. Backups, Remove Ruleset and rules when creating a copy, one get a double notification, now optional parameter
+   1. Exports, If no files in yml config to export it incorrectly overwrite archive status value
+1. Enhancements
+   1. Exports - rewrite the way the Folder tree is handled
+   1. Reporting now to Admin on all License Types
+   1. Improve Installation process, now default to New Installation
+   1. Add ComputerName to Admin
 
 ---
 
