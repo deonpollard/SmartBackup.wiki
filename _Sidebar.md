@@ -1,6 +1,6 @@
 ### Table of Contents
 [Home](Home) | [About](About) | [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html)
-##### :date: [Latest News](Latest-News)
+<!---  ##### :date: [Latest News](Latest-News) -->
 ##### :bookmark_tabs: [1. Installation Guide](Installation-Guide)
 ##### :bookmark_tabs: [2. Setup Guide](Setup-Guide)
 ##### :bookmark_tabs: [3. User Guide](User-Guide)
