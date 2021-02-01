@@ -3,6 +3,12 @@
 1. [Settings](#Settings) - optionally advanced users can alter runtime defaults
 
 ---
+## Visual to complete details for each Tenant
+
+[image](https://github.com/deonpollard/SmartBackup/blob/master/images/sbu02.png)
+
+
+---
 
 ## Tenants file
 The Tenants file is  mandatory and must be supplied.  Edit the SmartBackup.csv file to contain entries for every Smartsheet User(Tenant) you want to backup. Note column names must be spelled exactly as shown and are case-sensitive.  Ideally modify this file via the console ui.
