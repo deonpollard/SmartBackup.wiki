@@ -3,10 +3,10 @@
 1. [Settings](#Settings) - optionally advanced users can alter runtime defaults
 
 ---
-## Visual to complete details for each Tenant
 
-[image](https://github.com/deonpollard/SmartBackup/blob/master/images/sbu02.png)
+### Visual cheatsheet to complete details for each Tenant
 
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sbu02.png)](http://www.acuworkflow.com)
 
 ---
 
