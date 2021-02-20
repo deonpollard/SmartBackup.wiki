@@ -1,7 +1,22 @@
 # Release Notes
 
-## SmartBackup V3.1.0 (29 December 2020)
+## SmartBackup V3.2.0 (20 February 2021)
 ```Latest stable release```
+1. Include
+   1. Versions 3.1.1 and 3.1.2
+   1. Add configurable option to Backup to include/exclude SHARES and RULES
+1. Improvements
+   1. More secure API's using OAUTH2 with authorization headers
+   1. Refine way to do Installations, offering the following options:
+      - New Installation (for people installing for first time or want to complete refresh)
+      - Standard Upgrade (for people upgrading from lower release, yet existing Catalog and settings are retained)
+      - Special Upgrade  (reserved for future use to upgrade the in-flight catalog data)
+   1. Bug fixes and better way to deal when some of the services are not available
+
+---
+
+## SmartBackup V3.1.0 (29 December 2020)
+```Enhancements```
 1. Bug fixes
    1. Archive, correct counters when archive is set to delete
    1. Backups, Remove Ruleset and rules when creating a copy, one get a double notification, now optional parameter
