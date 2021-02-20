@@ -1,7 +1,7 @@
 ## Before you start
 Before installing SmartBackup, please check that you meet the minimum system requirements.
 ```diff
-+ Microsoft Windows 10
++ Microsoft Windows 10 or Microsoft Windows Server 2016 or later
 + Any leading Browser, which typically are:
   + Chrome-latest, 
   + Firefox-latest,
@@ -28,8 +28,10 @@ There are a number of ways to install SmartBackup. Choose the method that is bes
 Head to [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) and download the installer.
 
 #### 2. Run the installer
-Run the installer. Follow the prompts to install SmartBackup. You'll be asked for the following info:
+Run the installer. Follow the prompts to install SmartBackup. You'll be asked to choose between three installation options
  
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/test1.png)](http://www.acuworkflow.com)
+
  * Installation directory – this is where SmartBackup will be installed.
  * Full/Custom install – Always select full, unless you are upgrading/re-installing and want to preserve existing settings and the backup catalog
  * SmartBackup will start up in your browser once installation is complete.
