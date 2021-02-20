@@ -44,9 +44,6 @@ Run the installer. Follow the prompts to install SmartBackup. You'll be asked to
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/test2.png)](http://www.acuworkflow.com)
 
 
- * Installation directory – this is where SmartBackup will be installed.
- * Full/Custom install – Always select full, unless you are upgrading/re-installing and want to preserve existing settings and the backup catalog
- * SmartBackup will start up in your browser once installation is complete.
 > Users upgrading to next release or re-installing are advised to always perform Standard Upgrade installation and un-select Data files to preserve settings.
 
 > New Users or users that want a complete reset are advised to always perform a Full installation.
@@ -64,7 +61,7 @@ Please refer to the [Setup Guide](Setup-Guide)
 > The default installation will typically create a folder structure as follows
 
 ```diff
-+C:\smartbackup
++C:\SMARTBACKUP
 │   
 │   
 │
@@ -116,20 +113,3 @@ Note
 2. \export ~ root-subfolder where all exports are stored
 ```
 
-
----
-
-# Test Version available from Github
-A test version also available from GitHub
-
-Getting the EXE
-```sh
-1. click on GitHub Releases toolbar button, usually on left side of screen
-2. a screen similar to below will appear
-3. click on latest release for example sbu_r2.8 exe and it will be downloaded
-4. move to folder of your choice and execute
-
-```
-see the following diagram
-
-[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/vault04.png)](https://github.com/deonpollard/SmartBackup/releases)
