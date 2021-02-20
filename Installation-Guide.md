@@ -29,13 +29,25 @@ Head to [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) and download 
 
 #### 2. Run the installer
 Run the installer. Follow the prompts to install SmartBackup. You'll be asked to choose between three installation options
+``` ensure the data selection is uncheck if you want to preserve existing settings ```
  
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/test1.png)](http://www.acuworkflow.com)
+
+| Install option | Is this right for you? |
+| --- | --- |
+| New Installation | First time Users should always select this option. |
+| Standard Upgrade Installation | Existing Users should always select this option and want to preserve existing settings. |
+| Special Upgrade Installation | Existing Users should only select this option when advise to do so and want to preserve existing settings. |
+
+##### Standard Upgrade Installation
+
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/test2.png)](http://www.acuworkflow.com)
+
 
  * Installation directory – this is where SmartBackup will be installed.
  * Full/Custom install – Always select full, unless you are upgrading/re-installing and want to preserve existing settings and the backup catalog
  * SmartBackup will start up in your browser once installation is complete.
-> Users upgrading to next release or re-installing are advised to always perform Custom installation and un-select Data files to preserve settings.
+> Users upgrading to next release or re-installing are advised to always perform Standard Upgrade installation and un-select Data files to preserve settings.
 
 > New Users or users that want a complete reset are advised to always perform a Full installation.
 
