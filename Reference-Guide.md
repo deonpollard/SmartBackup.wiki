@@ -26,6 +26,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **ARCHIVE** |# Sheets Archived | None |﻿ Unlimited | Unlimited |
 | **EXPORT** |# Sheets Exported | 3 |﻿ 2,500 | Unlimited |
 | |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
+| **All** |# of Tenants | 1 |﻿ 5 | Unlimited |
 
 
 ### Features
