@@ -39,19 +39,27 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **BACKUP** |Automation Rules| No | Yes | Yes|
 | **BACKUP** |Shares| No | Yes | Yes|
 |  |  |  |  |  |
+| **ARCHIVE** |Data | Yes |﻿ Yes | Yes |
+| **ARCHIVE** |Formulas| No | No | No|
+| **ARCHIVE** |Formatting| No | No | No|
+| **ARCHIVE** |Attachments| No | No| No|
+| **ARCHIVE** |Cell-links | No | No | No|
+| **ARCHIVE** |Discussions & Comments| Yes | Yes | Yes|
+| **ARCHIVE** |Shared Filters| No | No | No|
+| **ARCHIVE** |Forms| No | No | No|
+| **ARCHIVE** |Automation Rules| No | No | No|
+| **ARCHIVE** |Shares| No | No | No |
+|  |  |  |  |  |
 | **EXPORT** |Data | Yes |﻿ Yes | Yes |
-| **EXPORT* |Formulas| Packing-Slip | Packing-Slip | Packing-Slip|
-| **BACKUP** |Formatting| Packing-Slip | Packing-Slip | Packing-Slip|
-| **BACKUP** |Attachments| Yes | Yes | Yes|
-| **BACKUP** |Cell-links | Packing-Slip | Packing-Slip | Packing-Slip|
-| **BACKUP** |Discussions & Comments| Yes | Yes | Yes|
-| **BACKUP** |Shared Filters| No | No | No|
-| **BACKUP** |Forms| No | No | No|
-| **BACKUP** |Automation Rules| No | No | No|
-| **BACKUP** |Shares| No | No | No |
-
-
-
+| **EXPORT** |Formulas| Packing-Slip | Packing-Slip | Packing-Slip|
+| **EXPORT** |Formatting| Packing-Slip | Packing-Slip | Packing-Slip|
+| **EXPORT** |Attachments| Yes | Yes | Yes|
+| **EXPORT** |Cell-links | Packing-Slip | Packing-Slip | Packing-Slip|
+| **EXPORT** |Discussions & Comments| Yes | Yes | Yes|
+| **EXPORT** |Shared Filters| No | No | No|
+| **EXPORT** |Forms| No | No | No|
+| **EXPORT** |Automation Rules| No | No | No|
+| **EXPORT** |Shares| No | No | No |
 
 
 ## Starter Edition
@@ -89,20 +97,20 @@ The scope of sheets changed within the ```5 day period (or period chosen)``` wil
 ## What is included for every backed up sheet?
 All sheets backed up will be an exact copy from the original barring the following: 
 
-| **Feature** | **Starter** | **Business** | **Enterprise** |
-| ------ | ------ | ------ | ------ |
-| attachments | No | Yes | Yes | 
-| cellLinks -- includes cross-sheet references | No | Yes | Yes |
-| data -- includes formatting | Yes | Yes | Yes |
-| discussions -- includes comments | Yes | Yes | Yes |
-| filters | No | Yes | Yes |
-| forms | No | Yes | Yes |
-| formats- | Yes | Yes | Yes |
-| formulas- | Yes | Yes | Yes |
-| ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | Yes | Yes |
-| rules -- includes notifications and workflow rules | No | Yes | Yes |
-| shares | No | Yes | Yes |
+| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ | ------ |
+| **BACKUP** |Data | Yes |﻿ Yes | Yes |
+| **BACKUP** |Formulas| Yes | Yes | Yes|
+| **BACKUP** |Formatting| Yes | Yes | Yes|
+| **BACKUP** |Attachments| No | Yes | Yes|
+| **BACKUP** |Cell-links | No | Yes | Yes|
+| **BACKUP** |Discussions & Comments| Yes | Yes | Yes|
+| **BACKUP** |Shared Filters| No | Yes | Yes|
+| **BACKUP** |Forms| No | Yes | Yes|
+| **BACKUP** |Automation Rules| No | Yes | Yes|
+| **BACKUP** |Shares| No | Yes | Yes|
 
+> Automation Rules and Shares is configurable to be backed-up or not
 > NOTE: Cell history is not backed-up. 
 
 ## What format is the backup sheet?
@@ -144,19 +152,18 @@ The scope of sheets older than the ```5 day period (or period chosen)``` will de
 ## What is included for every archive sheet?
 All sheets archive is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities and what is available in the Smartsheet API.  
 
-| **Feature** | **Starter** | **Business** | **Enterprise** |
-| ------ | ------ | ------ | ------ |
-| attachments |  | coming soon | coming soon | 
-| cellLinks -- includes cross-sheet references | | No | No |
-| data -- includes formatting | | Yes, no formatting | Yes, no formatting |
-| discussions -- includes comments |  | Yes | Yes |
-| filters |  | No| No |
-| forms |  | No | No |
-| formats- |  | No | No |
-| formulas- |  | No | No |
-| ruleRecipients -- includes notification recipients, must also include rules when using this attribute |  | No | No |
-| rules -- includes notifications and workflow rules | | No | No |
-| shares |  | No | No |
+| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ | ------ |
+| **ARCHIVE** |Data | Yes |﻿ Yes | Yes |
+| **ARCHIVE** |Formulas| No | No | No|
+| **ARCHIVE** |Formatting| No | No | No|
+| **ARCHIVE** |Attachments| No | No| No|
+| **ARCHIVE** |Cell-links | No | No | No|
+| **ARCHIVE** |Discussions & Comments| Yes | Yes | Yes|
+| **ARCHIVE** |Shared Filters| No | No | No|
+| **ARCHIVE** |Forms| No | No | No|
+| **ARCHIVE** |Automation Rules| No | No | No|
+| **ARCHIVE** |Shares| No | No | No |
 
 ## What format is the archive sheet?
 The archive sheet is an Excel XLSX file.  
@@ -201,20 +208,21 @@ User specified.
 ## What is included for every exported sheet?
 All sheets exported is different to the original format.  Mainly due to the fact that it is re-instantiated outside smartsheet environment as an Excel file.  Therefore most Smartsheet features cannot be archived, in part due to Excel incompatibilities.  However the exported copy contains more data than the archive copy. 
 
-| **Feature** | **Starter** | **Business** | **Enterprise** |
-| ------ | ------ | ------ | ------ |
-| attachments | Yes | Yes| Yes | 
-| cellLinks -- includes cross-sheet references | Partly | Partly | Partly |
-| data -- includes formatting | Yes, formatting specification | Yes, formatting specification | Yes, formatting specification |
-| discussions -- includes comments | Yes | Yes | Yes |
-| filters | No | No| No |
-| forms | No | No | No |
-| formats-(1)| Yes | Yes | Yes |
-| formulas-(1) | Yes | Yes | Yes |
-| ruleRecipients -- includes notification recipients, must also include rules when using this attribute | No | No | No |
-| rules -- includes notifications and workflow rules | No | No | No |
-| shares | No | No | No |
-> (1) Supplied in Packing Instructions, hence require some eyes-over when you want to use
+### Features
+| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ | ------ |
+
+| **EXPORT** |Data | Yes |﻿ Yes | Yes |
+| **EXPORT** |Formulas| Packing-Slip | Packing-Slip | Packing-Slip|
+| **EXPORT** |Formatting| Packing-Slip | Packing-Slip | Packing-Slip|
+| **EXPORT** |Attachments| Yes | Yes | Yes|
+| **EXPORT** |Cell-links | Packing-Slip | Packing-Slip | Packing-Slip|
+| **EXPORT** |Discussions & Comments| Yes | Yes | Yes|
+| **EXPORT** |Shared Filters| No | No | No|
+| **EXPORT** |Forms| No | No | No|
+| **EXPORT** |Automation Rules| No | No | No|
+| **EXPORT** |Shares| No | No | No |
+> (1) Supplied in Packing Instructions a .txt file included in the ZIP archive, hence require some eyes-over when you want to use it for Restore operations
 > Export include packing sheets that helps with the import process.
 
 ## What format is the export sheet?
@@ -237,7 +245,6 @@ When no parameters are supplied, **Export** scans the data\runtime.yml file to s
 > This is only introduce from V3.0.0 onwards
 > -i=all export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point 
 > -i=outline export only the Tree folder hierarchy 
-
 
 
 
