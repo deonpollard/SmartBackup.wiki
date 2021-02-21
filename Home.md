@@ -17,3 +17,9 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 1. [User Guide](User-Guide) - help you in using it
 1. [Reference Guide](Reference-Guide) - help you in understanding limits and specifications, for example what is included in a backup copy
 1. [Support Guide](Support-Guide) - typically not for users but administrators or advanced users - help you support it
+
+# SmartBackup Information Portal
+*click on image to go to information portal*
+
+[![N|Solid](images/hero-img.png)](https://deonpollard.github.io/SmartBackup/#)
+
