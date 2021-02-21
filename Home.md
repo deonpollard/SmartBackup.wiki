@@ -21,5 +21,5 @@ Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](
 # SmartBackup Information Portal
 *click on image to go to information portal*
 
-[![N|Solid](images/hero-img.png)](https://deonpollard.github.io/SmartBackup/#)
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/hero-img.png)](https://deonpollard.github.io/SmartBackup/#)
 
