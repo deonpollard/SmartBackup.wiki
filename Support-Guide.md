@@ -14,7 +14,7 @@
 
 
 #### Notes
-1. Existing Users are advised to choose ``**Standard Upgrade Installation**`` and un-select the Data checkbox to ensure existing Catalog entries are retained.
+1. Existing Users are advised to choose ``Standard Upgrade Installation`` and un-select the Data checkbox to ensure existing Catalog entries are retained.
 
 ---
 
