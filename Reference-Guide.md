@@ -27,17 +27,17 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 
 ### Features
 | **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
-| ------ | ------ | ------ | ------ | ------ |
+| :-: | :-- | :-: | :-: | :-: |
 | **BACKUP** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
 | **BACKUP** |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Formatting| Yes | Yes | Yes|
-| **BACKUP** |Attachments| No | Yes | Yes|
-| **BACKUP** |Cell-links | No | Yes | Yes|
-| **BACKUP** |Discussions & Comments| Yes | Yes | Yes|
-| **BACKUP** |Shared Filters| No | Yes | Yes|
-| **BACKUP** |Forms| No | Yes | Yes|
-| **BACKUP** |Automation Rules| No | Yes | Yes|
-| **BACKUP** |Shares| No | Yes | Yes|
+| **BACKUP** |Formatting| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Attachments| :x: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Cell-links | :x: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Shared Filters| :x: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Forms| :x: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Automation Rules| :x: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Shares| :x: |:heavy_check_mark:| :heavy_check_mark:|
 |  |  |  |  |  |
 | **ARCHIVE** |Data | Yes |﻿ Yes | Yes |
 | **ARCHIVE** |Formulas| No | No | No|
