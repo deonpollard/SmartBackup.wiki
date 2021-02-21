@@ -11,10 +11,9 @@
 Since its first release **SmartBackup** is positioned as one of the leading backup solutions for Smartsheet. There are different editions of the product, depending on your needs, with differing capabilities as outlined further in this Reference Guide.
 > **SmartBackup** is offered in three Editions, one free and two commercial editions to accommodate the unique feature and price requirements of organizations and individuals.
  
-> **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
-> **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.
-
-> **Starter Edition** is the free edition that includes most capabilities to help you get started.
+:one: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
+:two: **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.<br />
+:three: **Starter Edition** is the free edition that includes most capabilities to help you get started.
 
 ## Feature Comparison Summary
 
@@ -24,8 +23,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | :-: | :-- | :-: | :-: | :-: |
 | **BACKUP** |# Sheets Backed-Up | 3 |﻿ 2,500 | Unlimited |
 | **ARCHIVE** |# Sheets Archived | None |﻿ Unlimited | Unlimited |
-| **EXPORT** |# Sheets Exported | 3 |﻿ 2,500 | Unlimited |
-| |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
+| **EXPORT** |# Sheets Exported <br /> # Attachments Exported per Sheet| 3 <br /> 3 |﻿ 2,500 <br /> 10 | Unlimited <br />|
 | **All** |# of Tenants | 1 |﻿ 5 | Unlimited |
 
 
