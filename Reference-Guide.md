@@ -16,19 +16,29 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 
 ## Feature Comparison
 
-| **Feature** | **Starter** | **Business** | **Enterprise** |
-| ------ | ------ | ------ | ------ |
-|# Sheets Backed-Up |3 |﻿Unlimited | Unlimited |
-|Attachments| No | Yes | Yes|
-|Data & Formatting| Yes | Yes | Yes|
-|Discussions & Comments| Yes | Yes | Yes|
-|Shared Filters| No | Yes | Yes|
-|Forms| No | Yes | Yes|
-|Formulas| Yes | Yes | Yes|
-|Automation Rules| No | Yes | Yes|
-|Shares| No | Yes | Yes|
-|Cell Links| No | Yes | Yes|
+### Limits
+| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ | ------ |
+| **BACKUP** |# Sheets Backed-Up | 3 |﻿ 2,500 | Unlimited |
+| **ARCHIVE** |# Sheets Archived | None |﻿ Unlimited | Unlimited |
+| **EXPORT** |# Sheets Exported | 3 |﻿ Unlimited | Unlimited |
+| **EXPORT** |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
 
+data,attachments,cellLinks,discussions,filters,forms,ruleRecipients
+
+| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| ------ | ------ | ------ | ------ | ------ |
+| **BACKUP** |Data | Yes |﻿ Yes | Yes |
+| **BACKUP** |Formulas| Yes | Yes | Yes|
+| **BACKUP** |Formatting| Yes | Yes | Yes|
+| **BACKUP** |Attachments| No | Yes | Yes|
+| **BACKUP** |Cell-links | No | Yes | Yes|
+| **BACKUP** |Discussions & Comments| Yes | Yes | Yes|
+| **BACKUP** |Shared Filters| No | Yes | Yes|
+| **BACKUP** |Forms| No | Yes | Yes|
+| **BACKUP** |Automation Rules| No | Yes | Yes|
+| **BACKUP** |Shares| No | Yes | Yes|
+| **BACKUP** |Cell Links| No | Yes | Yes|
 
 ## Starter Edition
 You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
