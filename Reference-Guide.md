@@ -24,7 +24,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **EXPORT** |# Sheets Exported | 3 |﻿ Unlimited | Unlimited |
 | **EXPORT** |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
 
-data,attachments,cellLinks,discussions,filters,forms,ruleRecipients
+
 
 | **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ | ------ |
@@ -39,7 +39,8 @@ data,attachments,cellLinks,discussions,filters,forms,ruleRecipients
 | **BACKUP** |Automation Rules| No | Yes | Yes|
 | **BACKUP** |Shares| No | Yes | Yes|
 | **BACKUP** |Cell Links| No | Yes | Yes|
-
+| ------ | ------ | ------ | ------ | ------ |
+| **EXPORT** |Data| Yes | Yes | Yes|
 ## Starter Edition
 You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
 
