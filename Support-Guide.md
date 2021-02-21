@@ -1,7 +1,7 @@
 # Release Notes
 
 ## SmartBackup V3.2.0 (20 February 2021)
-```Latest stable release```
+```Latest stable release.  Include interim releases V3.1.1 of 8 Jan 2021 and V3.1.2 of 27 Jan 2021```
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
 | :-: | :-- | :-- |:-: |
