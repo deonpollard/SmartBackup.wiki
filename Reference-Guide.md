@@ -28,8 +28,8 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 ### Features
 | **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ | ------ |
-| **BACKUP** |Data | Yes |﻿ Yes | Yes |
-| **BACKUP** |Formulas| Yes | Yes | Yes|
+| **BACKUP** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
+| **BACKUP** |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
 | **BACKUP** |Formatting| Yes | Yes | Yes|
 | **BACKUP** |Attachments| No | Yes | Yes|
 | **BACKUP** |Cell-links | No | Yes | Yes|
