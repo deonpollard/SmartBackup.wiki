@@ -1,18 +1,19 @@
 # Release Notes
 
 ## SmartBackup V3.2.0 (20 February 2021)
-```Latest stable release.  Include interim releases V3.1.1 of 8 Jan 2021 and V3.1.2 of 27 Jan 2021```
+```Latest stable release.  Include interim releases V3.1.1 of 8 Jan and V3.1.2 of 27 Jan 2021```
+
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
 | :-: | :-- | :-- |:-: |
-| **BACKUP** |Add Shares Policy | When backing up a Sheet you can set account wide policy to include/exclude Shares for the backed up sheet.  To configure click on Settings, Config and turn Shares in Backup On or Off |:new: |﻿
-| **BACKUP** |Add Rules Policy | When backing up a Sheet you can set account wide policy to include/exclude Rules/Rulesets for the backed up sheet.  To configure click on Settings, Config and turn Rules in Backup On or Off | Refine from V3.0.0|﻿
-| **Administration** |More secure API's | More secure API's using OAUTH2 with authorization headers ||﻿
+| **Backup** |Add Shares Policy | When backing up a Sheet you can set account wide policy to include/exclude Shares for the backed up sheet.  To configure click on Settings, Config and turn Shares in Backup On or Off |:new: |﻿
+| **Backup** |Add Rules Policy | When backing up a Sheet you can set account wide policy to include/exclude Rules/Rulesets for the backed up sheet.  To configure click on Settings, Config and turn Rules in Backup On or Off | Refine from V3.0.0|﻿
+| **Administration** |More secure API's | More secure API's using OAUTH2 with authorization headers for non SmartSheet services ||﻿
 | **All** |Bug fixes and improvements | Better more graceful ways to deal when some of the services are not available <br /> Improving License Administration <br /> Dealing with SMTP errors when site does not allow outbound smtp traffic||﻿
-| **Installation** |Improving Installation| Refine way to do Installations, offering the following options <br /> New Installation (for people installing for first time or want to complete refresh) <br /> Standard Upgrade (for people upgrading from lower release, yet existing Catalog and settings are retained) <br /> Special Upgrade  (reserved for future use to upgrade the in-flight catalog data) | :cool:|
-
+| **Installation** |Improving Installation| Refine way to do Installations, offering the following options <br /> New Installation (for people installing for first time or want to complete refresh) <br /> `Standard Upgrade` (for people upgrading from lower release, yet existing Catalog and settings are retained) <br /> Special Upgrade  (reserved for future use to upgrade the in-flight catalog data) | :cool:|
 
 ---
+
 
 ## SmartBackup V3.1.0 (29 December 2020)
 ```Enhancements```
