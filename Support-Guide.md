@@ -5,17 +5,14 @@
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
 | :-: | :-- | :-- |:-: |
-| **BACKUP** |Shares | When backing up a Sheet you can set account wide policy to include/exclude Shares for the backed up sheet. |:new: |﻿
-
-   1. Versions 3.1.1 and 3.1.2
-   1. Add configurable option to Backup to include/exclude SHARES and RULES
-1. Improvements
-   1. More secure API's using OAUTH2 with authorization headers
-   1. Refine way to do Installations, offering the following options:
+| **BACKUP** |Shares | When backing up a Sheet you can set account wide policy to include/exclude Shares for the backed up sheet.  To configure click on Settings, Config and turn Shares in Backup On or Off |:new: |﻿
+| **BACKUP** |Rules | When backing up a Sheet you can set account wide policy to include/exclude Rules/Rulesets for the backed up sheet.  To configure click on Settings, Config and turn Rules in Backup On or Off |:up: |﻿
+| **All** |More secure API's | More secure API's using OAUTH2 with authorization headers |:up: |﻿
+| **Installation** |Improving Intstallation| Refine way to do Installations, offering the following options:
       - New Installation (for people installing for first time or want to complete refresh)
       - Standard Upgrade (for people upgrading from lower release, yet existing Catalog and settings are retained)
-      - Special Upgrade  (reserved for future use to upgrade the in-flight catalog data)
-   1. Bug fixes and better way to deal when some of the services are not available
+      - Special Upgrade  (reserved for future use to upgrade the in-flight catalog data) |:new: |﻿
+| **All** |Bug fixes| Bug fixes and better way to deal when some of the services are not available |:up: |﻿
 
 ---
 
