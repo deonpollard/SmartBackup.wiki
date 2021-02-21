@@ -13,6 +13,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
  
 > **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
 > **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.
+
 > **Starter Edition** is the free edition that includes most capabilities to help you get started.
 
 ## Feature Comparison Summary
@@ -24,7 +25,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **BACKUP** |# Sheets Backed-Up | 3 |﻿ 2,500 | Unlimited |
 | **ARCHIVE** |# Sheets Archived | None |﻿ Unlimited | Unlimited |
 | **EXPORT** |# Sheets Exported | 3 |﻿ 2,500 | Unlimited |
-| **EXPORT** |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
+| |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
 
 
 ### Features
