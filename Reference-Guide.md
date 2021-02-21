@@ -11,7 +11,7 @@
 Since its first release **SmartBackup** is positioned as one of the leading backup solutions for Smartsheet. There are different editions of the product, depending on your needs, with differing capabilities as outlined further in this Reference Guide.
 > **SmartBackup** is offered in three Editions, one free and two commercial editions to accommodate the unique feature and price requirements of organizations and individuals.
  
-:one: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
+:1: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility. ,br />
 :two: **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.<br />
 :three: **Starter Edition** is the free edition that includes most capabilities to help you get started.
 
