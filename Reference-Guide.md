@@ -11,57 +11,72 @@
 Since its first release **SmartBackup** is positioned as one of the leading backup solutions for Smartsheet. There are different editions of the product, depending on your needs, with differing capabilities as outlined further in this Reference Guide.
 > **SmartBackup** is offered in three Editions, one free and two commercial editions to accommodate the unique feature and price requirements of organizations and individuals.
  
-:1: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility. ,br />
+:one: **Starter Edition** is the free edition that includes most capabilities to help you get started.<br />
 :two: **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.<br />
-:three: **Starter Edition** is the free edition that includes most capabilities to help you get started.
+:three: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility. <br />
+
+> The SmartBackup Platform primarily consist of the following components:
+```
+Backup:
+Make an exact copy, preserving your formats, links, rules, attachments, a feature not available from standard SmartSheet backups.
+```
+```
+Archive
+Drain your Backup Pool automatically to a file-store residing outside SmartSheet.
+```
+```
+Export
+On-demand or scheduled securing of all or individual sheets to a file-store residing outside SmartSheet. 
+```
 
 ## Feature Comparison Summary
 
+
 ### Limits and restrictions
 
-| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
 | :-: | :-- | :-: | :-: | :-: |
-| **BACKUP** |# Sheets Backed-Up | 3 |﻿ 2,500 | Unlimited |
-| **ARCHIVE** |# Sheets Archived | None |﻿ Unlimited | Unlimited |
-| **EXPORT** |# Sheets Exported <br /> # Attachments Exported per Sheet| 3 <br /> 3 |﻿ 2,500 <br /> 10 | Unlimited <br />|
+| [Backup](#Backup) |# Sheets Backed-Up | 3 |﻿ 2,500 | Unlimited |
+| [Archive](#Archive) |# Sheets Archived | None |﻿ Unlimited | Unlimited |
+| [Export](#Export) |# Sheets Exported <br /> # Attachments Exported per Sheet| 3 <br /> 3 |﻿ 2,500 <br /> 10 | Unlimited <br /> Unlimited|
 | **All** |# of Tenants | 1 |﻿ 5 | Unlimited |
 
 
 ### Features
-| **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
+| **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
 | :-- | :-- | :-: | :-: | :-: |
-| **BACKUP** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-| **BACKUP** |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Formatting| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Attachments| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Cell-links | :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Shared Filters| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Forms| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Automation Rules| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Shares| :x: |:heavy_check_mark:| :heavy_check_mark:|
+| [Backup](#Backup) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
+| |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Formatting| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| |Attachments| :x: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Cell-links | :x: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Shared Filters| :x: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Forms| :x: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Automation Rules| :x: | :heavy_check_mark: :on: | :heavy_check_mark: :on:|
+|  |Shares| :x: |:heavy_check_mark: :on: | :heavy_check_mark: :on:|
 |  |  |  |  |  |
-| **ARCHIVE** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-| **ARCHIVE** |Formulas| :x: | :x: |:x:|
-| **ARCHIVE** |Formatting| :x: | :x: | :x:|
-| **ARCHIVE** |Attachments| :x: | :x:| :x:|
-| **ARCHIVE** |Cell-links | :x: | :x: | :x:|
-| **ARCHIVE** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **ARCHIVE** |Shared Filters| :x: | :x: | :x:|
-| **ARCHIVE** |Forms| :x: | :x: | :x:|
-| **ARCHIVE** |Automation Rules| :x: | :x: | :x:|
-| **ARCHIVE** |Shares| :x: | :x: | :x: |
+| [Archive](#Archive |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
+|  |Formulas| :x: | :x: |:x:|
+|  |Formatting| :x: | :x: | :x:|
+|  |Attachments| :x: | :x:| :x:|
+|  |Cell-links | :x: | :x: | :x:|
+|  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Shared Filters| :x: | :x: | :x:|
+|  |Forms| :x: | :x: | :x:|
+|  |Automation Rules| :x: | :x: | :x:|
+|  |Shares| :x: | :x: | :x: |
 |  |  |  |  |  |
-| **EXPORT** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-| **EXPORT** |Formulas| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
-| **EXPORT** |Formatting| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
-| **EXPORT** |Attachments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **EXPORT** |Cell-links | :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
-| **EXPORT** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **EXPORT** |Shared Filters| :x: | :x: | :x:|
-| **EXPORT** |Forms| :x: | :x: | :x:|
-| **EXPORT** |Automation Rules| :x: | :x: | :x:|
-| **EXPORT** |Shares| :x: | :x: | :x: |
+| [Export](#Export) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
+|  |Formulas| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
+|  |Formatting| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
+|  |Attachments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Cell-links | :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
+|  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+|  |Shared Filters| :x: | :x: | :x:|
+|  |Forms| :x: | :x: | :x:|
+|  |Automation Rules| :x: | :x: | :x:|
+|  |Shares| :x: | :x: | :x: |
 :heavy_plus_sign: Included as part of a Packing-Slip.txt file
 
 ## Starter Edition
