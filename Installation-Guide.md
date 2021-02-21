@@ -9,7 +9,7 @@ Before installing SmartBackup, please check that you meet the minimum system req
   + IE-11+, 
   + Safari 9+,
   + IOS-9+, Android-4.4+
-- Note: we do not support installing SmartBackup as a production system on OS X or Linux 
+- Note: we do not currently support installing SmartBackup as a production system on OS X or Linux natively
 ```
 
 If you're planning to run SmartBackup in a virtualized environment contact [acuWorkflow](https://www.acuworkflow.com) for additional guidance.
