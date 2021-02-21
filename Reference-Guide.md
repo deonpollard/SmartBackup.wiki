@@ -14,7 +14,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 > **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility.
 > **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.
 
-## Feature Comparison
+## Feature Comparison Summary
 
 ### Limits
 | **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
@@ -25,7 +25,7 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **EXPORT** |# Attachments Exported per Sheet | 3 |﻿ 10 | Unlimited |
 
 
-
+### Features
 | **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ | ------ |
 | **BACKUP** |Data | Yes |﻿ Yes | Yes |
@@ -38,9 +38,22 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **BACKUP** |Forms| No | Yes | Yes|
 | **BACKUP** |Automation Rules| No | Yes | Yes|
 | **BACKUP** |Shares| No | Yes | Yes|
-| **BACKUP** |Cell Links| No | Yes | Yes|
-| ------ | ------ | ------ | ------ | ------ |
-| **EXPORT** |Data| Yes | Yes | Yes|
+|  |  |  |  |  |
+| **EXPORT** |Data | Yes |﻿ Yes | Yes |
+| **EXPORT* |Formulas| Packing-Slip | Packing-Slip | Packing-Slip|
+| **BACKUP** |Formatting| Packing-Slip | Packing-Slip | Packing-Slip|
+| **BACKUP** |Attachments| Yes | Yes | Yes|
+| **BACKUP** |Cell-links | Packing-Slip | Packing-Slip | Packing-Slip|
+| **BACKUP** |Discussions & Comments| Yes | Yes | Yes|
+| **BACKUP** |Shared Filters| No | No | No|
+| **BACKUP** |Forms| No | No | No|
+| **BACKUP** |Automation Rules| No | No | No|
+| **BACKUP** |Shares| No | No | No |
+
+
+
+
+
 ## Starter Edition
 You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
 
