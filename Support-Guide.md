@@ -2,7 +2,8 @@
 
 ## SmartBackup V3.2.0 (20 February 2021)
 ```Latest stable release```
-1. Include
+### Feature Updates
+
    1. Versions 3.1.1 and 3.1.2
    1. Add configurable option to Backup to include/exclude SHARES and RULES
 1. Improvements
