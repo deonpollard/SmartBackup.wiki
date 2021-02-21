@@ -40,27 +40,27 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 | **BACKUP** |Shares| :x: |:heavy_check_mark:| :heavy_check_mark:|
 |  |  |  |  |  |
 | **ARCHIVE** |Data | Yes |﻿ Yes | Yes |
-| **ARCHIVE** |Formulas| No | No | No|
-| **ARCHIVE** |Formatting| No | No | No|
-| **ARCHIVE** |Attachments| No | No| No|
-| **ARCHIVE** |Cell-links | No | No | No|
+| **ARCHIVE** |Formulas| :x: | :x: |:x:|
+| **ARCHIVE** |Formatting| :x: | :x: | :x:|
+| **ARCHIVE** |Attachments| :x: | :x:| :x:|
+| **ARCHIVE** |Cell-links | :x: | :x: | :x:|
 | **ARCHIVE** |Discussions & Comments| Yes | Yes | Yes|
-| **ARCHIVE** |Shared Filters| No | No | No|
-| **ARCHIVE** |Forms| No | No | No|
-| **ARCHIVE** |Automation Rules| No | No | No|
-| **ARCHIVE** |Shares| No | No | No |
+| **ARCHIVE** |Shared Filters| :x: | :x: | :x:|
+| **ARCHIVE** |Forms| :x: | :x: | :x:|
+| **ARCHIVE** |Automation Rules| :x: | :x: | :x:|
+| **ARCHIVE** |Shares| :x: | :x: | :x: |
 |  |  |  |  |  |
-| **EXPORT** |Data | Yes |﻿ Yes | Yes |
-| **EXPORT** |Formulas| Packing-Slip | Packing-Slip | Packing-Slip|
-| **EXPORT** |Formatting| Packing-Slip | Packing-Slip | Packing-Slip|
-| **EXPORT** |Attachments| Yes | Yes | Yes|
-| **EXPORT** |Cell-links | Packing-Slip | Packing-Slip | Packing-Slip|
-| **EXPORT** |Discussions & Comments| Yes | Yes | Yes|
-| **EXPORT** |Shared Filters| No | No | No|
-| **EXPORT** |Forms| No | No | No|
-| **EXPORT** |Automation Rules| No | No | No|
-| **EXPORT** |Shares| No | No | No |
-
+| **EXPORT** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
+| **EXPORT** |Formulas| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
+| **EXPORT** |Formatting| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
+| **EXPORT** |Attachments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| **EXPORT** |Cell-links | :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
+| **EXPORT** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
+| **EXPORT** |Shared Filters| :x: | :x: | :x:|
+| **EXPORT** |Forms| :x: | :x: | :x:|
+| **EXPORT** |Automation Rules| :x: | :x: | :x:|
+| **EXPORT** |Shares| :x: | :x: | :x: |
+:heavy_plus_sign: Included as part of a Packing-Slip.txt file
 
 ## Starter Edition
 You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
