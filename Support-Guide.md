@@ -8,13 +8,9 @@
 | **BACKUP** |Add Shares Policy | When backing up a Sheet you can set account wide policy to include/exclude Shares for the backed up sheet.  To configure click on Settings, Config and turn Shares in Backup On or Off |:new: |﻿
 | **BACKUP** |Add Rules Policy | When backing up a Sheet you can set account wide policy to include/exclude Rules/Rulesets for the backed up sheet.  To configure click on Settings, Config and turn Rules in Backup On or Off | Refine from V3.0.0|﻿
 | **Administration** |More secure API's | More secure API's using OAUTH2 with authorization headers ||﻿
-| **All** |Bug fixes| Bug fixes and improvements <br /> Better more graceful ways to deal when some of the services are not available <br /> Improving the License Administration <br /> Dealing with SMTP errors when site does not allow outbound smtp traffic||﻿
-| **Installation** |Improving Installation| Refine way to do Installations, offering the following options: | :cool:|
+| **All** |Bug fixes and improvements | Better more graceful ways to deal when some of the services are not available <br /> Improving License Administration <br /> Dealing with SMTP errors when site does not allow outbound smtp traffic||﻿
+| **Installation** |Improving Installation| Refine way to do Installations, offering the following options <br /> New Installation (for people installing for first time or want to complete refresh) <br /> Standard Upgrade (for people upgrading from lower release, yet existing Catalog and settings are retained) <br /> Special Upgrade  (reserved for future use to upgrade the in-flight catalog data) | :cool:|
 
-#### Installation Options
-      - New Installation (for people installing for first time or want to complete refresh)
-      - Standard Upgrade (for people upgrading from lower release, yet existing Catalog and settings are retained)
-      - Special Upgrade  (reserved for future use to upgrade the in-flight catalog data)
 
 ---
 
