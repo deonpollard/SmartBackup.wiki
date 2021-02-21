@@ -15,7 +15,18 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 :two: **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.<br />
 :three: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility. <br />
 
-> The SmartBackup Platform primarily consist of the following components:
+#### Starter Edition
+> You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
+
+#### Business Edition
+> You can purchase this directly from [acuworkflow](https://www.acuworkflow.com). This version is packed with features and should cater for most of the situations you encounter.
+
+#### Enterprise Edition
+> You can only get the Enterprise Edition through volume licensing agreements. Please contact [acuworkflow](https://www.acuworkflow.com).
+
+### SmartBackup Platform
+
+*The SmartBackup Platform primarily consist of the following components:*
 ```
 Backup:
 Make an exact copy, preserving your formats, links, rules, attachments, a feature not available from standard SmartSheet backups.
@@ -56,7 +67,7 @@ On-demand or scheduled securing of all or individual sheets to a file-store resi
 |  |Automation Rules| :x: | :heavy_check_mark: :on: | :heavy_check_mark: :on:|
 |  |Shares| :x: |:heavy_check_mark: :on: | :heavy_check_mark: :on:|
 |  |  |  |  |  |
-| [Archive](#Archive |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
+| [Archive](#Archive) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
 |  |Formulas| :x: | :x: |:x:|
 |  |Formatting| :x: | :x: | :x:|
 |  |Attachments| :x: | :x:| :x:|
@@ -77,16 +88,11 @@ On-demand or scheduled securing of all or individual sheets to a file-store resi
 |  |Forms| :x: | :x: | :x:|
 |  |Automation Rules| :x: | :x: | :x:|
 |  |Shares| :x: | :x: | :x: |
+
+:on: Configurable
 :heavy_plus_sign: Included as part of a Packing-Slip.txt file
 
-## Starter Edition
-You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
 
-## Business Edition
-You can purchase this directly from [acuworkflow](https://www.acuworkflow.com). This version is packed with features and should cater for most of the situations you encounter.
-
-## Enterprise Edition
-You can only get the Enterprise Edition through volume licensing agreements. Please contact [acuworkflow](https://www.acuworkflow.com).
 
 ### Features
 1. Backup/Archiving/Export can run Headless(no UI), therefore easy to integrate and automate within existing Enterprise processes.
@@ -95,6 +101,8 @@ You can only get the Enterprise Edition through volume licensing agreements. Ple
 1. Enterprises can use some of their standard tooling; e.g. standard schedulers, monitoring systems, automation scripting etc. to manage Smartbackup
 
 ---
+
+
 
 # Backup
 > Backup refers to the copying of a Smartsheet **sheet** from your Home/Workspace/Folder to a designated Workspace within Smartsheet called the **Vault** so that it may be used to restore the original after a data loss event.
