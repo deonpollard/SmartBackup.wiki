@@ -6,9 +6,11 @@
 | **Component** | **Feature** | **Description** |**Notes** |
 | :-: | :-- | :-- |:-: |
 | **BACKUP** |Add Shares Policy | When backing up a Sheet you can set account wide policy to include/exclude Shares for the backed up sheet.  To configure click on Settings, Config and turn Shares in Backup On or Off |:new: |﻿
-| **BACKUP** |Add Rules Policy | When backing up a Sheet you can set account wide policy to include/exclude Rules/Rulesets for the backed up sheet.  To configure click on Settings, Config and turn Rules in Backup On or Off | |﻿
+| **BACKUP** |Add Rules Policy | When backing up a Sheet you can set account wide policy to include/exclude Rules/Rulesets for the backed up sheet.  To configure click on Settings, Config and turn Rules in Backup On or Off | Rework from V3.0.0|﻿
 | **All** |More secure API's | More secure API's using OAUTH2 with authorization headers ||﻿
-| **All** |Bug fixes| Bug fixes and better way to deal when some of the services are not available ||﻿
+| **All** |Bug fixes| Bug fixes and improvements ||﻿
+|  || Better more graceful ways to deal when some of the services are not available ||﻿
+|  || SMTP Error ||﻿
 | **Installation** |Improving Installation| Refine way to do Installations, offering the following options: ||
 
 #### Installation Options
