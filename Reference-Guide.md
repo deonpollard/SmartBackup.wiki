@@ -54,9 +54,15 @@ On-demand or scheduled securing of all or individual sheets to
 | [Archive](#Archive) |# Sheets Archived | None |﻿ Unlimited | Unlimited |
 | [Export](#Export) |# Sheets Exported <br /> # Attachments Exported per Sheet| 3 <br /> 3 |﻿ 2,500 <br /> 10 | Unlimited <br /> Unlimited|
 | **All** |# of Tenants | 1 |﻿ 5 | Unlimited |
+
+### Premier Operations
+| **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
+| :-: | :-- | :-: | :-: | :-: |
 | **All** |Once off setup of Users | Manual |﻿ Manual | Manual but automatic provisioning coming soon, it is already available for Export in beta.  Essential when having a number of users otherwise one has to manually source and administrate User API tokens|
-| Scope| Backup| Sheets |﻿ Sheets | Sheets, coming soon Reports and Dashboards|
-| Scope| Backup| Sheets |﻿ Sheets | Sheets, coming soon Reports and Dashboards|
+| **Backup** |Once off setup of User Vaults | Manual |﻿ Manual | Automatic provisioning planned 2Q'2021 |
+| | Can backup?| Sheets |﻿ Sheets | Sheets - coming soon Reports and Dashboards|
+| | Can Archive? | Sheets |﻿ Sheets | Sheets  - Reports, Dashboards planned 2Q'2021|
+| | Can Export? | Sheets, Reports |﻿ Sheets, Reports | Sheets, Reports - Dashboards planned 2Q'2021|
 
 ### Features
 | **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
@@ -99,7 +105,7 @@ On-demand or scheduled securing of all or individual sheets to
 
 
 
-### Features
+### Headlines
 1. Backup/Archiving/Export can run Headless(no UI), therefore easy to integrate and automate within existing Enterprise processes.
 1. Allow Enterprise automation amongst others with PowerShell scripting, a favorite with Enterprise Administrators
 1. Can configure Bulk export from Smartsheet for in-process analytics
