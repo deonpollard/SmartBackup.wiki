@@ -29,15 +29,18 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 *The SmartBackup Platform primarily consist of the following components:*
 ```
 Backup:
-Make an exact copy, preserving your formats, links, rules, attachments, a feature not available from standard SmartSheet backups.
+Make an exact copy, preserving your formats, links, rules, attachments, 
+a feature not available from standard SmartSheet backups.
 ```
 ```
 Archive
-Drain your Backup Pool automatically to a file-store residing outside SmartSheet.
+Drain your Backup Pool automatically to a file-store residing 
+outside SmartSheet.
 ```
 ```
 Export
-On-demand or scheduled securing of all or individual sheets to a file-store residing outside SmartSheet. 
+On-demand or scheduled securing of all or individual sheets to
+ a file-store residing outside SmartSheet. Ideal for DRP.
 ```
 
 ## Feature Comparison Summary
@@ -51,7 +54,9 @@ On-demand or scheduled securing of all or individual sheets to a file-store resi
 | [Archive](#Archive) |# Sheets Archived | None |﻿ Unlimited | Unlimited |
 | [Export](#Export) |# Sheets Exported <br /> # Attachments Exported per Sheet| 3 <br /> 3 |﻿ 2,500 <br /> 10 | Unlimited <br /> Unlimited|
 | **All** |# of Tenants | 1 |﻿ 5 | Unlimited |
-
+| **All** |Once off setup of Users | Manual |﻿ Manual | Manual but automatic provisioning coming soon, it is already available for Export in beta.  Essential when having a number of users otherwise one has to manually source and administrate User API tokens|
+| Scope| Backup| Sheets |﻿ Sheets | Sheets, coming soon Reports and Dashboards|
+| Scope| Backup| Sheets |﻿ Sheets | Sheets, coming soon Reports and Dashboards|
 
 ### Features
 | **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
