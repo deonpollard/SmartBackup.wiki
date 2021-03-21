@@ -9,6 +9,17 @@
 | **EXPORT** | SYSADMIN token capability | No more specifying for each user a api token and manually collect and define user details. In sysadmin mode only the single superuser token is required to have access to all users. To configure click on Settings, then Config and turn sysadmin in Export ``On`` or ``Off`` |:new: |﻿
 | **EXPORT** | Queue parallel capability | Optional to use but when applied allow Exports to happen in paralel.  Each User or group of users can be associated with a Queue name. By using the ``-q=,<queue-name>`` a particular run will only process that queue. | :new: |﻿
 | **EXPORT** | Incremental Export | Though incremental available for Backup this feature now also available for Export | :new: |﻿
+| **EXPORT** | Specific request | Previously the list of specific Sheets or Reports was specified via a YML file with limitations.  Now converted to a database table with access via Console so that users can easily add specific entries. | improvement |﻿
+
+#### Notes
+1. Users can now export:
+   - All export everything
+   - Outline export only the folder structures
+   - Specific export only specific sheets and reports
+   - Incremental export only sheets/reports that was changed during x period
+1. All of the above available through neat menu in Console or codlin parameters
+
+---
 
 ## SmartBackup V3.2.0 (20 February 2021)
 ```Latest stable release.  Include interim releases V3.1.1 of 8 Jan and V3.1.2 of 27 Jan 2021```
