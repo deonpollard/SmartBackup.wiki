@@ -10,6 +10,7 @@
 | **EXPORT** | Queue parallel capability | Optional to use but when applied allow Exports to happen in paralel.  Each User or group of users can be associated with a Queue name. By using the ``-q=,<queue-name>`` a particular run will only process that queue. | :new: |﻿
 | **EXPORT** | Incremental Export | Though incremental available for Backup this feature now also available for Export | :new: |﻿
 | **EXPORT** | Specific request | Previously the list of specific Sheets or Reports was specified via a YML file with limitations.  Now converted to a database table with access via Console so that users can easily add specific entries. | improvement |﻿
+| **CONSOLE** | Range of improvements | Cleanup of the UI with Member directory and Specific requests enhancements | improvement |﻿
 
 #### Notes
 1. Users can now export:
