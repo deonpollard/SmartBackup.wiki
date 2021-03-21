@@ -1,5 +1,15 @@
 # Release Notes
 
+## SmartBackup V3.3.0 beta (22 March 2021)
+```BETA release.  Include interim releases V3.2.1 - V3.2.6```
+
+### Feature Updates
+| **Component** | **Feature** | **Description** |**Notes** |
+| :-: | :-- | :-- |:-: |
+| **EXPORT** | SYSADMIN token capability | No more specifying for each user a api token and manually collect and define user details. In sysadmin mode only the single superuser token is required to have access to all users. To configure click on Settings, then Config and turn sysadmin in Export ``On`` or ``Off`` |:new: |﻿
+| **EXPORT** | Queue parallel capability | Optional to use but when applied allow Exports to happen in paralel.  Each User or group of users can be associated with a Queue name. By using the ``-q=,<queue-name>`` a particular run will only process that queue. | :new: |﻿
+| **EXPORT** | Incremental Export | Though incremental available for Backup this feature now also available for Export | :new: |﻿
+
 ## SmartBackup V3.2.0 (20 February 2021)
 ```Latest stable release.  Include interim releases V3.1.1 of 8 Jan and V3.1.2 of 27 Jan 2021```
 
