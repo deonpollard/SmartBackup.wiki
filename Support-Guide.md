@@ -1,7 +1,8 @@
 # Release Notes
 
 ## SmartBackup V3.3.0 beta (22 March 2021)
-```BETA release.  Include interim releases V3.2.1 - V3.2.6```
+```BETA release.  Include minor update releases V3.2.1 - V3.2.6```
+```Aim is to release a production public release after beta testing completed within next 2-3 weeks```
 
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
