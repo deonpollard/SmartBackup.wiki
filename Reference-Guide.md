@@ -70,24 +70,24 @@ On-demand or scheduled securing of all or individual sheets to
 | [Backup](#Backup) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
 | |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
 |  |Formatting| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| |Attachments| :x: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Cell-links | :x: | :heavy_check_mark: | :heavy_check_mark:|
+| |Attachments|  | :heavy_check_mark: | :heavy_check_mark:|
+|  |Cell-links |  | :heavy_check_mark: | :heavy_check_mark:|
 |  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Shared Filters| :x: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Forms| :x: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Automation Rules| :x: | :heavy_check_mark: :on: | :heavy_check_mark: :on:|
-|  |Shares| :x: |:heavy_check_mark: :on: | :heavy_check_mark: :on:|
+|  |Shared Filters|  | :heavy_check_mark: | :heavy_check_mark:|
+|  |Forms|  | :heavy_check_mark: | :heavy_check_mark:|
+|  |Automation Rules|  | :heavy_check_mark: :on: | :heavy_check_mark: :on:|
+|  |Shares|  |:heavy_check_mark: :on: | :heavy_check_mark: :on:|
 |  |  |  |  |  |
 | [Archive](#Archive) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-|  |Formulas| :x: | :x: |:x:|
-|  |Formatting| :x: | :x: | :x:|
-|  |Attachments| :x: | :x:| :x:|
-|  |Cell-links | :x: | :x: | :x:|
+|  |Formulas|  |  ||
+|  |Formatting|  |  | |
+|  |Attachments|  | | |
+|  |Cell-links |  |  | |
 |  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Shared Filters| :x: | :x: | :x:|
-|  |Forms| :x: | :x: | :x:|
-|  |Automation Rules| :x: | :x: | :x:|
-|  |Shares| :x: | :x: | :x: |
+|  |Shared Filters|  |  | |
+|  |Forms|  |  | |
+|  |Automation Rules|  |  | |
+|  |Shares|  |  |  |
 |  |  |  |  |  |
 | [Export](#Export) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
 |  |Formulas| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
@@ -95,10 +95,10 @@ On-demand or scheduled securing of all or individual sheets to
 |  |Attachments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
 |  |Cell-links | :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
 |  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Shared Filters| :x: | :x: | :x:|
-|  |Forms| :x: | :x: | :x:|
-|  |Automation Rules| :x: | :x: | :x:|
-|  |Shares| :x: | :x: | :x: |
+|  |Shared Filters|  |  | |
+|  |Forms|  |  | |
+|  |Automation Rules|  |  | |
+|  |Shares|  |  |  |
 
 :on: Configurable
 :heavy_plus_sign: Included as part of a Packing-Slip.txt file
@@ -138,13 +138,13 @@ All sheets backed up will be an exact copy from the original barring the followi
 | **BACKUP** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
 | **BACKUP** |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
 | **BACKUP** |Formatting| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Attachments| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Cell-links | :x: | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Attachments|  | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Cell-links |  | :heavy_check_mark: | :heavy_check_mark:|
 | **BACKUP** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Shared Filters| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Forms| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Automation Rules| :x: | :heavy_check_mark: | :heavy_check_mark:|
-| **BACKUP** |Shares| :x: |:heavy_check_mark:| :heavy_check_mark:|
+| **BACKUP** |Shared Filters|  | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Forms|  | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Automation Rules|  | :heavy_check_mark: | :heavy_check_mark:|
+| **BACKUP** |Shares|  |:heavy_check_mark:| :heavy_check_mark:|
 
 > Automation Rules and Shares is configurable to be backed-up or not
 > NOTE: Cell history is not backed-up. 
@@ -191,15 +191,15 @@ All sheets archive is different to the original format.  Mainly due to the fact 
 | **Component** | **Feature** | **Starter** | **Business** | **Enterprise** |
 | :-: | :-- | :-: | :-: | :-: |
 | **ARCHIVE** |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-| **ARCHIVE** |Formulas| :x: | :x: |:x:|
-| **ARCHIVE** |Formatting| :x: | :x: | :x:|
-| **ARCHIVE** |Attachments| :x: | :x:| :x:|
-| **ARCHIVE** |Cell-links | :x: | :x: | :x:|
+| **ARCHIVE** |Formulas|  |  ||
+| **ARCHIVE** |Formatting|  |  | |
+| **ARCHIVE** |Attachments|  | | |
+| **ARCHIVE** |Cell-links |  |  | |
 | **ARCHIVE** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **ARCHIVE** |Shared Filters| :x: | :x: | :x:|
-| **ARCHIVE** |Forms| :x: | :x: | :x:|
-| **ARCHIVE** |Automation Rules| :x: | :x: | :x:|
-| **ARCHIVE** |Shares| :x: | :x: | :x: |
+| **ARCHIVE** |Shared Filters|  |  | |
+| **ARCHIVE** |Forms|  |  | |
+| **ARCHIVE** |Automation Rules|  |  | |
+| **ARCHIVE** |Shares|  |  |  |
 
 ## What format is the archive sheet?
 The archive sheet is an Excel XLSX file.  
@@ -253,10 +253,10 @@ All sheets exported is different to the original format.  Mainly due to the fact
 | **EXPORT** |Attachments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
 | **EXPORT** |Cell-links | :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
 | **EXPORT** |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| **EXPORT** |Shared Filters| :x: | :x: | :x:|
-| **EXPORT** |Forms| :x: | :x: | :x:|
-| **EXPORT** |Automation Rules| :x: | :x: | :x:|
-| **EXPORT** |Shares| :x: | :x: | :x: |
+| **EXPORT** |Shared Filters|  |  | |
+| **EXPORT** |Forms|  |  | |
+| **EXPORT** |Automation Rules|  |  | |
+| **EXPORT** |Shares|  |  |  |
 :heavy_plus_sign: Included as part of a Packing-Slip.txt file
 
 > Supplied in Packing Instructions a .txt file included in the ZIP archive, hence require some eyes-over when you want to use it for Restore operations
