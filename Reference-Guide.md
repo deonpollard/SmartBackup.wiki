@@ -229,7 +229,7 @@ When no parameters are supplied, **Export** scans the data\runtime.yml file to s
 | | **incremental** export sheets based on last changed date | export.exe -i=incremental|
 | | **incremental** should be use in conjunction with how many days last changed | export.exe -i=incremental -d=5|
 
-> This is only introduce from V3.3.0 onwards
+> This is only introduced from V3.3.0 onwards
 
 
 ---
