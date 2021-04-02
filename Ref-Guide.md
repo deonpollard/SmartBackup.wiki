@@ -223,14 +223,13 @@ When no parameters are supplied, **Export** scans the data\runtime.yml file to s
 | **Parameter** | **Meaning** | **Example** | 
 | ------ | ------ | ------ |
 | -i or -include| Export according to the following conditions | export.exe -i=all | 
-| | export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point | export.exe -i=all |
-| | export only the Tree folder hierarchy | export.exe -i=outline |
+| | **all** export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point | export.exe -i=all |
+| | **outline** export only the Tree folder hierarchy | export.exe -i=outline |
+| | **specific** export specific sheets or reports | export.exe -i=specific|
+| | **incremental** export sheets based on last changed date | export.exe -i=incremental|
+| | **incremental** should be use in conjunction with how many days last changed | export.exe -i=incremental -d=5|
 
 > This is only introduce from V3.3.0 onwards
-> -i=all export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point 
-> -i=outline export only the Tree folder hierarchy 
-> -i=specific export sheets or reports specified (default)
-> -i=incremental export only sheets meeting last changed date criteria 
 
 
 ---
