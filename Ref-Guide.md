@@ -45,65 +45,7 @@ On-demand or scheduled securing of all or individual sheets to
 
 ## Feature Comparison Summary
 
-https://github.com/deonpollard/SmartBackup/blob/master/images/Editions.png
-
-### Limits and restrictions
-
-| **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
-| :-: | :-- | :-: | :-: | :-: |
-| [Backup](#Backup) |# Sheets Backed-Up | 3 |﻿ 2,500 | Unlimited |
-| [Archive](#Archive) |# Sheets Archived | None |﻿ Unlimited | Unlimited |
-| [Export](#Export) |# Sheets Exported <br /> # Attachments Exported per Sheet| 3 <br /> 3 |﻿ 2,500 <br /> 10 | Unlimited <br /> Unlimited|
-| **All** |# of Tenants | 1 |﻿ 5 | Unlimited |
-
-### Premier Operations
-| **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
-| :-: | :-- | :-: | :-: | :-: |
-| **All** |Once off setup of Users | Manual |﻿ Manual | Manual but automatic provisioning coming soon, it is already available for Export in beta.  Essential when having a number of users otherwise one has to manually source and administrate User API tokens|
-| **Backup** |Once off setup of User Vaults | Manual |﻿ Manual | Automatic provisioning planned 2Q'2021 |
-| | Can backup?| Sheets |﻿ Sheets | Sheets - coming soon Reports and Dashboards|
-| | Can Archive? | Sheets |﻿ Sheets | Sheets  - Reports, Dashboards planned 2Q'2021|
-| | Can Export? | Sheets, Reports |﻿ Sheets, Reports | Sheets, Reports - Dashboards planned 2Q'2021|
-
-### Features
-| **Component** | **Feature** | :one: **Starter** | :two: **Business** | :three: **Enterprise** |
-| :-- | :-- | :-: | :-: | :-: |
-| [Backup](#Backup) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-| |Formulas| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Formatting| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-| |Attachments|  | :heavy_check_mark: | :heavy_check_mark:|
-|  |Cell-links |  | :heavy_check_mark: | :heavy_check_mark:|
-|  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Shared Filters|  | :heavy_check_mark: | :heavy_check_mark:|
-|  |Forms|  | :heavy_check_mark: | :heavy_check_mark:|
-|  |Automation Rules|  | :heavy_check_mark: :on: | :heavy_check_mark: :on:|
-|  |Shares|  |:heavy_check_mark: :on: | :heavy_check_mark: :on:|
-|  |  |  |  |  |
-| [Archive](#Archive) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-|  |Formulas|  |  ||
-|  |Formatting|  |  | |
-|  |Attachments|  | | |
-|  |Cell-links |  |  | |
-|  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Shared Filters|  |  | |
-|  |Forms|  |  | |
-|  |Automation Rules|  |  | |
-|  |Shares|  |  |  |
-|  |  |  |  |  |
-| [Export](#Export) |Data | :heavy_check_mark: |﻿ :heavy_check_mark: | :heavy_check_mark: |
-|  |Formulas| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
-|  |Formatting| :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
-|  |Attachments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Cell-links | :heavy_plus_sign: | :heavy_plus_sign: | :heavy_plus_sign:|
-|  |Discussions & Comments| :heavy_check_mark: | :heavy_check_mark: | :heavy_check_mark:|
-|  |Shared Filters|  |  | |
-|  |Forms|  |  | |
-|  |Automation Rules|  |  | |
-|  |Shares|  |  |  |
-
-:on: Configurable
-:heavy_plus_sign: Included as part of a Packing-Slip.txt file
-
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/Editions.png)](http://www.acuworkflow.com)
 
 
 ### Headlines
