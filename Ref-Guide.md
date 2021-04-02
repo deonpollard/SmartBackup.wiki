@@ -45,6 +45,7 @@ On-demand or scheduled securing of all or individual sheets to
 
 ## Feature Comparison Summary
 
+https://github.com/deonpollard/SmartBackup/blob/master/images/Editions.png
 
 ### Limits and restrictions
 
