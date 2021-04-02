@@ -27,18 +27,19 @@ Since its first release **SmartBackup** is positioned as one of the leading back
 ### SmartBackup Platform
 
 *The SmartBackup Platform primarily consist of the following components:*
+
+[Backup](#Backup)
 ```
-Backup:
 Make an exact copy, preserving your formats, links, rules, attachments, 
 a feature not available from standard SmartSheet backups.
 ```
+[Archive](#Archive)
 ```
-Archive
 Drain your Backup Pool automatically to a file-store residing 
 outside SmartSheet.
 ```
+[Export](#Export)
 ```
-Export
 On-demand or scheduled securing of all or individual sheets to
  a file-store residing outside SmartSheet. Ideal for DRP.
 ```
@@ -225,7 +226,8 @@ When no parameters are supplied, **Export** scans the data\runtime.yml file to s
 > This is only introduce from V3.0.0 onwards
 > -i=all export everything in the User space and maintain the tree folder hierarchy.  Ideal for a DRP recovery point 
 > -i=outline export only the Tree folder hierarchy 
-
+> -i=specific export sheets or reports specified (default)
+> -i=incremental export only sheets meeting last changed date criteria 
 
 
 ---
