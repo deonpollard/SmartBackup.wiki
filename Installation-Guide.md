@@ -1,5 +1,5 @@
 
-# Quick Navigation
+## Quick Navigation
 
 | [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
 | --- | --- | --- | --- | --- | --- |
