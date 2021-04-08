@@ -1,13 +1,21 @@
+
+## Quick Navigation
+
+| [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
+| --- | --- | --- | --- | --- | --- |
+
+---
+
 # Release Notes
 
-## SmartBackup V3.3.0 beta (22 March 2021)
-```BETA release.  Include minor update releases V3.2.1 - V3.2.6```
-```Aim is to release a production public release after beta testing completed within next 2-3 weeks```
+## SmartBackup V3.3.1  (6 April 2021)
+```Include update releases V3.2.1 - V3.2.6 and Beta v3.3.0B on 22 March```
+``` Latest stable release```
 
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
 | :-: | :-- | :-- |:-: |
-| **EXPORT** | SYSADMIN token capability | No more specifying for each user a api token and manually collect and define user details. In sysadmin mode only the single superuser token is required to have access to all users. To configure click on Settings, then Config and turn sysadmin in Export ``On`` or ``Off`` |:new: |﻿
+| **EXPORT** | SYSADMIN token capability | No more specifying for each user user api token and manually collect and define user details. In sysadmin mode only the single superuser token is required to have access to all users. To configure click on Settings, then Config and turn sysadmin in Export ``On`` or ``Off`` |:new: |﻿
 | **EXPORT** | Queue parallel capability | Optional to use but when applied allow Exports to happen in paralel.  Each User or group of users can be associated with a Queue name. By using the ``-q=,<queue-name>`` a particular run will only process that queue. | :new: |﻿
 | **EXPORT** | Incremental Export | Though incremental available for Backup this feature now also available for Export | :new: |﻿
 | **EXPORT** | Specific request | Previously the list of specific Sheets or Reports was specified via a YML file with limitations.  Now converted to a database table with access via Console so that users can easily add specific entries. | improvement |﻿
@@ -19,7 +27,7 @@
    - Outline export only the folder structures
    - Specific export only specific sheets and reports
    - Incremental export only sheets/reports that was changed during x period
-1. All of the above available through neat menu in Console or codlin parameters
+1. All of the above available through neat menu in Console or cmdline parameters
 
 ---
 
