@@ -1,4 +1,11 @@
 
+## Quick Navigation
+
+| [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
+| --- | --- | --- | --- | --- | --- |
+
+---
+
 1. [Editions Section](#Editions) - introducing the different **Editions** within SmartBackup
 1. [Backup Section](#Backup) - reference guide for **backups**
 1. [Archive Section](#Archive) - reference guide for **archiving**
