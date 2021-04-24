@@ -15,4 +15,4 @@
 Unlike the Business Edition where each Smartsheet User requiring backup must be manually defined to SmartBackup, the Administrator can select sysadmin mode which will allow you to automatically provision Users from Smartsheet directly.  
 
 ### automatically provision Backup Vaults
-Unlike the Business Edition where each Smartsheet User requiring backup must manually defined a Backup Vault for each User, the Administrator can select sysadmin mode which will automatically provision Backup Vaults for each user.
+Unlike the Business Edition where each Smartsheet User requiring backup must manually defined a Backup Vault for each User, the Administrator can select sysadmin mode which will allow you to automatically provision Backup Vaults for each user.
