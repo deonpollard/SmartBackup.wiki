@@ -1,4 +1,4 @@
-[](https://github.com/deonpollard/SmartBackup/blob/master/images/17960.jpg)
+[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/17960.jpg)
 
 ## Quick Navigation
 
