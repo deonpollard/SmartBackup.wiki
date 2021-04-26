@@ -6,7 +6,7 @@
 | --- | --- | --- | --- | --- | --- |
 
 ### Table of Contents
-1. [GitHub](http://github.com)
+1. [Release Notes](Release-Notes)
 
 ---
 
