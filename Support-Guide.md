@@ -1,9 +1,12 @@
-[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
+![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
-## Quick Navigation
+### Quick Navigation
 
 | [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
 | --- | --- | --- | --- | --- | --- |
+
+### Table of Contents
+1. [GitHub](http://github.com)
 
 ---
 
