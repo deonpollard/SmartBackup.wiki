@@ -1,12 +1,13 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
-### Quick Navigation
+## Quick Navigation
 
 | [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
 | --- | --- | --- | --- | --- | --- |
 
-### Table of Contents
-1. [Release Notes](Release-Notes)
+## Table of Contents
+1. [Release Notes](#Release-Notes) - *record of changes*
+1. [Messages](#Messages) - *list of messages displayed*
 
 ---
 
@@ -179,7 +180,8 @@
 4. Using TenantFile to drive backup configuration
 5. Early shake-down walkthru 7 May 2020
 
-# Messages displayed or logged by SmartBackup
+# Messages
+Messages displayed or logged by SmartBackup
 Additional information will be logged or displayed for each message; e.g. timestamp, criticality etc.
 
 |MsgID| MsgDescription | Typically displayed when | Corrective action |
