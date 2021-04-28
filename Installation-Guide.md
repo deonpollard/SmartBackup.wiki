@@ -35,7 +35,9 @@ There are a number of ways to install SmartBackup. Choose the method that is bes
 | Install method | Is this right for you? |
 | --- | --- |
 | Install Starter Edition | This is the fastest way to get SmartBackup up and running. If you're evaluating SmartBackup, use this option and try for free for as long as you like. Starter Edition does not have all the features, see [Reference Guide](Reference-Guide). Do steps 1-3 below using the Starter Edition to install.|
-| Install Business Edition | This option uses an installer, and is the most straightforward way to get your production copy up and running on Windows.  Do steps 1-3 below after purchasing a **business edition license**. Please refer to the [Setup Guide](Setup-Guide) for adding license within 7 days of installation. |
+| Install Business Edition | This option uses an installer, and is the most straightforward way to get your production copy up and running on Windows.  Do steps 1-3 below after purchasing a **business edition license**. Please refer to the [Setup Guide](Setup-Guide) for adding Backup Users. |
+
+> 
 
 #### 1. Download the installer
 Head to [AcuWorkflow](http://www.acuworkflow.com/smartbackup.html) and download the installer.
@@ -90,7 +92,7 @@ Please refer to the [Setup Guide](Setup-Guide)
 +───data
 │       catalog.db3
 │       tenant.csv
-│       runtime.yml
+│       members.csv
 │
 +───user
     ├───archive
