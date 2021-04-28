@@ -1,12 +1,17 @@
+![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
 ## Quick Navigation
 
 | [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
 | --- | --- | --- | --- | --- | --- |
 
+## Table of Contents
+1. [System Requirements](#System-Requirements) - *minimum technical requirements*
+1. [Messages](#Messages) - *list of messages displayed*
+
 ---
 
-## Before you start
+## System Requirements
 Before installing SmartBackup, please check that you meet the minimum system requirements.
 ```diff
 + Microsoft Windows 10 or Microsoft Windows Server 2016 or later
