@@ -23,7 +23,8 @@
 | **BACKUP** | Auto provision Vaults | No more asking each User to define their own backup Vault. It can centrally be provisioned or removed |:new: |﻿
 | **EXPORT** | User Email| Users can now be notified after every Export | :new: |﻿
 | **EXPORT** | Major Improvements | Check Sheetname/Folders for special characters. | improvement |﻿
-| **CONSOLE** | Range of improvements | Cleanup of the UI with Member directory and Specific requests enhancements | improvement |﻿
+| **CONSOLE** | Range of improvements | Cleanup of the UI, new switches and options | improvement |﻿
+| Installation | Installation Process | Simplify and now only offer ```new``` or ```upgrade``` options | improvement |﻿
 
 ## SmartBackup V3.3.1  (6 April 2021)
 ```Include update releases V3.2.1 - V3.2.6 and Beta v3.3.0B on 22 March```
