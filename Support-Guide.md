@@ -13,9 +13,20 @@
 
 # Release Notes
 
+## SmartBackup V3.3.4  (2 May 2021)
+``` Latest stable release```
+
+### Feature Updates
+| **Component** | **Feature** | **Description** |**Notes** |
+| :-: | :-- | :-- |:-: |
+| **BACKUP** | SYSADMIN token capability | No more specifying for each user user api token and manually collect and define user details. In sysadmin mode only the single superuser token is required to have access to all users. To configure click on Settings and turn sysadmin in  ``On`` or ``Off`` |:new: |﻿
+| **BACKUP** | Auto provision Vaults | No more asking each User to define their own backup Vault. It can centrally be provisioned or removed |:new: |﻿
+| **EXPORT** | User Email| Users can now be notified after every Export | :new: |﻿
+| **EXPORT** | Major Improvements | Check Sheetname/Folders for special characters. | improvement |﻿
+| **CONSOLE** | Range of improvements | Cleanup of the UI with Member directory and Specific requests enhancements | improvement |﻿
+
 ## SmartBackup V3.3.1  (6 April 2021)
 ```Include update releases V3.2.1 - V3.2.6 and Beta v3.3.0B on 22 March```
-``` Latest stable release```
 
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
