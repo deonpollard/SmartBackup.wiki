@@ -177,11 +177,19 @@ The following optional parameters can be supplied when you invoke **Archive**
 
 | Characteristic | Backup | Export |
 | --- | --- | --- |
-| Copy | Backup from Smartsheet to Smartsheet (Vault).  Stay within smartsheet and therefore preserve all | Smartsheet to local drive, therefore some elements are unfortunately lost when exporting |
-| Operation | Automatically determined which sheets | User specified |
+| Copy | Backup from Smartsheet to Smartsheet (Vault).  Stay within smartsheet and therefore preserve all | Smartsheet to file-store drive, therefore some elements are unfortunately lost when exporting |
+| Operation | Automatically determined which sheets | Automatic or User specified |
 
 ## Which sheets are exported?
-You need to tell SmartBackup which sheets to export unless you are using the `-include=all` option.  In the latter case everything will be exported.
+You need to tell SmartBackup which sheets to export (-i=specific) unless you are exporting `all` (-i=all) or `incremental` (-i=incremental -d=6).
+#### specific
+This option requires you to specify the id of the Sheet or Report to export.
+#### all
+This option will automatically Export everything
+#### incremental
+This option will export only sheets that was modified within the last `x` days.  The number of days indicated with the **-d=x** option
+#### outline
+This option will only export the Workspace and folder structures
 
 ## How many sheets will be exported up during a export run?
 User specified.
@@ -189,7 +197,7 @@ User specified.
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | Scope | Any sheet can be exported | Any sheet can be exported | Any sheet can be exported | 
-| Export | Limited to 3 with 3 attachments each | No limit on number of sheets, soft limit on 10 attachments each | No limit | 
+| Export | Limited to 3 with 3 attachments each | No limit on number of sheets, limit on 10 attachments each | No limit | 
 
 
 ## What is included for every exported sheet?
