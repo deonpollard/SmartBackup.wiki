@@ -1,19 +1,18 @@
+![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
 ## Quick Navigation
 
 | [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
 | --- | --- | --- | --- | --- | --- |
 
----
-
-
+## Table of Contents
 1. [Tenants](#Tenants-file) - once-off configure backup users, it may be altered in time
 1. [Vault](#Backup-Vault) - once-of setup the vault, it may be altered in time
 1. [Settings](#Settings) - optionally advanced users can alter runtime defaults
 
 ---
 
-### Visual cheatsheet to complete details for each Tenant
+### Visual cheat-sheet to complete details for each Tenant
 This is not required for Enterprise Editions.
 
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/sbu02.png)](http://www.acuworkflow.com)
