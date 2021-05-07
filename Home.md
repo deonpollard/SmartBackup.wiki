@@ -22,3 +22,12 @@
 
 [![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/hero-img.png)](https://deonpollard.github.io/SmartBackup/#)
 
+# confirming the NEED for SmartBackup
+|the need| community conversation |
+| --- | :---: |
+| no daily Backup yet! | [daily](https://community.smartsheet.com/discussion/48206/daily-backups) |
+| requirement for | [daily](https://community.smartsheet.com/discussion/5252/does-smartsheet-do-daily-backups-we-need-one-sheet-restored-from-6-15) |
+| simply a nightmare | [airtable but Smartsheet have same problem](https://community.airtable.com/t/airtable-backup-recovery-strategies-simply-a-nightmare/25777) |
+| currently isn't a method for doing this | [attachments](https://community.smartsheet.com/discussion/6565/export-all-sheet-data-and-attachments) |
+| not simple | [list](https://community.smartsheet.com/discussion/6565/export-all-sheet-data-and-attachments) |
+
