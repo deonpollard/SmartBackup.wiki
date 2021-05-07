@@ -1,15 +1,14 @@
 # Welcome to the SmartBackup User Guides!
 
-Welcome to SmartBackup - the on-demand backup platform powered by [AcuWorkflow](http://www.acuworkflow.com).
+![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
-[![N|Solid](https://github.com/deonpollard/SmartBackup/blob/master/images/d1.png)](http://www.acuworkflow.com)
+## Quick Navigation
 
-# Quick Navigation
-
-| [About](about) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
+| [HOME](https://deonpollard.github.io/SmartBackup) | [Installation Guide](Installation-Guide) | [Setup Guide](Setup-Guide) | [User Guide](User-Guide) | [Reference Guide](Reference-Guide) | [Support Guide](Support-Guide) |
 | --- | --- | --- | --- | --- | --- |
 
-
+## Table of Contents
+1. [Editions Section](#Editions) - introducing the different **Editions** within SmartBackup
 # Guides
 
 1. [Installation Guide](Installation-Guide) - help you install SmartBackup
