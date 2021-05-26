@@ -20,16 +20,16 @@ Since its first release **SmartBackup** is positioned as one of the leading back
  
 :one: **Starter Edition** is the free edition that includes most capabilities to help you get started.<br />
 :two: **Business Edition** delivers fully featured backup capabilities for individuals, workgroups, typically up to mid-tier Organizations.<br />
-:three: **Enterprise Edition** is ideal for situations requiring volume-discounts, larger scale deployments and enterprise flexibility. <br />
+:three: **Enterprise Edition** is ideal for situations requiring centralized control, larger scale deployments and enterprise flexibility. <br />
 
 #### Starter Edition
 > You can download from [acuworkflow](https://www.acuworkflow.com). This completely free product allows one to try it out without any obligations.  The great thing about the Starter Edition is that there is no trial or time limit so you can experience it for as long as you like.  Understandably it is the most basic version and it has built in soft restrictions.
 
 #### Business Edition
-> You can purchase this directly from [acuworkflow](https://www.acuworkflow.com). This version is packed with features and should cater for most of the situations you encounter.
+> You can purchase this directly from [acuworkflow](https://www.acuworkflow.com). This version is packed with features and should cater for most of the situations you encounter as an individual or small team.
 
 #### Enterprise Edition
-> You can only get the Enterprise Edition through volume licensing agreements. Please contact [acuworkflow](https://www.acuworkflow.com).
+> Please contact [acuworkflow](https://www.acuworkflow.com).
 
 ### SmartBackup Platform
 
