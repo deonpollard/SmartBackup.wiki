@@ -14,8 +14,15 @@
 
 # Release Notes
 
-## SmartBackup V3.3.4  (2 May 2021)
+## SmartBackup V3.3.6  (17 May 2021)
 ``` Latest stable release```
+1. Include stability release v3.3.5  6 May
+1. Fixes and improvements - Improved Regex checking on folder and sheet names for invalid characters when exporting
+1. Improve Installation process and better error checking
+1. For SysAdmin Users, only include active and add the rest with Smartsheet status
+
+## SmartBackup V3.3.4  (2 May 2021)
+``` Major functional release```
 
 ### Feature Updates
 | **Component** | **Feature** | **Description** |**Notes** |
