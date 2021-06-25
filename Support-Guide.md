@@ -14,8 +14,16 @@
 
 # Release Notes
 
+## SmartBackup V4.0.0  (25 June 2021)
+``` Latest stable release - major release```
+1. Include minor fixes release v3.3.7  (11 June 2021) and v3.3.8 (17 June 2021)
+1. Archive component now sysadmin enabled which means you only need sysadmin token for archiving
+1. New Automation component allowing interaction with TaskScheduler
+1. Improve Console Interface and error handling
+
+
 ## SmartBackup V3.3.6  (17 May 2021)
-``` Latest stable release```
+``` Improvement release```
 1. Include stability release v3.3.5  (6 May 2021)
 1. Fixes and improvements - Improved Regex checking on folder and sheet names for invalid characters when exporting
 1. Improve Installation process and better error checking for api returns
