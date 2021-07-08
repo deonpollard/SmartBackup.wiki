@@ -182,10 +182,13 @@ The following optional parameters can be supplied when you invoke **Archive**
 
 ## Which sheets are exported?
 You need to tell SmartBackup which sheets to export (-i=specific) unless you are exporting `all` (-i=all) or `incremental` (-i=incremental -d=6).
+
 #### specific
-This option requires you to specify the id of the Sheet or Report to export.
+This option requires you to specify the id of the Sheet or Report to export.  Using this method you may export individual Sheets from the Backup Vault if you so desire.
+
 #### all
-This option will automatically Export everything
+This option will automatically Export all Sheets except Backup Vault contents.  In the latter case the folder structures will be exported.
+
 #### incremental
 This option will export only sheets that was modified within the last `x` days.  The number of days indicated with the **-d=x** option
 #### outline
@@ -197,7 +200,7 @@ User specified.
 | **Feature** | **Starter** | **Business** | **Enterprise** |
 | ------ | ------ | ------ | ------ |
 | Scope | Any sheet can be exported | Any sheet can be exported | Any sheet can be exported | 
-| Export | Limited to 3 with 3 attachments each | No limit on number of sheets, limit on 10 attachments each | No limit | 
+| Export | Limited to 3 with 3 attachments each | No limit on number of sheets, limit on 10 attachments each | No limit, yet soft limits can be set by Administrator | 
 
 
 ## What is included for every exported sheet?
