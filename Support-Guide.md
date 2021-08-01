@@ -14,13 +14,22 @@
 
 # Release Notes
 
+## SmartBackup V4.1.0  (17 July 2021)
+``` Latest stable release - Update release```
+1. EE change in how we obtain the User list. Now based on the groupAdmin email… in other words when we pull the Userlist from Smartsheet we use the groupAdmin user to check for a license instead of the first user as previously the case.
+1. Improve Logging in Backup.  It will rotate on 3 Backup Log files (switch automatically to the next when > 5MB)
+    -	One can optionally invoke with parameter backup.exe -l=warning or –log=warning where “warning” can also be info or debug each with more information
+    -	It forms a hierarchy: debug, info, warning, error, critical so when choosing  info it will also report warnings, errors or critical
+    -	Note that Logging results could be unpredictable if logging turned on and Backup jobs run simultaneously
+    -	Also note where previously -l= parameter pointed to a file, now not the case anymore, it will automatically create files in ..data\ and rotate them.  You now use -l= to turn it on and select a level of logging.  Hope it make sense.
+
+
 ## SmartBackup V4.0.0  (25 June 2021)
-``` Latest stable release - major release```
+``` Major release```
 1. Include minor fixes release v3.3.7  (11 June 2021) and v3.3.8 (17 June 2021)
 1. Archive component now sysadmin enabled which means you only need sysadmin token for archiving
 1. New Automation component allowing interaction with TaskScheduler
 1. Improve Console Interface and error handling
-
 
 ## SmartBackup V3.3.6  (17 May 2021)
 ``` Improvement release```
