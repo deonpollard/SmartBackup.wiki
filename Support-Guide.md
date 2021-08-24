@@ -14,8 +14,13 @@
 
 # Release Notes
 
-## SmartBackup V4.1.0  (17 July 2021)
+## SmartBackup V4.2.0  (24 August 2021)
 ``` Latest stable release - Update release```
+1. Fix Vault Backup Folder - Truncate username plus datetimestamp because Sheetname length that cannot exceed 50 chars.
+1. Fix Archive to translate special characters in sheet names not allowed in filesystem " \ / : | < > * ?
+
+## SmartBackup V4.1.0  (17 July 2021)
+``` Update release```
 1. EE change in how we obtain the User list. Now based on the groupAdmin email… in other words when we pull the Userlist from Smartsheet we use the groupAdmin user to check for a license instead of the first user as previously the case.
 1. Improve Logging in Backup.  It will rotate on 3 Backup Log files (switch automatically to the next when > 5MB)
     -	One can optionally invoke with parameter backup.exe -l=warning or –log=warning where “warning” can also be info or debug each with more information
