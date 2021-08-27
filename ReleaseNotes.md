@@ -1,8 +1,6 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
----
 
-# Release Notes
 
 ## SmartBackup V4.2.0  (24 August 2021)
 ``` Latest stable release - Update release```
