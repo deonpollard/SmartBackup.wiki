@@ -4,22 +4,18 @@
 ## SmartBackup V4.3.0  (22 September 2021)
 ``` Beta release ```
 1. Export
-   - Export Rules in Packing Note
-   - Dealing with call rate limits for attachments
-   - Logging - now similar to Logging in Backups; use rotational logging
+   - Automation Rules in Sheets can now be exported.  It will reside in a Rules Packing Note within the zipped file
+   - Dealing with call rate limits for attachments.  When limits are experienced it will wait 60s then 90s. 
+   - Logging - now similar to Logging in Backups; use rotational logging, invoke by -l=info
    - Adding a lot more error checking
-
-1. Console
-   - Lot of usability enhancements
-     - Path Name can be supplied with/wo trailing slash
-     - Dropdown for Enabled/Disabled
-     - New Actions button with mark all and save as csv options in Members
-     - Order display of Backups
-     - VaultSheetID added so it can be search on
-
+1. Console - Lot of usability enhancements
+   - Path Name can be supplied with/wo trailing slash
+   - Dropdown for Enabled/Disabled
+   - New Actions button with mark all and save as csv options in Members
+   - Order display of Backups
+   - VaultSheetID added so it can be search on
 1. Backup
    - Ability to add sheetid to backup name in the Vault e.g. zz2.1234567890123456.name… Name will be truncated to fit Smartsheet 50 char limit.
-  
 1. Archive
    - By changing Backup Vault Folders YY to “na” in name zz2.YYMMDD folder content will not be archived therefore zz2.na210930.. will not be archived
    - Any folder name in Vault not adhering to naming convention e.g. zz2.yymmdd will get a warning display “foreign folder name” and be ignored
