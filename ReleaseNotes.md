@@ -1,5 +1,8 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
+## SmartBackup V4.3.0  (7 October 2021)
+``` Official release ```
+1.  New Code signing with EV certificate for Installation
 
 ## SmartBackup V4.3.0  (22 September 2021)
 ``` Beta release ```
