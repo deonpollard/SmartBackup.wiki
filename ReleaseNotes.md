@@ -1,7 +1,7 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
 ## SmartBackup V4.3.0  (7 October 2021)
-``` Official release ```
+``` Latest stable release ```
 1.  New Code signing with EV certificate for Installation
 
 ## SmartBackup V4.3.0  (22 September 2021)
@@ -24,7 +24,7 @@
    - Any folder name in Vault not adhering to naming convention e.g. zz2.yymmdd will get a warning display “foreign folder name” and be ignored
 
 ## SmartBackup V4.2.0  (24 August 2021)
-``` Latest stable release - Update release```
+``` Update release```
 1. Fix Vault Backup Folder - Truncate username plus datetimestamp because Sheetname length that cannot exceed 50 chars.
 1. Fix Archive to translate special characters in sheet names not allowed in filesystem " \ / : | < > * ?
 
