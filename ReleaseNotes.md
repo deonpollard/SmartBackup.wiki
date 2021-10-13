@@ -2,7 +2,8 @@
 
 ## SmartBackup V4.3.0  (7 October 2021)
 ``` Latest stable release ```
-1.  New Code signing with EV certificate for Installation
+1. Make Beta the production copy, general release
+1. New Code signing with EV certificate for Installation
 
 ## SmartBackup V4.3.0  (22 September 2021)
 ``` Beta release ```
