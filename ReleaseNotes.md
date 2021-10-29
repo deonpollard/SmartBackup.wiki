@@ -2,11 +2,14 @@
 
 ## SmartBackup V5.0.1  (29 October 2021)
 ``` Beta release ```
-1. Backup
-   - Sheets, Dashboards, Reports and Folders can now be backed-up.
+1. Backup Enhancements
+   - Added ability to backup Dashboards, Folders & Reports, therefore Sheets, Dashboards, Reports and Folders can now be backed-up.
    - Allow for **Specific Backups** whereby one can choose what to backup
    - Backup can now be run for a) all, b) specific or c) incremental
    - Incremental include Dashboards
+2. Notifications
+   - Notifications allowed not a premier feature anymore, starter edition can now also enable it
+   - Administrator Notification
 
 ## SmartBackup V4.3.0  (7 October 2021)
 ``` Latest stable release ```
