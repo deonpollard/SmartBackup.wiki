@@ -1,5 +1,13 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
 
+## SmartBackup V5.0.1  (29 October 2021)
+``` Beta release ```
+1. Backup
+   - Sheets, Dashboards, Reports and Folders can now be backed-up.
+   - Allow for **Specific Backups** whereby one can choose what to backup
+   - Backup can now be run for a) all, b) specific or c) incremental
+   - Incremental include Dashboards
+
 ## SmartBackup V4.3.0  (7 October 2021)
 ``` Latest stable release ```
 1. Make Beta the production copy, general release
