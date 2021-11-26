@@ -4,6 +4,7 @@
 ``` Beta release. Beta 1 v5.0.1 29 October 2021, Beta 2 v5.0.3 26 November 2021```
 1. Backup Enhancements
    - Ability to backup Dashboards, Folders & Reports, therefore Sheets, Dashboards, Reports and Folders can now be backed-up.
+> Smartsheet API does not allow Reports to be copied, therefore when wanting to backup Reports, the folder containing the Reports should be specifified
    - Allow for **Specific Backups** whereby one can choose what to backup
    - Enhancing Backup Operations. It can now be run for a) all, b) specific or c) incremental
    - Incremental include Dashboards
