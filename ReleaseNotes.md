@@ -16,10 +16,12 @@
        - rules 
    - Streamline Notifications and Alerts
      - Notifications allowed not a premier feature anymore, starter edition can now also enable it
-     - Administrator can now be separately notified about completion status of jobs
-     - User Notifications (each user is notified about status) is now be set for all operations, e.g. Backup, Archive and Exports
-   - Console UI Enhancements
-     - Improved standard reactive layout with headline description, pop-overs, link to documentation and actions.  
+     - Administrator can now be separately notified via email about completion status of jobs
+     - User Notifications via email (each user is notified about status) is now be set for all operations, e.g. Backup, Archive and Exports
+   - Console Enhancements
+     - Added support for User to be displayed in Backup screen.  This way easier to see by User any backups taken.
+     - Added support to switch/hide columns in Backup screen
+     - Improved UI standard reactive layout with headline description, pop-overs, link to documentation and actions.  
      - Theme Top-bar darken blue accent with host of smaller modifications to simplify and improve 
      - Message notifications now always top right, irrespective of scroll state and will be green (success), blue (information) or red (error)
    - Improving the way the front-end UI console interact with the back-end console server
