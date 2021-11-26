@@ -10,10 +10,20 @@
      - backup **all** sheets and dashboards
      - backup **specific** sheets, dashboards and folders (reports) 
      - backup **incremental** sheets and dashboards
+     - backup allow you to optionally turn **cellLinks** on/off, this means for Sheets/Folders you can now decide to backup or not:
+       - cellLinks
+       - shares
+       - rules 
    - Streamline Notifications and Alerts
      - Notifications allowed not a premier feature anymore, starter edition can now also enable it
-     - Administrator can now be separately notified about completion status
-     - User Notifications can now be set for all operations
+     - Administrator can now be separately notified about completion status of jobs
+     - User Notifications (each user is notified about status) is now be set for all operations, e.g. Backup, Archive and Exports
+   - Console UI Enhancements
+     - Improved standard reactive layout with headline description, pop-overs, link to documentation and actions.  
+     - Theme Top-bar darken blue accent with host of smaller modifications to simplify and improve 
+     - Message notifications now always top right, irrespective of scroll state and will be green (success), blue (information) or red (error)
+   - Improving the way the front-end UI console interact with the back-end console server
+     - Will now display error message if it detects no response from Console server 
 
 ## SmartBackup V4.3.0  (7 October 2021)
 ``` Latest stable release ```
