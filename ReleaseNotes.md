@@ -2,15 +2,18 @@
 
 ## SmartBackup V5.0.3  (26 November 2021)
 ``` Beta release. Beta 1 v5.0.1 29 October 2021, Beta 2 v5.0.3 26 November 2021```
-1. Backup Enhancements
+1. Feature Enhancements
    - Ability to backup Dashboards, Folders & Reports, therefore Sheets, Dashboards, Reports and Folders can now be backed-up.
-> Smartsheet API does not allow Reports to be copied, therefore when wanting to backup Reports, the folder containing the Reports should be specifified
-   - Allow for **Specific Backups** whereby one can choose what to backup
-   - Enhancing Backup Operations. It can now be run for a) all, b) specific or c) incremental
-   - Incremental include Dashboards
-2. Notifications
-   - Notifications allowed not a premier feature anymore, starter edition can now also enable it
-   - Administrator Notification
+> Smartsheet API does not allow Reports to be copied, therefore when wanting to backup Reports, the folder containing the Reports should be specified.  
+   - Bolster backup operations by introducing **specific requests** which allows one to backup specific things.
+   - Backup function can now: 
+     - backup **all** sheets and dashboards
+     - backup **specific** sheets, dashboards and folders (reports) 
+     - backup **incremental** sheets and dashboards
+   - Streamline Notifications and Alerts
+     - Notifications allowed not a premier feature anymore, starter edition can now also enable it
+     - Administrator can now be separately notified about completion status
+     - User Notifications can now be set for all operations
 
 ## SmartBackup V4.3.0  (7 October 2021)
 ``` Latest stable release ```
