@@ -1,6 +1,6 @@
-![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/banner.png)
+![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-## SmartBackup V5.0.3  (26 November 2021)
+## SmartBackup V5.0.3  (1 December 2021)
 ``` Beta release. Beta 1 v5.0.1 29 October 2021, Beta 2 v5.0.3 26 November 2021```
 1. Feature Enhancements
    - Ability to backup Dashboards, Folders & Reports, therefore Sheets, Dashboards, Reports and Folders can now be backed-up.
