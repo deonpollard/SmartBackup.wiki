@@ -1,7 +1,8 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
 # SmartBackup V5.0.3  (1 December 2021)
-``` Beta release. Beta 1 v5.0.1 29 October 2021, Beta 2 v5.0.3 26 November 2021```
+``` Latest stable release ```
+Include beta releases Beta 1 v5.0.1 29 October 2021, Beta 2 v5.0.3 26 November 2021
 ## Feature Enhancements
    - Ability to backup Dashboards, Folders & Reports, therefore Sheets, Dashboards, Reports and Folders can now be backed-up.  Summary as follows:
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/cap.png)
@@ -29,11 +30,16 @@
    - Improving the way the front-end UI console interact with the back-end console server
      - Will now display error message if it detects no response from Console server 
 
+## Bugs
+   - Fix number of issues most significant security context when export incremental in tenant mode
 
+## Additional Considerations
+    - Known issue slow startup.  Application may have a delay of 1-2 minutes to start up due to unpacking of files
+    - Added cheat sheet in documentation
 
 
 ## SmartBackup V4.3.0  (7 October 2021)
-``` Latest stable release ```
+``` Update release ```
 1. Make Beta the production copy, general release
 1. New Code signing with EV certificate for Installation
 
