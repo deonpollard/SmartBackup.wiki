@@ -1,5 +1,15 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V5.2.0 beta  (early Feb 2022)
+``` emerging beta release ``` still to be finalised
+
+## Feature Enhancements
+   - new ```-v``` argument backup.  When chosen display progress bars in cmd console
+   - new Smartsheet Regional support.  User can choose in which Smartsheet region SmartBackup should operate in
+   - User Member enhancements
+     - Any Refresh preserve previous settings
+     - Recurring Refresh
+
 # SmartBackup V5.0.3  (1 December 2021)
 ``` Latest stable release ```
 Include beta releases Beta 1 v5.0.1 29 October 2021, Beta 2 v5.0.3 26 November 2021
