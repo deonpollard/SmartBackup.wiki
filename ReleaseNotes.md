@@ -4,14 +4,20 @@
 ``` emerging beta release ``` still to be finalised
 
 ## Feature Enhancements
+
 ### Backup Enhancements
-   - Runs be default in silent mode.  Added new ```-v``` argument backup.  When chosen display progress bars in cmd console
+   - Backup runs by default in silent mode.  Added new ```-v``` argument backup.  When chosen display progress bars in cmd console
+
 ### Regional Support
-   - Added Smartsheet Regional support.  User can choose in which Smartsheet region **SmartBackup** should operate in
+   - Added Smartsheet [Regional](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support.  
+   - Administrator can choose in which Smartsheet region **SmartBackup** should operate in
+
 ### Member Enhancements
-   - User Member enhancements
-     - Any Refresh preserve previous settings
-     - Recurring Refresh
+   - All member settings no preserved.  Therefore when one do a REFRESH from Smartsheet existing settings in SmartBackup will be preserved
+   - New Recurring Refresh.  Will Refresh every 24hours and automatically define Vaults
+
+### Console Enhancements
+
 
 # SmartBackup V5.0.3  (1 December 2021)
 ``` Latest stable release ```
