@@ -1,7 +1,7 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V5.2.0 beta  (early Feb 2022)
-``` emerging beta release ``` still to be finalised
+# SmartBackup V5.2.0 beta  (mid Feb 2022)
+``` emerging beta release ``` being finalized
 
 ## Feature Enhancements
 
@@ -19,7 +19,8 @@
      - Will automatically define Backup Vaults and correct links for all enabled Users
 
 ### Console Enhancements
-   - Home Screen
+    - Introduce a new **splash screen** that will be shown while the Console is loading.
+    - Home Screen
      - Archive now calculates and display number of archive files and space occupied
      - Export now calculates and display number of export files and space occupied
      - Heatmap centers automatically based on current date
@@ -27,7 +28,7 @@
      - New button ```Refresh every day``` that will fetch latest list of Users from Smartsheet every 24hrs
      - In list Vault column now will turn green if Vault is correct and active and greyed out if not
    - Cosmetics
-     - Updated footer
+     - Updated footer and other text
 
 
 
