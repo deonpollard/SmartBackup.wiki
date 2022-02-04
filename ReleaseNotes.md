@@ -15,6 +15,8 @@
 ### Member Enhancements
    - All member settings no preserved.  Therefore when one do a REFRESH from Smartsheet existing settings in SmartBackup will be preserved
    - New Recurring Refresh.  Will Refresh every 24hours and automatically define Vaults
+     - Scheduling not preserved.  Recurring actions will stop on next reboot and/or stopping of Console Server
+     - Will automatically define Backup Vaults and correct links for all enabled Users
 
 ### Console Enhancements
    - Home Screen
