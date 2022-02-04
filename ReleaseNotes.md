@@ -17,6 +17,14 @@
    - New Recurring Refresh.  Will Refresh every 24hours and automatically define Vaults
 
 ### Console Enhancements
+   - Home Screen
+     - Archive now calculates and display number of archive files and space occupied
+     - Export now calculates and display number of export files and space occupied
+     - Heatmap centers automatically based on current date
+   - Members Screen - Enterprise Users
+     - New button ```Refresh every day``` that will fetch latest list of Users from Smartsheet every 24hrs
+     - In list Vault column now will turn green if Vault is correct and active and greyed out if not
+
 
 
 # SmartBackup V5.0.3  (1 December 2021)
