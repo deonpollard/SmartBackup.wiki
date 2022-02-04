@@ -4,8 +4,11 @@
 ``` emerging beta release ``` still to be finalised
 
 ## Feature Enhancements
-   - new ```-v``` argument backup.  When chosen display progress bars in cmd console
-   - new Smartsheet Regional support.  User can choose in which Smartsheet region SmartBackup should operate in
+### Backup Enhancements
+   - Runs be default in silent mode.  Added new ```-v``` argument backup.  When chosen display progress bars in cmd console
+### Regional Support
+   - Added Smartsheet Regional support.  User can choose in which Smartsheet region **SmartBackup** should operate in
+### Member Enhancements
    - User Member enhancements
      - Any Refresh preserve previous settings
      - Recurring Refresh
