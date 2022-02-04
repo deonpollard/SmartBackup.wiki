@@ -10,7 +10,7 @@
 
 ### Regional Support
    - Added Smartsheet [Regional](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support.  
-   - Administrator can choose in which Smartsheet region **SmartBackup** should operate in
+   - Administrator can choose in which Smartsheet region **SmartBackup** should operate in. Select from **Settings**
 
 ### Member Enhancements
    - All member settings no preserved.  Therefore when one do a REFRESH from Smartsheet existing settings in SmartBackup will be preserved
@@ -26,6 +26,8 @@
    - Members Screen - Enterprise Users
      - New button ```Refresh every day``` that will fetch latest list of Users from Smartsheet every 24hrs
      - In list Vault column now will turn green if Vault is correct and active and greyed out if not
+   - Cosmetics
+     - Updated footer
 
 
 
