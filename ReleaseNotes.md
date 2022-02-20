@@ -1,7 +1,7 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V5.2.0 beta  (mid Feb 2022)
-``` emerging beta release ``` being finalized
+# SmartBackup V5.3.0 beta  (mid-end Feb 2022)
+``` beta release ``` 7 Feb beta 1; 16 Feb beta2 busy with final testing
 
 ## Feature Enhancements
 
@@ -17,6 +17,10 @@
    - New Recurring Refresh.  Will Refresh every 24hours and automatically define Vaults.  Note this is different to single Refresh which do not automatically define Backup Vaults
      - Scheduling not preserved.  Recurring actions will stop on next reboot and/or stopping of Console Server
      - Will automatically define Backup Vaults and correct links for all enabled Users
+
+### Export Enhancements
+   - Added new sophisticated rate limiter for Smartsheet rate-exceeded(429) conditions.  When downloading attachments will wait for 60s if 429, then another 90s if still 429, then 120s and if still 429 will shut down.
+
 
 ### Console Enhancements
     - Introduce a new **splash screen** that will be shown while the Console is loading.
