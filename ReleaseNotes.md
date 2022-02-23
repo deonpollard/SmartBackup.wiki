@@ -1,7 +1,8 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V5.3.0 beta  (mid-end Feb 2022)
-``` beta release ``` 7 Feb beta 1; 16 Feb beta2 busy with final testing
+# SmartBackup V6.0.0 beta  (23 Feb 2022)
+``` Latest stable release ```
+Include beta releases 7 Feb beta 1; 16 Feb beta2
 
 ## Feature Enhancements
 
