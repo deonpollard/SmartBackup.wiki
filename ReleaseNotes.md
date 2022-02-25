@@ -1,6 +1,6 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V6.0.0 beta  (23 Feb 2022)
+# SmartBackup V6.0.0 beta  (25 Feb 2022)
 ``` Latest stable release ```
 Include beta releases 7 Feb beta 1; 16 Feb beta2
 
@@ -28,12 +28,12 @@ Include beta releases 7 Feb beta 1; 16 Feb beta2
     - Home Screen
      - Archive now calculates and display number of archive files and space occupied
      - Export now calculates and display number of export files and space occupied
-     - Heatmap centers automatically based on current date
+     - Heatmap centers automatically based on current date and only display 6 month view
    - Members Screen - Enterprise Users
      - New button ```Refresh every day``` that will fetch latest list of Users from Smartsheet every 24hrs
      - In list Vault column now will turn green if Vault is correct and active and greyed out if not
    - Cosmetics
-     - Updated footer and other text
+     - Updated footer and other text and various text improvements
 
 
 
