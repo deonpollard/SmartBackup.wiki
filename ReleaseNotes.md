@@ -33,9 +33,20 @@ Include beta releases 7 Feb beta 1; 16 Feb beta2; 22 Feb beta3
    - Members Screen - Enterprise Users
      - New button ```Refresh every day``` that will fetch latest list of Users from Smartsheet every 24hrs
      - In list Vault column now will turn green if Vault is correct and active and greyed out if not
-   - Cosmetics
-     - Updated footer and other text and various text improvements
 
+## Minor enhancements, cosmetics and bug fixes
+
+- **Export** fix 701 errors
+- **Config** changes
+  - Admin email notify off 
+  - Admin email name change 
+  - Archive remove if successful On
+  - GOV support
+  - New ICON for Uninstall 
+  - Add Installation to Program Menu, set to auto 
+  - Reframed message for status update on last backup run 
+
+- Updated footer and other text and various text improvements
 
 
 # SmartBackup V5.0.3  (1 December 2021)
