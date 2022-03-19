@@ -21,8 +21,7 @@ Include beta releases 7 Feb beta 1; 16 Feb beta2; 22 Feb beta3
      - Will automatically define Backup Vaults and correct links for all enabled Users
 
 ### Export Enhancements
-   - Added new sophisticated rate limiter for Smartsheet rate-exceeded(429) conditions.  When downloading attachments will wait for 60s if 429, then another 90s if still 429, then 120s and if still 429 will shut down.
-
+   - Added new sophisticated rate limiter for Smartsheet rate-exceeded(429) conditions.  When downloading attachments will wait for 60s if 429, then another 90s if still 429, then 120s and if still 429 will shut down.  **Note only implemented for Attachment downloads**
 
 ### Console Enhancements
     - Introduce a new **splash screen** that will be shown while the Console is loading.
@@ -36,17 +35,20 @@ Include beta releases 7 Feb beta 1; 16 Feb beta2; 22 Feb beta3
 
 ## Minor enhancements, cosmetics and bug fixes
 
-- **Export** fix 701 errors
+- Bug fix 701 errors in Export
 - **Config** changes
   - Admin email notify off 
   - Admin email name change 
   - Archive remove if successful On
   - GOV support
+- Other
   - New ICON for Uninstall 
-  - Add Installation to Program Menu, set to auto 
+  - Add Installation to Program Menu, set to auto which means if program not detected will prompt during installation 
   - Reframed message for status update on last backup run 
+  - remove red error color status
+  - Updated footer and other text and various text improvements
 
-- Updated footer and other text and various text improvements
+
 
 
 # SmartBackup V5.0.3  (1 December 2021)
