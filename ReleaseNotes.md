@@ -1,17 +1,18 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V6.0.0 beta  (25 Feb 2022)
+# SmartBackup V6.0.0  (21 March 2022)
 ``` Latest stable release ```
-Include beta releases 7 Feb beta 1; 16 Feb beta2
+Include beta releases 7 Feb beta 1; 16 Feb beta2; 22 Feb beta3
 
 ## Feature Enhancements
 
 ### Backup Enhancements
-   - Backup runs by default in silent mode.  Added new ```-v``` argument backup.  When chosen display progress bars in cmd console
+   - Backup runs by default in semi-silent mode with new progress bars. Added new ```-v``` or ```--verbose``` argument.  When chosen do not display progress bars in windows cmd.
 
 ### Regional Support
    - Added Smartsheet [Regional](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support.  
    - Administrator can choose in which Smartsheet region **SmartBackup** should operate in. Select from **Settings**
+   - Added Smartsheet [Governance](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support. 
 
 ### Member Enhancements
    - All member settings now preserved.  Therefore when one do a REFRESH from Smartsheet existing member settings in SmartBackup will be preserved
