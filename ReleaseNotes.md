@@ -9,10 +9,10 @@ Include beta releases 7 Feb beta 1; 16 Feb beta2; 22 Feb beta3
 ### Backup Enhancements
    - Backup runs by default in semi-silent mode with new progress bars. Added new ```-v``` or ```--verbose``` argument.  When chosen do not display progress bars in windows cmd.
 
-### Regional Support
+### Regional and Government Support
    - Added Smartsheet [Regional](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support.  
    - Administrator can choose in which Smartsheet region **SmartBackup** should operate in. Select from **Settings**
-   - Added Smartsheet [Governance](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support. 
+   - Added support for US Government Customers who need to meet [government requirements](https://help.smartsheet.com/articles/2482446-introducing-smartsheet-regions?iOS=) support. 
 
 ### Member Enhancements
    - All member settings now preserved.  Therefore when one do a REFRESH from Smartsheet existing member settings in SmartBackup will be preserved
