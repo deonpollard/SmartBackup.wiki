@@ -1,7 +1,13 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V6.0.2  (30 April 2022)
+``` Latest stable release.  Update release ```
+## Bug fixes and enhancements
+   - V6.0.1 Vault naming convention changed.  User unique id is now also affixed to cater for shared environments. 
+   - V6.0.2 Bug Fix Sheets are not exported in deep nested folders
+
 # SmartBackup V6.0.0  (22 March 2022)
-``` Latest stable release ```
+``` Major release ```
 Include beta releases 7 Feb beta 1; 16 Feb beta2; 22 Feb beta3
 
 ## Feature Enhancements
