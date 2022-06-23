@@ -1,5 +1,11 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V6.3.0  (18 June 2022)
+``` Latest beta release.  Update release ```
+## Bug fixes and enhancements
+   - Alerts - will now notify via email certain types of alerts 
+   - Ability to be notified via own SMTP Server
+
 # SmartBackup V6.0.2  (30 April 2022)
 ``` Latest stable release.  Update release ```
 ## Bug fixes and enhancements
