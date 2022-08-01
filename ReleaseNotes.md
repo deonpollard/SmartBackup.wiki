@@ -5,8 +5,10 @@
 ## Enhancements
 ### New Alerts - new Alert function for Archive, Backup & Export that will alert on certain conditions or critical failures. 
     - Alerts will be via email and can be sent to multiple participants separated by commas.
+    - Ability to send Test Message
 ### New Incident Management System(IMS)interface 
-    - Alerts via email can be sent to an Incident Management System so that alerts can be processed by an automated system
+    - Alerts via email can be sent to an Incident Management System so that alerts can be processed 
+       by an automated system
     - Structure of message notification is keyword driven so that the automated system can easier parse the message
     - Message still human-readable
 ### New ability to be notified via own SMTP Server
