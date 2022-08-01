@@ -1,13 +1,20 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V6.3.0  (18 June 2022)
-``` Latest beta release.  Update release ```
-## Bug fixes and enhancements
-   - Alerts - will now notify via email certain types of alerts 
-   - Ability to be notified via own SMTP Server
+# SmartBackup V6.3.0  (01 August 2022)
+``` Latest stable release. ```
+## Enhancements
+### New Alerts - new Alert function for Archive, Backup & Export that will alert on certain conditions or critical failures. 
+    - Alerts will be via email and can be sent to multiple participants separated by commas.
+### New Incident Management System(IMS)interface 
+    - Alerts via email can be sent to an Incident Management System so that alerts can be processed by an automated system
+    - Structure of message notification is keyword driven so that the automated system can easier parse the message
+    - Message still human-readable
+### New ability to be notified via own SMTP Server
+    - Notifications can be done via the AcuWorkflow SMTP Server or an SMTP Server of your choice
+    - In the case of the latter either a SSL or TLS server is supported
 
 # SmartBackup V6.0.2  (30 April 2022)
-``` Latest stable release.  Update release ```
+``` Update release ```
 ## Bug fixes and enhancements
    - V6.0.1 Vault naming convention changed.  User unique id is now also affixed to cater for shared environments. 
    - V6.0.2 Bug Fix Sheets are not exported in deep nested folders
