@@ -1,7 +1,32 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V6.3.0  (01 August 2022)
+# SmartBackup V6.5.0  (24 November 2022)
 ``` Latest stable release. ```
+## Fixes and Enhancements
+### 6.5.0
+    - General maintenance release inclusive of 6.3.1 to 6.3.7
+    - Remove dev message on Console 
+### 6.3.7
+   - fix the slowdown issue introduced by 6.3.6 break out of the loop
+### 6.3.6
+   - fix the issue whereby attachments were not written out
+### 6.3.5
+   - fix r exception
+### 6.3.4
+   - move most print statements to logs
+   - add new -v --verbose option so one can show or not the progress bars
+   - introduce progress bars similar to backup
+   - handle long names during zip process and email escalate
+### 6.3.3
+   - retry on attachment download, to deal with Smartsheet loads and timeouts.  
+### 6.3.2
+   - test for the existence of key totalCount when checking for attachments or rules
+### 6.3.1
+   - Change Attachment download from all to iterative buffer chunks of 5MB / revert
+   - Accept download return code of 200-299 as successful
+
+# SmartBackup V6.3.0  (01 August 2022)
+``` Update release. ```
 ## Enhancements
 ### New Alerts - new Alert function for Archive, Backup & Export that will alert on certain conditions or critical failures. 
     - Alerts will be via email and can be sent to multiple participants separated by commas.
