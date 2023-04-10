@@ -1,7 +1,19 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V6.5.0  (24 November 2022)
+# SmartBackup V7.0.2 (10 April 2023)
 ``` Latest stable release. ```
+## Compatibility
+    - V6.5.2 is available for existing License Server whilst V7.0.2 operate using new Licensing Server
+## Fixes and Enhancements
+### New capabilities
+    - Cater for UNC path name when exporting data
+    - Notifications can now be sent using an SMTP server requiring no login 
+### Enhancements and fixes
+    - Fix Business Edition SheetCount issue
+    - Some general improvements, enhance performance when using Export specific
+
+# SmartBackup V6.5.0  (24 November 2022)
+``` Update release. ```
 ## Fixes and Enhancements
 ### 6.5.0
     - General maintenance release inclusive of 6.3.1 to 6.3.7
