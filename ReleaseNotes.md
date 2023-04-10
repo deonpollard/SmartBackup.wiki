@@ -11,6 +11,7 @@
 ### Enhancements and fixes
     - Fix Business Edition SheetCount issue
     - Some general improvements, enhance performance when using Export specific
+    - Backup options hidden
 
 # SmartBackup V6.5.0  (24 November 2022)
 ``` Update release. ```
