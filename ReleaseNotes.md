@@ -22,6 +22,13 @@
    - Queue processing now also for Backups & Archive so that a user or groups of users can be processed separately (included in this release)
    - Limits for Reports & others removed, pagination
    - Sign all with new USB based token
+     - Now signing each .exe as well so exe may be duplicated to other non-install folders
+## Fixes
+   - Duplicate Vaults :issue where duplicate Vaults are created when accessLevel is “ADMIN” or “OWNER”
+   - Doc links pointing to new doc site (hope I have caught them all, not sure)
+   - Remove email notification for duplicate folders during export – will just print console messages and process next user
+   - .GOV base Relativity hotfix (included in this release)
+   - Deactivated User
 
 
 # SmartBackup V7.0.2 (10 April 2023)
