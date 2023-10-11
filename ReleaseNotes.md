@@ -3,13 +3,19 @@
 # SmartBackup V8.0.0 (11 October 2023)
 ``` Upcoming release. ```
 ## Enhancements
-   - Users with SheetCount >= 1000 will by default get a Blocked status
+   - Console UI now shows Status of Users from perspective of SmartBackup and Smartsheet
+     - SmartBackup Status **[Enabled, Disabled, Pending, Blocked]**
+     - Smartsheet Status **[ACTIVE, DECLINED, PENDING, DEACTIVATED]**
+     - Only users marked ```Enabled``` and ```ACTIVE``` will be processed by Backup, Archive and Export   
+   - Users with SheetCount >= 1000 will by default get a **Blocked** Smartbackup Status
      - therefore these users will be ignored by Backup, Archive & Export
-     - unless the Blocked Status changed to Enabled
+     - optionally one can alter **Blocked** Status to **Enabled** thus including user for processing
    - Dealing with Users that are deactivated by Smartsheet Administrators
      - Deactivated status will be shown based on last refresh of Users from Smartsheet
      - Deactivated users will be ignored by Backup, Archive & Export
-     - Backup, Archive & Export will now check latest current status of each user prior to processing 
+     - Backup, Archive & Export will now check the latest Smartsheet Status of each user prior to processing
+       - If found ```DEACTIVATED``` it will not be processed
+       - Smartsheet Status details will only be updated in Smartbackup based on refresh   
    - Tenant Mode is no longer visible from Console UI.  In the event one absolutely needs to access it, change config.yml sysadminmode=false
    - Administrator email can now notify multiple email recipients
    - Archive can now archive files to a UNC name, bring it in line with Export
