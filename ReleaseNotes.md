@@ -38,9 +38,12 @@
    - Deal with Deactivated User
    - Cater for notLogin yet conditions
 
+## Including
+   > Interim update releases 7.1.1 - 7.2.3
+
 
 # SmartBackup V7.0.2 (10 April 2023)
-``` Update release. ```
+``` Major release. ```
 ## Compatibility
     - V6.5.2 is available for existing License Server whilst V7.0.2 operate using new Licensing Server
 ## Fixes and Enhancements
