@@ -3,12 +3,16 @@
 # SmartBackup V8.0.0 (7 November 2023)
 ``` Latest Release. ```
 ## Enhancements
-   - Console UI now shows Status of Users from the perspective of SmartBackup and Smartsheet
-     - SmartBackup Status **[Enabled, Disabled, Pending, Blocked]**
-     - Smartsheet Status **[ACTIVE, DECLINED, PENDING, DEACTIVATED]**
-     - Only users marked ```Enabled``` and ```ACTIVE``` will be processed by Backup, Archive and Export 
-   - Console UI refinements
-   - Users with SheetCount >= 1000 will by default get a **Blocked** Smartbackup Status
+   - Console UI Enhancements
+     - shows Status of Users from the perspective of SmartBackup and Smartsheet
+       - SmartBackup Status **[Enabled, Disabled, Pending, Blocked]**
+       - Smartsheet Status **[ACTIVE, DECLINED, PENDING, DEACTIVATED]**
+       - Only users marked ```Enabled``` and ```ACTIVE``` will be processed by Backup, Archive and Export 
+       - **NOTE**
+         >Smartsheet status hold in SmartBackup may differ from the most recent status in Smartsheet if not recently refreshed.
+         >even if User marked as **Enabled** **ACTIVE** it may not be processed by Backup, Archive, Export if most recent status not **ACTIVE**
+     - Console UI refinements
+   - Users with SheetCount >= 1000 will by default get a **Blocked** SmartBackup Status
      - therefore these users will be ignored by Backup, Archive & Export
      - optionally one can alter **Blocked** Status to **Enabled** thus including user for processing
    - Dealing with Users that are deactivated by Smartsheet Administrators
@@ -16,7 +20,7 @@
      - Deactivated users will be ignored by Backup, Archive & Export
      - Backup, Archive & Export will now check the latest Smartsheet Status of each user prior to processing
        - If found ```DEACTIVATED``` it will not be processed
-       - Smartsheet Status details will only be updated in Smartbackup based on refresh 
+       - Smartsheet Status details will only be updated in Smartbackup based on the refresh 
        - To get the most recent Smartsheet status Backup, Archive & Export will now check Smartsheet status prior to processing  
    - Tenant Mode is no longer visible from Console UI.  In the event one absolutely needs to access it, change config.yml sysadminmode=false
    - Administrator email can now notify multiple email recipients
