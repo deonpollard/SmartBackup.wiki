@@ -1,7 +1,7 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
 # SmartBackup V8.0.0 (7 November 2023)
-``` Latest Release. ```
+``` Latest stable Release. ```
 ## Enhancements
    - Console UI Enhancements
      - shows Status of Users from the perspective of SmartBackup and Smartsheet
@@ -40,7 +40,7 @@
 
 
 # SmartBackup V7.0.2 (10 April 2023)
-``` Latest stable release. ```
+``` Update release. ```
 ## Compatibility
     - V6.5.2 is available for existing License Server whilst V7.0.2 operate using new Licensing Server
 ## Fixes and Enhancements
