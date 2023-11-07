@@ -1,12 +1,13 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V8.0.0 (11 October 2023)
-``` Upcoming release. ```
+# SmartBackup V8.0.0 (7 November 2023)
+``` Latest Release. ```
 ## Enhancements
-   - Console UI now shows Status of Users from perspective of SmartBackup and Smartsheet
+   - Console UI now shows Status of Users from the perspective of SmartBackup and Smartsheet
      - SmartBackup Status **[Enabled, Disabled, Pending, Blocked]**
      - Smartsheet Status **[ACTIVE, DECLINED, PENDING, DEACTIVATED]**
-     - Only users marked ```Enabled``` and ```ACTIVE``` will be processed by Backup, Archive and Export   
+     - Only users marked ```Enabled``` and ```ACTIVE``` will be processed by Backup, Archive and Export 
+   - Console UI refinements
    - Users with SheetCount >= 1000 will by default get a **Blocked** Smartbackup Status
      - therefore these users will be ignored by Backup, Archive & Export
      - optionally one can alter **Blocked** Status to **Enabled** thus including user for processing
@@ -15,7 +16,8 @@
      - Deactivated users will be ignored by Backup, Archive & Export
      - Backup, Archive & Export will now check the latest Smartsheet Status of each user prior to processing
        - If found ```DEACTIVATED``` it will not be processed
-       - Smartsheet Status details will only be updated in Smartbackup based on refresh   
+       - Smartsheet Status details will only be updated in Smartbackup based on refresh 
+       - To get the most recent Smartsheet status Backup, Archive & Export will now check Smartsheet status prior to processing  
    - Tenant Mode is no longer visible from Console UI.  In the event one absolutely needs to access it, change config.yml sysadminmode=false
    - Administrator email can now notify multiple email recipients
    - Archive can now archive files to a UNC name, bring it in line with Export
@@ -23,12 +25,14 @@
    - Limits for Reports & others removed, pagination
    - Sign all with new USB based token
      - Now signing each .exe as well so exe may be duplicated to other non-install folders
+
 ## Fixes
    - Duplicate Vaults :issue where duplicate Vaults are created when accessLevel is “ADMIN” or “OWNER”
-   - Doc links pointing to new doc site (hope I have caught them all, not sure)
+   - Doc links pointing to new doc site
    - Remove email notification for duplicate folders during export – will just print console messages and process next user
    - .GOV base Relativity hotfix (included in this release)
-   - Deactivated User
+   - Deal with Deactivated User
+   - Cater for notLogin yet conditions
 
 
 # SmartBackup V7.0.2 (10 April 2023)
