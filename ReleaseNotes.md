@@ -12,17 +12,19 @@
          >Smartsheet status hold in SmartBackup may differ from the most recent status in Smartsheet if not recently refreshed.
          >even if User marked as **Enabled** **ACTIVE** it may not be processed by Backup, Archive, Export if most recent status not **ACTIVE**
      - Console UI refinements
+       - Members list Recommend renaming of several column headers (refer to tab #2)
+       - Members list Recommend realignment/order of various columns (refer to tab #2)
    - Users with SheetCount >= 1000 will by default get a **Blocked** SmartBackup Status
      - therefore these users will be ignored by Backup, Archive & Export
      - optionally one can alter **Blocked** Status to **Enabled** thus including user for processing
    - Dealing with Users that are deactivated by Smartsheet Administrators
-     - Deactivated status will be shown based on last refresh of Users from Smartsheet
+     - Deactivated status will be shown based on the last refresh of Users from Smartsheet
      - Deactivated users will be ignored by Backup, Archive & Export
      - Backup, Archive & Export will now check the latest Smartsheet Status of each user prior to processing
        - If found ```DEACTIVATED``` it will not be processed
        - Smartsheet Status details will only be updated in Smartbackup based on the refresh 
        - To get the most recent Smartsheet status Backup, Archive & Export will now check Smartsheet status prior to processing  
-   - Tenant Mode is no longer visible from Console UI.  In the event one absolutely needs to access it, change config.yml sysadminmode=false
+   - Tenant Mode is no longer visible from Console UI.  In the event, one absolutely needs to access it, change config.yml sysadminmode=false
    - Administrator email can now notify multiple email recipients
    - Archive can now archive files to a UNC name, bring it in line with Export
    - Queue processing now also for Backups & Archive so that a user or groups of users can be processed separately (included in this release)
@@ -38,8 +40,30 @@
    - Deal with Deactivated User
    - Cater for notLogin yet conditions
 
+## Corrections
+   - "bool" error. Seems to fail when transitioning between users
+   - sysAdmin Error  After doing an "Upgrade install" - coded new upgrade process script adding column to Members.csv
+   - Export Specific Report    Gives and "attachments" error, but does save the report
+   - Export Report Location  It does not get saved under the User folder?
+
 ## Including
-   > Interim update releases 7.1.1 - 7.2.3
+   > Interim update and internal releases 7.0.3 - 7.2.3
+#### 7.2.3
+     - Deal with Deactivated user
+#### 7.2.2
+     - disable notification of IMS notifications for dupe folders
+     - Support for Multi-groups in email for admin, similar to IMS
+     - Support for Archive to archive to a UNC name location; bring in line with Export 
+#### 7.2.0
+     - Archive - fix Deletefolder attempts plus dealing with 500's
+     - Support for Queue processing Backup and Archive, bring in line with Export
+#### 7.1.0
+     - INTERNAL copy 7.0.3 and reversion as 7.1.0
+#### 7.0.3
+     - Fix the Attachment Packing note. files were empty need to point to [1]
+#### 7.0.2
+     - Deal with the requirement to use nologin smtp server
+     - Support for Export to export to a UNC name location 
 
 
 # SmartBackup V7.0.2 (10 April 2023)
