@@ -50,20 +50,24 @@
    > Interim update and internal releases 7.0.3 - 7.2.3
 #### 7.2.3
      - Deal with Deactivated user
+     - Introduce Blocked Users
 #### 7.2.2
      - disable notification of IMS notifications for dupe folders
      - Support for Multi-groups in email for admin, similar to IMS
      - Support for Archive to archive to a UNC name location; bring in line with Export 
+     - Remove Tenant Mode
+     - Doc Link
+     - CreateVault check for Owner and Admin
 #### 7.2.0
      - Archive - fix Deletefolder attempts plus dealing with 500's
      - Support for Queue processing Backup and Archive, bring in line with Export
 #### 7.1.0
      - INTERNAL copy 7.0.3 and reversion as 7.1.0
 #### 7.0.3
-     - Fix the Attachment Packing note. files were empty need to point to [1]
-#### 7.0.2
-     - Deal with the requirement to use nologin smtp server
-     - Support for Export to export to a UNC name location 
+     - Fix the Attachment Packing note. files were empty and needed to point to [1]
+
+
+
 
 
 # SmartBackup V7.0.2 (10 April 2023)
