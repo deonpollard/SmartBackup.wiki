@@ -1,6 +1,6 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
-# SmartBackup V8.0.0 (7 November 2023)
+# SmartBackup V8.0.0 (16 November 2023)
 ``` Latest stable Release. ```
 ## Enhancements
    - Console UI Enhancements
@@ -39,12 +39,15 @@
    - .GOV base Relativity hotfix (included in this release)
    - Deal with Deactivated User
    - Cater for notLogin yet conditions
+   - rules/ruleset fixed
+   - Dashboard 100 limit removed
 
 ## Corrections
    - "bool" error. Seems to fail when transitioning between users
    - sysAdmin Error  After doing an "Upgrade install" - coded new upgrade process script adding column to Members.csv
    - Export Specific Report    Gives and "attachments" error, but does save the report
    - Export Report Location  It does not get saved under the User folder?
+
 
 ## Including
    > Interim update and internal releases 7.0.3 - 7.2.3
