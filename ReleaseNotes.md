@@ -1,7 +1,22 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V8.1.0 (23 July 2024)
+``` Latest stable Release. Focus on bringing Platform to latest underlying software releases ```
+## Enhancements
+   - Export **Duplicate Folder** – Export now continues processing users with duplicated folders/workspaces.  Does so by adding numeric tiebreaker when duplicate folder condition is detected in same root.  Note tiebreaker may not be consecutive.  Note also this is different to same file-names where a timestamp is appended.
+   - SMTP Address - New default SMTP address and password for Acuworkflow
+
+## Internal Improvements
+   - Internal Software Upgrades - Move platform to latest underlying supporting software
+     - Py 3.8 -> 3.12, Pandas 1.8 -> 2.2, Flask pre 3 -> Waitress 3.0 
+
+
+***
+
+
 # SmartBackup V8.0.0 (16 November 2023)
-``` Latest stable Release. ```
+``` Major Release. ```
+
 ## Enhancements
    - Console UI Enhancements
      - shows Status of Users from the perspective of SmartBackup and Smartsheet
