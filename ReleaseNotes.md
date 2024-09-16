@@ -24,6 +24,7 @@
    -  Remove “/” at the top of the notification reports
    -  Stop Export Outline option from exporting content.
    -  Correct Alert Notification email link
+   -  Cosmetic enhancements
 
 
 # SmartBackup V8.1.0 (23 July 2024)
