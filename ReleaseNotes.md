@@ -1,7 +1,23 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V9.0.0 (16 September 2024)
+``` Latest stable Release. Major Release ```
+
+## Enhancements
+### Backup
+    - Cater for Plan Ownership Smartsheet change
+    - Attachments can now be excluded from Backup copies
+
+## Corrections
+   -  Show the existing Task Scheduler tasks that have been setup.
+   -  Correct Notification Reports for Export runs are showing that “No sheets exported”, but in fact there were sheets exported.
+   -  Remove “/” at the top of the notification reports
+   -  Stop Export Outline option from exporting content.
+   -  Correct Alert Notification email link
+
+
 # SmartBackup V8.1.0 (23 July 2024)
-``` Latest stable Release. Focus on bringing Platform to latest underlying software releases ```
+``` Stable Release. Focus on bringing Platform to latest underlying software releases ```
 ## Enhancements
    - Export **Duplicate Folder** – Export now continues processing users with duplicated folders/workspaces.  Does so by adding numeric tiebreaker when duplicate folder condition is detected in same root.  Note tiebreaker may not be consecutive.  Note also this is different to same file-names where a timestamp is appended.
    - SMTP Address - New default SMTP address and password for Acuworkflow
