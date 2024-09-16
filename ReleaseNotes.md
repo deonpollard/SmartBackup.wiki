@@ -4,9 +4,19 @@
 ``` Latest stable Release. Major Release ```
 
 ## Enhancements
-### Backup
-    - Cater for Plan Ownership Smartsheet change
-    - Attachments can now be excluded from Backup copies
+   - Backup
+     - Cater for Plan Ownership Smartsheet change
+     - Attachments can now be excluded from Backup copies
+
+   - Export
+     - Cater for Plan Ownership Smartsheet change
+
+   - Archive
+     - Cater for Plan Ownership Smartsheet change
+     - New rinse option
+
+   - New Vaults utility
+
 
 ## Corrections
    -  Show the existing Task Scheduler tasks that have been setup.
