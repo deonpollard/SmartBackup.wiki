@@ -1,7 +1,25 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+
+# SmartBackup V9.1.0 (10 December 2024)
+``` Upgrade Release ```
+
+## Enhancements
+
+   - Offline Licensing
+     - Optionally allow processing to continue if Licensing Server is unavailable.
+
+   - Cosmetics
+     - Administrator Notification
+       - Improve wording and syntax
+       - Remove Error and Totals columns in section 3
+       - Improve Column Headings
+     - Remove User Notifications from the UI Settings
+       - Can still optionally be invoked by editing the config.yml file and set <usernotify> to true
+
+
 # SmartBackup V9.0.0 (16 September 2024)
-``` Latest stable Release. Major Release ```
+``` Stable Release. Major Release ```
 
 ## Enhancements
    - Backup
