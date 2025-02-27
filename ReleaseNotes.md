@@ -1,5 +1,14 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V9.1.1 (27 February 2025)
+``` Bug fix Upgrade Release ```
+
+## Bug Fix
+   - Fix Backup to include attachments if attachments are requested
+
+## Cosmetics
+   - Modify strap-lines Licensing, Setup, Readme and Console dates to read 2021-2025
+
 
 # SmartBackup V9.1.0 (10 December 2024)
 ``` Upgrade Release ```
