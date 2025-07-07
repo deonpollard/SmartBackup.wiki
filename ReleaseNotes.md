@@ -16,6 +16,14 @@ The re-architecture also allowed us to offer internal persistent scheduled servi
 ### **Moving forward**
 V10 designates the beginning of the next generation platform for SmartBackup.  Export completely renewed with ShadowCopy, Archive has been mostly renewed and big enhancements to the Console and others.  The next phase is Backup which will be tackled in some of the next releases.  V10 is also transitioning to new way of Reporting status with a mixture of old and new.  Plan is only the new way in next releases.
 
+## Platform enhancements and changes
+   - APJ Region Support - SBU have region support for newly announced Asia-Pacific Smartsheet region
+   - New capability ShadowCopy – functional replacement for Export
+   - New Capability RefreshMembers 
+   - New Capability DRPReporting
+   - New Capability - New Housekeeping services that can be scheduled internally, aiming to make things simpler
+   - New Capability Runbook introduction for those who want to have more sophisticated processing
+
 
 # SmartBackup V9.1.1 (27 February 2025)
 ``` Bug fix Upgrade Release ```
