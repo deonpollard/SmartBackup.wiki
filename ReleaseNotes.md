@@ -1,5 +1,22 @@
 ![Image of SmartBackup Banner](https://github.com/deonpollard/SmartBackup/blob/master/images/releasenotes.png)
 
+# SmartBackup V10.0.0 (7 July 2025)
+``` Stable Release. Major Release ```
+Include internal releases Version V9.5 & V9.6
+## Strategic Outlook
+### **Smartsheet API’s** 
+SmartBackup interface with Smartsheet via their published API set.  Smartsheet have deprecated quite a few, most notably the /GET Home, whilst applying several restrictions/changes to others.   Amongst others, they nullify the response for how many pages a result set contains, which makes paging or anticipating the size of API results extremely difficult.  For example, the well-used sheetCount for each user is now indicated as -1, removing actual values.   For these reasons AcuWorkflow had to re-think its approach and modify substantial portions of the SmartBackup platform.   V10 contains several new and modified capabilities to align to the latest Smartsheet API direction.
+
+### **ShadowCopy** 
+With the need to redo Export due to deprecated API’s a new direction was taken to simplify and bolster performance at the same time.  Our knowledge gained over the last four years of SaaS processing, particularly Smartsheet allowed us to rethink the ideal way to make external copies of Smartsheet.  Improvements stellar, where old Export used to take 30mins plus for same activity it can now be accomplished in minutes.
+
+### **Internal scheduled services** 
+The re-architecture also allowed us to offer internal persistent scheduled services.  It should make setup and operations a lot easier.  For example, one can now switch on ShadowCopy at an interval of convenience without needing to setup tasks in Windows Task Manager. 
+
+### **Moving forward**
+V10 designates the beginning of the next generation platform for SmartBackup.  Export completely renewed with ShadowCopy, Archive has been mostly renewed and big enhancements to the Console and others.  The next phase is Backup which will be tackled in some of the next releases.  V10 is also transitioning to new way of Reporting status with a mixture of old and new.  Plan is only the new way in next releases.
+
+
 # SmartBackup V9.1.1 (27 February 2025)
 ``` Bug fix Upgrade Release ```
 
